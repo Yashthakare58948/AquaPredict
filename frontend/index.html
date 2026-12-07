@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AquaPredict · Water Security Intelligence</title>
+  <meta name="description" content="Water scarcity monitoring, forecasting and decision support for Maharashtra and India." />
+  <link rel="stylesheet" href="/vendor/leaflet.css" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c3.8 4.6 6.6 8 6.6 11.6a6.6 6.6 0 1 1-13.2 0C5.4 10.5 8.2 7.1 12 2.5Z" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 14.3c.3 2 1.7 3.2 3.6 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <div class="brand-name">AquaPredict</div>
+          <div class="brand-sub">Water security intelligence</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item active" data-route="overview"><span class="nav-icon" data-icon="overview"></span>Overview</button>
+        <button class="nav-item" data-route="map"><span class="nav-icon" data-icon="map"></span>India &amp; Maharashtra map</button>
+        <button class="nav-item" data-route="rainfall"><span class="nav-icon" data-icon="rain"></span>Rainfall</button>
+        <button class="nav-item" data-route="reservoirs"><span class="nav-icon" data-icon="reservoir"></span>Reservoirs</button>
+        <button class="nav-item" data-route="groundwater"><span class="nav-icon" data-icon="groundwater"></span>Groundwater</button>
+        <button class="nav-item" data-route="risk"><span class="nav-icon" data-icon="risk"></span>Risk analysis</button>
+        <button class="nav-item" data-route="forecast"><span class="nav-icon" data-icon="forecast"></span>Forecasts &amp; scenarios</button>
+        <button class="nav-item" data-route="reports"><span class="nav-icon" data-icon="reports"></span>Reports</button>
+        <button class="nav-item" data-route="sources"><span class="nav-icon" data-icon="sources"></span>Data sources</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="live-dot"><span></span> Local data service</div>
+        <div class="muted small">Observations + model estimates. Not an official drought declaration.</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <div class="eyebrow" id="pageEyebrow">Command centre</div>
+          <h1 id="pageTitle">Water security overview</h1>
+        </div>
+        <div class="topbar-actions">
+          <label class="select-wrap">
+            <span>State</span>
+            <select id="stateSelect"><option value="27">Maharashtra</option></select>
+          </label>
+          <label class="select-wrap">
+            <span>District</span>
+            <select id="districtSelect"><option value="">All districts</option></select>
+          </label>
+          <button class="icon-button" id="refreshBtn" title="Refresh data" aria-label="Refresh data">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M20 11a8 8 0 1 0-2.3 6.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M20 5v6h-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="status-strip">
+        <div class="status-pill"><span class="pulse"></span><span id="freshness">Loading data…</span></div>
+        <div class="status-note" id="asOfNote"></div>
+        <div class="status-links">
+          <a href="/docs" target="_blank" rel="noreferrer">API docs</a>
+          <a href="#sources">Methodology</a>
+        </div>
+      </div>
+
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <div class="loading-bar" id="loadingBar"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="/vendor/chart.umd.min.js"></script>
+  <script src="/vendor/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

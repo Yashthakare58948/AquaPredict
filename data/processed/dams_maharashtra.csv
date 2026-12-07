@@ -1,0 +1,2698 @@
+dam_pic,name,district,river,purpose,gross_capacity_mcm,latitude,longitude
+MH09MH2121,Mudgal H.L.Barrage.,Parbhani,,Irrigation,11.87,19.087778,76.487222
+MH09MH2122,Dhalegaon H.L.Barrage.,Parbhani,Godavari,Irrigation / Water Supply,14.87,19.223889,76.363611
+MH09MH2124,Hiradpuri H.L.Barrage.,Aurangabad,Godavari,Water Supply,9.687,19.378333,75.584722
+MH09MH2125,Jogladevi H.L.Barrage.,Jalna,,Irrigation,10.0,19.389167,75.901944
+MH09MH2126,Loni Sawangi H.L.Barrage.,Jalna,,Irrigation,30.0,19.280556,76.200833
+MH09MH2127,Mangrul H.L.Barrage.,Jalna,,Irrigation / Water Supply,25.0,19.299722,75.959167
+MH09MH2128,Raja Takali H.L.Barrage.,Jalna,Godavari,Irrigation / Water Supply,25.0,19.283611,76.0475
+MH09MH2129,Dhanegaon H.L.Barrage,Latur,Manjra,Irrigation / Water Supply,11.311,18.198889,76.905833
+MH09LH2131,Sai Barrage,Latur,Manjra,Irrigation,3.47,18.467222,76.574444
+MH09MH2132,Shivni Barrage,Latur,,Irrigation,9.81,18.3625,76.686667
+MH09MH2133,Dongargaon Barrage (Latur),,,Irrigation,7.9,18.274167,76.772222
+MH09MH2135,Takalgaon Deola Barrage,Latur,,Irrigation,1.916,18.567222,76.325833
+MH09HH2136,Dongarshewali,Buldhana,,Irrigation,2.355,20.469167,76.333889
+MH09HH2137,Khadakpurna,Buldana,,Irrigation,160.606,20.074722,76.152222
+MH09HH2139,Sapan,Amravati,,Irrigation,39.26,21.368611,77.470556
+MH09MH2140,Warwand (Buldana),Buldana,,Irrigation,1.705,20.517778,76.29
+MH09MH2142,Upper Morna,Washim,,Irrigation,13.59,20.317222,76.946389
+MH09MH2143,Kuttardoh,Washim,,Irrigation,2.223,20.356944,77.103333
+MH09MH2144,Davha,Washim,,Irrigation,1.57,20.300833,77.044167
+MH09MH2145,Januna Sonwal,Washim,Maran N,Irrigation,3.26,20.221111,77.251667
+MH09MH2146,Jogaldari,Washim,,Irrigation,3.08,20.256389,77.401667
+MH09MH2147,Hiwara (Kd),Washim,,Irrigation,2.3823,20.158611,77.387222
+MH09MH2148,Bramha,Washim,,Irrigation,1.872,20.044722,77.241389
+MH09MH2149,Bhildongar,Washim,,Irrigation,1.362,20.188056,77.448889
+MH09MH2150,Satapalli,Yavatmal,,Irrigation,2.858,19.848333,78.642222
+MH09MH2151,Kali (D),Yavatmal,Sip N,Irrigation,4.49,19.938611,77.711667
+MH09MH2152,Mulgavan,Yavatmal,,Irrigation,2.426,19.929444,78.668611
+MH09MH2153,Nagthana - 2,Latur,,Irrigation,4.27,18.630278,76.828889
+MH09MH2154,Dhorapgaon,Buldhana,,Irrigation,6.64,20.641944,76.403056
+MH09MH2156,Kawara Nalla,Amravati,,Irrigation,11.836,21.426667,76.901389
+MH09MH2157,Loni Dhawalgiri,Amravati,,Irrigation,7.93,21.399444,78.175833
+MH09MH2159,Hirabambai,Amravati,,Irrigation,4.93,21.349444,76.801944
+MH09MH2163,Garga,Amravati,Garga,Irrigation / Water Supply / Industrial / Flood Control / Fishing,33.81,21.452222,76.939167
+MH09MH2165,Pak,Amravati,,Irrigation,10.6,21.434722,78.108889
+MH09MH2166,Karajgaon,Amravati,,Irrigation,14.36,21.298056,77.573611
+MH09MH2167,Chandas Wathod,Amravati,,Irrigation,12.36,21.451944,78.340278
+MH09MH2168,Raigad,Amravati,Raigad,Irrigation,12.97,20.743889,77.913333
+MH09MH2169,Bhagadi,Amravati,,Irrigation,5.576,21.166667,77.564167
+MH09MH2170,Bor (Amarawati),Amravati,Datpari,Irrigation,7.782,21.013333,77.788889
+MH09MH2171,Lower Sakhali,Amravati,,Irrigation,9.64,20.584722,77.795833
+MH09MH2172,Songaon (Shivani),Amravati,,Irrigation,8.516,20.770833,77.977222
+MH09LH2173,Pandhari,Amravati,,Irrigation,62.376,21.518889,78.361667
+MH09LH2177,Samda (Saundad),Amravati,,Irrigation,10.223,20.9325,77.268056
+MH09LH2179,Takali Mi Project,Amravati,,Irrigation,5.34,20.866667,77.686944
+MH09MH2181,Khulgapur H.L.Barrage,Latur,,Irrigation,9.726,18.466944,76.574167
+MH09MH2182,Bhusani,,,Irrigation,11.492,18.352778,76.654167
+MH09MH2183,Bindgihal,Latur,Manjra,Irrigation,1.35,18.291111,76.708333
+MH09LH2184,Dagadparwa,Akola,,Irrigation,12.07,20.019167,77.175556
+MH09LH2185,Suregaon,,,Irrigation,1.752,19.911944,74.323056
+MH09LH2186,Hirdi,,Vakti N,Irrigation,1.434,20.034167,73.565833
+MH09LH2187,Marsul (Purna),,,Irrigation,3.239,19.229722,77.133889
+MH09LH2188,Kalamnuri,,Kanarwada Nala,Irrigation,4.822,19.678056,77.321389
+MH09MH2192,Chandi,Amravati,,Irrigation / Water Supply / Fishing,14.813,20.670278,77.743333
+MH09MH2193,Zatamzari,Amravati,Local Nalla,Irrigation / Water Supply,2.85,21.543056,78.2425
+MH09LH2199,Mohagavan,Washim,,Irrigation,6.57,20.551944,77.568889
+MH09LH2201,Shivani (Kelapur),Yavatmal,,Irrigation,2.0,20.153333,78.398889
+MH09LH2203,Taroda,Yavatmal,,Irrigation,1.25,20.2075,78.118611
+MH09LH2207,Yeota,Washim,,Irrigation,2.389,20.495556,77.580278
+MH09LH2209,Palshi,Buldhana,,Irrigation,2.346,20.116667,76.633333
+MH09LH2210,Lanjud,Buldhana,,Irrigation,1.91,19.965278,76.4875
+MH09LH2211,Pawanar,Yavatmal,Bhaduk Nala,Irrigation,1.18,19.859722,78.797222
+MH09LH2213,Gundha,Buldhana,Idrapha,Irrigation,1.8,20.040833,76.600556
+MH09MH2219,Purna Barrage,Akola,,Irrigation,8.179,20.888056,76.93
+MH09MH2220,Kawatha Barrage,Akola,,Irrigation,8.94,20.839722,76.77
+MH09LH2222,Chandrabhaga Barrage,Amravati,,Irrigation,7.899,21.067778,77.483333
+MH09LH2223,Waghadi Medium Project,Amravati,,Irrigation,41.11,20.256389,78.310833
+MH09HH2226,Ampati,Amarawati,,Irrigation / Water Supply,7.333,21.594167,77.537222
+MH09MH2232,Surkhandi,Washim,,Irrigation / Water Supply,2.45,20.065,77.168889
+MH09MH2233,Bhimadi,Amarawati,Local Nalla,Irrigation,3.5938,21.525,78.225833
+MH09MH2234,Pawani,Amarawati,Wardha,Irrigation,1.72,21.391944,78.318889
+MH09MH2238,Jaipur,Washim,Khod Dav N,Irrigation,8.56,19.936111,77.261389
+MH09LH2239,Hirdav,Buldhana,Idrapha,Irrigation,2.61,20.018056,76.61
+MH09LH2242,Netansa,Washim,Local Nalla,Irrigation,81.75,20.142778,76.759444
+MH09LH2243,Lonwadi,Buldhana,,Irrigation,2.57,20.785556,76.407778
+MH09LH2244,Wai (Akola),Akola,,Irrigation,5.05,20.728611,77.463889
+MH09MH2246,Karsa Poharegaon Barrage,Latur,Manjra,Irrigation,3.41,18.525556,76.459167
+MH09LH2247,Nagzari Latur Type Barrage,Latur,,Irrigation,3.486,18.788333,76.856944
+MH09MH2248,Rajegaon K.T.Weir,Osmanabad,,Irrigation,0.587,18.048889,76.719722
+MH09LH2249,Borgaon Anjanpur Low Level Barrage,,,Irrigation,1.51,18.575833,76.293333
+MH09MH2250,Chaupale,Nandurbar,,Irrigation,2.67,21.363056,74.301667
+MH09HH2251,Dhapewada Barrage,Gondia,,Irrigation / Water Supply / Industrial,44.05,21.441111,79.881111
+MH09MH2254,Daribadachi,Sangli,Local Nala,Irrigation,1.879,17.026389,75.399444
+MH09MH2256,Sirsi,Nagpur,Local Nalla,Irrigation,9.9,20.661111,79.155556
+MH09MH2257,Thana,Nagpur,,Irrigation,9.388,20.811667,79.366667
+MH09MH2258,Jaoli,Nagpur,,Irrigation,3.872,20.687778,79.393611
+MH09MH2259,Owara,,,Irrigation,10.767,21.215278,80.362778
+MH09MH2260,Sukali,Akola,,Irrigation,11.93,20.658056,77.184444
+MH09LH2261,Madan Pickup Weir,Wardha,Local Nalla,Irrigation,3.72,20.854722,78.560556
+MH09LH2262,Bhuratola,Gondia,,Irrigation,1.78,21.434722,79.962222
+MH09LH2263,Shirud,Wardha,Local Nalla,Irrigation,8.92,20.558611,78.746667
+MH09MH2267,Andhori,Latur,,Irrigation / Fishing,1.218,18.796389,76.830833
+MH09MH2268,Chandegaon,Latur,,Irrigation,4.528,18.395556,77.214167
+MH09MH2269,Dhondwadi,Latur,Tiru,Irrigation,1.0598,18.529444,77.179444
+MH09MH2270,Doul Hipparga,Latur,Local Nalla,Irrigation,4.064,18.398333,76.561944
+MH09MH2271,Fattu Naik Tanda,Latur,,Irrigation,1.368,18.573056,76.783056
+MH09MH2272,Gutti S.T. - 2,Latur,Tiru,Irrigation,1.413,18.510833,77.208889
+MH09MH2273,Hagdul Gugdal,Latur,,Irrigation / Fishing,2.819,18.740833,76.978056
+MH09MH2274,Halli (Kh),Latur,Gharni,Irrigation,1.467,18.558333,76.833333
+MH09MH2275,Jiwachiwadi,Beed,Gaibipir N,Irrigation,1.594,18.855556,76.0125
+MH09MH2276,Kawalwadi,Latur,,Irrigation,2.162,18.78,76.780833
+MH09MH2277,Keket Sindagi,Latur,,Irrigation,1.634,18.698056,77.174722
+MH09MH2278,Kendrewadi,Latur,,Irrigation,2.258,18.563056,76.876944
+MH09MH2279,Kodali (Udgir),Latur,,Irrigation,1.721,18.474444,77.231111
+MH09MH2280,Lokarwadi,Beed,,Irrigation,2.233,18.893889,75.898611
+MH09MH2281,Malhipparga,Latur,,Irrigation,4.075,18.575833,77.233611
+MH09MH2283,Mavalgaon,Latur,,Irrigation,1.15,18.728611,76.870278
+MH09MH2284,Nagzari,Nanded,,Irrigation,1.458,19.593611,78.266667
+MH09MH2285,Nideban,Latur,,Irrigation,1.356,18.374167,77.149444
+MH09MH2287,Pardari,Aurangabad,Chitle N,Irrigation,2.26,19.790278,75.405278
+MH09MH2288,Ravankola,Latur,Jalkot Nala,Irrigation,1.272,18.6,77.2325
+MH09MH2289,Sonala,Latur,,Irrigation,5.491,18.588056,77.133889
+MH09MH2298,Sakud S.T.- 2,Bid,,Irrigation,0.6997,18.774722,76.416944
+MH09MH2311,Bemblewadi,Aurangabad,,Irrigation,2.3789,19.724167,75.483056
+MH09MH2320,Sillegaon,Aurangabad,,Irrigation,7.983,19.035833,75.3375
+MH09MH2332,Ektuni,Aurangabad,,Irrigation / Water Supply,1.78,19.727778,75.603889
+MH09LH2343,Gandheshwar,Aurangabad,Local Nalla,Irrigation,4.575,20.183333,75.325
+MH09MH2364,Nitali,Osmanabad,,Irrigation,2.08,18.265833,76.280278
+MH09MH2366,Kondwadi,Osmanabad,,Irrigation,1.164,16.742778,73.596389
+MH09MH2367,Govindpur,Osmanabad,Tirna,Irrigation,1.42,18.073889,76.404444
+MH09MH2372,Pimpalgaon (Lingi),Osmanabad,Wasira N,Irrigation,6.63,18.560556,75.811667
+MH09MH2376,Jagji,,,Irrigation,1.159,18.355278,76.238611
+MH09MH2377,Baratewadi,,,Irrigation,1.2,18.441667,75.915278
+MH09MH2387,Sayade,Palghar,,Irrigation,2.0,19.767222,73.437778
+MH09MH2406,Satpewadi Barrage,Sangli,,Irrigation,3.68,17.116111,74.356111
+MH09MH2407,Salter,Lonavala,Mula,Irrigation,1.36,18.588611,73.352778
+MH09MH2408,Sultangade,Khanapur.,,Irrigation,1.139,17.254167,74.740278
+MH09MH2409,Chiteghar,Patan,,Irrigation,3.899,17.420278,73.889444
+MH09LH2410,Ankalgi,Sangli,Ankalayi Halla,Irrigation,4.65,17.143889,75.541389
+MH09HH2416,Kalgaon,Satara,,Irrigation,2.692,17.150833,73.945833
+MH09MH2418,Dahegaon,Yavatmal,,Irrigation,3.3936,20.193889,78.701389
+MH09MH2419,Kohal,Yavatmal,,Irrigation,12.228,20.559722,77.802778
+MH09MH2420,Hosur Barrage,Latur,Manjra,Irrigation,2.25,18.125833,76.920556
+MH09MH2421,Gunjarga K T Weir,Latur,Tirna,Irrigation,1.368,18.05,76.819444
+MH09MH2423,Aliyabad St,Osmanabad,,Irrigation,1.709,17.805833,76.303889
+MH09MH2424,Salgara(D)St,Osmanabad,,Irrigation,1.341,17.923333,76.233889
+MH09MH2425,Chikundra St,Osmanabad,,Irrigation,1.257,17.890278,76.271944
+MH09MH2426,Jalkot St,Osmanabad,,Irrigation,1.85,17.779167,76.166944
+MH09MH2427,Borol,Deoni,Manjra,Irrigation,3.508,18.214722,77.093333
+MH09MH2428,Khandali St,Latur,Local Nalla,Irrigation,1.449,18.826111,76.888889
+MH09MH2430,Ambad,Nashik,Kadva,Irrigation,4.82576,20.368611,73.662222
+MH09HH1564,Bholawali,Ratnagiri,,Irrigation,5.618,17.9,73.356667
+MH09MH1565,Panhalghar,Raigad,Dhanana,Irrigation,3.226,18.180556,73.368889
+MH09MH1566,Sakharpa,Ratnagiri,Kajli,Irrigation,3.692,16.996944,73.694167
+MH09HH1567,Panhale,Ratnagiri,Machkandi,Irrigation,3.526,16.819444,73.561667
+MH09MH1569,Kundanpada,Thane,,Irrigation,1.5626,19.658333,73.416111
+MH09MH1571,Kalwati,Beed,,Irrigation,1.415,18.798056,76.3925
+MH09MH1573,Dharur,Beed,,Irrigation,1.493,18.820556,76.091389
+MH09MH1574,Wagajwadi,Pune,,Irrigation,1.665,18.218611,73.951944
+MH09MH1575,Pangarkhed,Buldhana,,Irrigation,1.48,20.271944,76.792778
+MH09MH1577,Sakud,Beed,,Irrigation,1.915,18.776667,76.440556
+MH09MH1578,Khemkund,Yavatmal,Local Nalla,Irrigation,3.73,20.187778,78.565833
+MH09HH1579,Berdewadi,Ratnagiri,,Irrigation,21.68,16.860556,73.614167
+MH09HH1580,Wagh,Palghar,,Irrigation,10.29,19.917778,73.378333
+MH09MH1581,Kaudgaon,Ahmadnagar,,Irrigation,2.48789,19.084444,74.889444
+MH09HH1582,Chikotra,Kolhapur,,Irrigation / Hydropower,43.115,16.230556,74.198333
+MH09MH1583,Chardari,Beed,,Irrigation,1.507,18.880278,76.042222
+MH09MH1584,Chikhalbeed,Beed,,Irrigation,1.29,18.886111,75.994444
+MH09MH1585,Manjra,Beed,,Irrigation,224.093,18.556667,76.158611
+MH09HH1586,Chitri,Kolhapur,Chitri,Irrigation,53.41,16.070833,74.160556
+MH09HH1587,Jadhavwadi,Ahmadnagar,Bhagirathi,Irrigation,1.653,19.038889,74.348889
+MH09HH1590,Gadgadi,Ratnagiri,Gadgadi Nala,Irrigation / Water Supply,13.526,17.172778,73.653056
+MH09HH1591,Uttarmand,Satara,,Irrigation / Water Supply / Industrial / Fishing,24.925,17.406667,74.014444
+MH09MH1592,Ghagardara,Nanded,Parvati,Irrigation,2.814,18.75,77.195833
+MH09MH1593,Jamkhedi,Dhule,,Irrigation,13.28,21.001111,74.106389
+MH09HH1594,Urmodi,Satara,,Irrigation,282.14,17.666667,73.911111
+MH09MH1596,Nil Kanteshwar,Beed,,Irrigation,1.96,18.27,76.335
+MH09MH1597,Bhivargi,Sangli,Yatnal Halla,Irrigation,9.22,17.092222,75.58
+MH09MH1598,Wardh,Yavatmal,Local Nalla,Irrigation,8.56,20.231389,78.558889
+MH09MH1601,Yeldari,Parbhani,,Irrigation / Hydropower / Water Supply / Flood Control / Fishing,934.44,19.719722,76.731944
+MH09MH1602,Waigholpada,Nashik,,Irrigation,4.94,20.092222,73.452778
+MH09MH1603,Daithana,Beed,,Irrigation,1.652,18.801111,76.663611
+MH09MH1604,Moravane,,,Irrigation,3.841,17.550833,73.598333
+MH09LH1605,Jalgaonsupe,Pune,Karha,Irrigation,0.566,18.231111,74.457778
+MH09MH1607,Anandwadi,Latur,,Irrigation,1.53,18.167778,77.017778
+MH09MH1608,Madan,Wardha,,Irrigation,11.46,20.9375,78.534167
+MH09MH1609,Arjunwadi,Sangli,Ramghat,Irrigation,2.352,17.3025,74.828056
+MH09MH1610,Kabryakhadak,Dhule,,Irrigation,3.959,21.705278,74.010556
+MH09MH1611,Chikhalinalla,Nagpur,,Irrigation,7.203,21.340278,78.629444
+MH09LH1612,Waki,Pune,,Irrigation,2.832,18.171944,74.323056
+MH09MH1613,Kumbharkinhi,Yavatmal,,Irrigation,11.594,20.296389,77.679444
+MH09LH1616,Mulikwadi,Satara,,Irrigation,1.66,17.969722,74.287778
+MH09HH1619,Mor,,,Irrigation,9.505,21.2525,75.7975
+MH09MH1621,Chargad,Amravati,Charna,Irrigation / Water Supply / Fishing,12.0055,21.368611,77.812778
+MH09HH1622,Andra Valley,Pune,,Irrigation,83.31,18.784444,73.649444
+MH09MH1623,Thitewadi,Pune,,Irrigation,0.01,18.81,74.045556
+MH09MH1624,Pentakali,Buldhana,Penganga,Irrigation,67.355,20.270556,76.475
+MH09HH1629,Phaye,Kolhapur,Mobhol Vodha,Irrigation,3.93,16.282778,74.060556
+MH09MH1631,Sindgaon,Osmanabad,,Irrigation,2.193,17.701667,76.342222
+MH09MH1634,Cholmukh,Nashik,,Irrigation,3.97648,20.144167,73.570833
+MH09HH1635,Pimpalwadi,Ratnagiri,Dubi,Irrigation,27.59,17.675278,73.566944
+MH09MH1643,Upper Ghatghar,Ahmednagar,,Hydropower,5.82,19.543056,73.666111
+MH09MH1644,Amrawati,Shindkheda,,Irrigation / Water Supply,27.78,21.276389,74.495556
+MH09LH1645,Dhubdhubi,Solapur,,Irrigation,7.3,17.474167,76.0675
+MH09MH1646,Yedur,Nanded,,Irrigation,13.167,18.303889,77.505556
+MH09MH1649,Dhetewadi,Beed,,Irrigation,1.408,18.886111,75.994444
+MH09MH1650,Bori,Ahmadnagar,,Irrigation,1.354,19.4,75.0
+MH09MH1652,Gutti,Latur,,Irrigation,3.0828,18.514444,77.216389
+MH09MH1653,Bhavthana,,,Irrigation,5.273,18.804167,76.286944
+MH09HH1656,Popatkhed,Akola,,Irrigation,20.55,21.206667,77.078611
+MH09HH1658,Borkheda,Jalgaon,,Irrigation,1.674,20.546111,75.030278
+MH09HH1660,Nimbadevi,Jalgaon,,Irrigation,2.439,19.928611,78.636111
+MH09MH1661,Chanai,Beed,,Irrigation,0.601,18.737778,76.330278
+MH09HH1664,Morana (Gureghar),Satara,,Irrigation / Hydropower,39.55,17.291667,73.835278
+MH09HH1666,Tarali,Satara,,Irrigation / Hydropower / Water Supply / Flood Control,165.71,17.533889,73.898333
+MH09MH1667,Karambali,Kolhapur,Hiranyakeshi,Irrigation,2.91,16.1975,74.298611
+MH09MH1668,Gaddavane (Shindewadi),Pune,Mula,Irrigation,1.859,18.500833,73.644167
+MH09HH1669,Tarandale,Sindhudurg,,Irrigation,10.084,16.301389,73.672222
+MH09HH1670,Lower Ghatghar,Thane,,Hydropower,3.21,19.528056,73.646667
+MH09HH1671,Kumbhi,Kolhapur,,Irrigation / Hydropower,76.88,16.523611,73.8625
+MH09HH1672,Aralakalmodi,Pune,,Irrigation,42.87,18.998333,73.671944
+MH09HH1673,Sina Kolegaon,Osmanabad,Bhima,Irrigation,150.49,18.316389,75.398611
+MH09MH1674,Hadashi 2,Pune,Valki,Irrigation,1.41,18.589167,73.511944
+MH09LH1675,Katangi,Gondia,Local Nalla,Irrigation,11.12,21.326944,80.180556
+MH09MH1691,Purkabodi,Bhandara,,Irrigation,1.47,20.996667,79.796111
+MH09LH1696,Shirsoli-2,Jalgaon,,Irrigation,2.403,20.893611,75.558889
+MH09MH1698,Otav,Sindhudurg,,Irrigation,7.55,16.353889,73.663056
+MH09MH1700,Nanhi,Nagpur,,Irrigation,1.731,20.965833,78.879444
+MH09MH1701,Asnas,Palghar,,Irrigation,2.0,19.588056,73.001667
+MH09LH1704,Mangrul,Jalgaon,,Irrigation,8.982,21.335833,76.038889
+MH09HH1716,Palibhutawali,Raigad,,Irrigation,13.07,18.9775,73.318889
+MH09LH1718,Wadner,,,Irrigation / Water Supply,2.07,20.2775,75.006111
+MH09LH1720,Yelegaon,Nanded,,Irrigation,1.646,19.111944,77.7075
+MH09LH1726,Lohamandva,Nanded,,Irrigation,1.434,19.299444,77.588056
+MH09LH1737,Chinchkheda,,,Irrigation,1.05,20.270278,75.968056
+MH09LH1741,Rithimoharda,,Shivna,Irrigation,1.86,20.222222,75.171111
+MH09LH1745,Hivarshinga,Beed,,Irrigation,1.426,18.863889,75.574722
+MH09LH1747,Davan Hipparga,Latur,,Irrigation,2.31,18.209167,76.984167
+MH09MH1748,Shiwan,Nandurbar,,Irrigation,24.19,21.325556,74.186944
+MH09LH1750,Waghur,Jalgaon,,Irrigation / Hydropower,325.0,20.926389,75.708611
+MH09LH1751,Sangvikati,Osmanabad,,Irrigation,1.256,17.917778,75.974167
+MH09LH1752,Jangamwadi,Latur,Patoda Nala,Irrigation,1.114,18.592778,77.180556
+MH09MH1753,Bhimalkasa,Bhandara,,Irrigation,3.609,21.156667,80.025278
+MH09LH1759,Masla,Osmanabad,,Irrigation,1.567,20.217222,77.085833
+MH09LH1764,Daha,Jalna,Purna,Irrigation,2.22,19.848889,76.385556
+MH09LH1766,Sobalgaon,Aurangabad,,Irrigation,2.342,20.159722,75.3075
+MH09MH1771,Bewartola (Inter State Pr),Gondia,,Irrigation,7.968,21.266667,80.63
+MH09LH1772,Kolhi,Washim,,Irrigation,5.864,20.238611,77.023611
+MH09MH1775,Nimgaon,Solapur,,Irrigation,1.72,17.745556,74.976111
+MH09LH1776,Badur,Latur,Local Nalla,Irrigation,2.934,17.918611,76.803889
+MH09LH1780,Suna,Nanded,,Irrigation,4.335,19.408611,77.936944
+MH09LH1785,Hadgaon,,,Irrigation,3.008,19.910278,77.206944
+MH09HH1786,Manikpunj,Nashik,,Irrigation,14.01,20.251389,74.728889
+MH09HH1789,Bhavali,Nashik,,Irrigation,44.75,19.640556,73.583889
+MH09MH1790,Jamkhed,Nanded,,Irrigation,10.229,18.629167,77.471944
+MH09MH1791,Nagan,Nandurbar,,Irrigation,26.48,21.326111,74.189167
+MH09HH1795,Lower Panzara (Akkalpada),Dhule,,Irrigation,109.314,20.942222,74.453056
+MH09HH1797,Dara,Nandurbar,,Irrigation,14.76,21.731667,74.437778
+MH09MH1800,Utawali,Buldhana,,Irrigation,20.8,20.418056,76.681389
+MH09HH1801,Chandrabhaga,Nagpur,,Irrigation / Water Supply / Fishing,8.886,21.336111,77.393333
+MH09HH1803,Purna,Amravati,,Irrigation / Hydropower / Water Supply,41.759,21.3675,77.764167
+MH09HH1804,Anjneri,Nashik,,Irrigation,3.24,19.938611,73.591667
+MH09HH1806,Upper Manar,Nanded,,Irrigation,107.986,18.793056,77.046667
+MH09HH1810,Prakasha Barrage,Nandurbar,Tapi,Irrigation,63.64,21.5125,74.345833
+MH09MH1811,Lower Wardha,Wardha,,Irrigation,253.34,20.877222,78.259722
+MH09MH1813,Nanduri,Amravati,,Irrigation,2.38,21.477222,77.098056
+MH09HH1815,Wadishewadi,Dhule,,Irrigation / Water Supply,36.93,21.154167,74.581944
+MH09MH1816,Dehali,Nandurbar,Local Nala,Irrigation,19.08,21.581944,73.922222
+MH09MH1820,Punad,Nashik,Punad,Irrigation,39.75,20.6275,73.8775
+MH09LH1833,Kanhadevi,Nagpur,Owasiya Nala,Irrigation,2.006,21.451111,79.090278
+MH09LH1846,Waki (Ahmedpur),Latur,,Irrigation,5.719,18.653889,76.912778
+MH09MH1847,Khadkisim (Erandol),,,Irrigation,1.446,20.868056,75.345833
+MH09HH1851,Domihira,Palghar,Local Nala,Irrigation,14.49,19.945556,73.255833
+MH09MH1853,Padale,Thane,,Irrigation,7.857,19.226389,73.548611
+MH09HH1854,Amboli (Murud),Raigad,,Irrigation,9.96,18.316944,73.0
+MH09HH1855,Arjuna,Ratnagiri,,Irrigation,1.79,16.726111,73.779444
+MH09HH1856,Kaykewadi,Ratnagiri,,Irrigation,6.4605,16.631389,73.696944
+MH09HH1857,Shelarwadi,Ratnagiri,,Irrigation,16.2345,17.654444,73.488611
+MH09HH1858,Korle Satandi,Sindhudurg,,Irrigation,26.171,16.506389,73.598611
+MH09HH1875,Muchkundi,Ratnagiri,,Irrigation,24.12,16.868333,73.732778
+MH09HH1878,Tide,Radhanagari,,Irrigation / Water Supply,7.507,17.960556,73.315833
+MH09HH1880,Aruna,Sindhudurg,Aruna N,Irrigation,93.378,16.6,73.791667
+MH09HH1881,Nadhavade,Sindhudurg,,Irrigation,8.22,16.47,73.674167
+MH09MH1891,Chinchwadi,Ratnagiri,Local Nala,Irrigation,6.39,16.631389,73.621667
+MH09MH1892,Ozer,Ratnagiri,,Irrigation,5.46,16.746389,73.653611
+MH09MH1893,Rangav,Ratnagiri,Gad N,Irrigation,5.524,17.268889,73.595833
+MH09MH1894,Talavade,Ratnagiri,,Irrigation,4.64,16.701667,73.702222
+MH09MH1895,Talwat,Ratnagiri,,Irrigation,6.65,17.645,73.615
+MH09MH1896,Dendonwadi,Sindhudurg,Khadsi Nala,Irrigation / Water Supply,10.162,16.306389,73.806389
+MH09HH1899,Ambewadi,Kolhapur,Dhotlikand,Irrigation,7.11,15.8825,74.259722
+MH09HH1900,Ghatprabha (Phatakwadi),Kolhapur,Ghatprabha,Irrigation / Hydropower,44.17,15.945833,74.070833
+MH09HH1902,Kitwad - 2,Kolhapur,,Irrigation,5.93,15.976944,74.424167
+MH09MH1906,Gangaldara,Pune,Mina R,Irrigation,2.34,19.190833,73.741667
+MH09MH1910,Sundi,Kolhapur,Local Nala,Irrigation,2.59,15.925,74.380278
+MH09MH1915,Dindalkop,Kolhapur,Tamrapani,Irrigation,2.81,16.006111,74.436667
+MH09MH1916,Ambehol (Kolhapur),Kolhapur,Ambehol,Irrigation,35.11,16.214722,74.2525
+MH09MH1918,Bhongwali,Pune,,Irrigation,3.22,18.192222,73.985833
+MH09HH1921,Jambre,Kolhapur,Shemi,Irrigation,23.23,15.887222,74.112778
+MH09MH1922,Kajirne,Kolhapur,Ghatprabha,Irrigation,4.34,15.9625,74.166944
+MH09HH1927,Naganwadi,Kolhapur,,Irrigation,8.488,16.219444,74.249722
+MH09HH1929,Sonurle,Kolhapur,Local Nala,Irrigation,3.83,16.808333,73.935278
+MH09HH1931,Uchangi,Kolhapur,,Irrigation,17.48,16.066667,74.231944
+MH09HH1935,Keloshi (Radhanagari),Kolhapur,,Irrigation,5.6,16.52,73.986389
+MH09MH1936,Balthan,Ahmednagar,,Irrigation,5.724,19.471667,73.825833
+MH09HH1937,Ghoti Shilwandi,Ahmednagar,Mula,Irrigation,4.53,19.448333,73.887222
+MH09HH1938,Kothole,Ahmednagar,,Irrigation,5.15,19.4,73.818056
+MH09HH1939,Padoshi,,,Irrigation,4.14,19.664167,73.8625
+MH09HH1940,Shirpunje,Ahmednagar,,Irrigation,4.4,19.482778,73.777778
+MH09HH1941,Titavi (Akole),Ahmadnagar,,Irrigation / Water Supply,8.59,19.578611,73.824167
+MH09HH1942,Nilwande,Ahmednagar,,Irrigation,235.596,19.546389,73.9025
+MH09MH1943,Ambit,Ahmednagar,,Irrigation,5.46,19.446111,73.787778
+MH09MH1944,Dhagur,Nashik,,Irrigation,1.18,20.108056,73.730833
+MH09MH1945,Dhoki - 2,Ahmednagar,,Irrigation,3.274,19.174167,74.424444
+MH09MH1946,Waghera,Nashik,,Irrigation,3.69,20.063611,73.492778
+MH09HH1947,Waki (Igatpuri),Nashik,,Irrigation / Hydropower / Flood Control / Fishing,75.8,19.757222,73.589444
+MH09MH1950,Susari,Nandurbar,,Irrigation,9.64,21.592778,74.4975
+MH09MH1951,Abhanpur,Dhule,Kasari,Irrigation,3.663,21.458611,74.706667
+MH09MH1952,Dahyane,Dhule,,Irrigation,4.27,20.846944,74.679444
+MH09LH1953,Fagane,Dhule,Godavari,Irrigation,4.157,20.8775,74.825278
+MH09MH1954,Anjani (Erandol),Jalgaon,,Irrigation,19.392,20.905278,75.316667
+MH09HH1955,Gul,Jalgaon,,Irrigation / Water Supply,23.25,21.324444,75.38
+MH09HH1956,Haripura,Jalgaon,Sur / Khadkai N,Irrigation,5.998,21.266944,75.706111
+MH09MH1957,Chinchati (Lahara),Jalgaon,,Irrigation,1.78,21.263333,75.907222
+MH09MH1958,Galan - Ii,Jalgaon,Galati Nala,Irrigation,2.649,20.579444,75.258333
+MH09MH1959,Matran Nalla,,,Irrigation,3.482,21.221389,76.140556
+MH09MH1961,Odhare,,,Irrigation,3.972,20.351389,74.928056
+MH09MH1962,Londhari,Jalgaon,,Irrigation,2.609,20.681111,75.741667
+MH09MH1963,Moygaon,Jalgaon,,Irrigation,4.622,20.720556,75.75
+MH09MH1964,Hijarya Nalla,Jalgaon,Manmodya,Irrigation,1.854,20.766667,75.7
+MH09MH1965,Paladhi,Jalgaon,,Irrigation,4.755,20.773333,75.693056
+MH09MH1966,Sur,Jalgaon,,Irrigation,10.478,20.707778,75.983056
+MH09MH1967,Amravatinalla,Nandurbar,,Irrigation,12.06,21.363056,74.463889
+MH09MH1968,Chirda,Nandurbar,Local Nala,Irrigation,4.273,21.739722,74.480278
+MH09MH1969,Deolipada,Nandurbar,,Irrigation,3.34,21.199167,74.044167
+MH09MH1971,Mendipada,Nandurbar,,Irrigation,3.35,21.284167,74.0625
+MH09MH1972,Nesu,Nandurbar,,Irrigation,11.06,21.334722,74.056389
+MH09LH1973,Khede,Dhule,,Irrigation,4.16,21.107778,74.567778
+MH09LH1974,Mandal,Dhule,,Irrigation,8.79,20.008611,74.316667
+MH09LH1975,Ranknalla,Nandurbar,,Irrigation,6.77,16.693333,74.21
+MH09LH1976,Behed,Dhule,,Irrigation,4.428,20.901389,74.317222
+MH09LH1977,Bilwadi,Jalgaon,,Irrigation,1.6415,20.616667,75.526944
+MH09LH1979,Ghanegaon (Sakri),Dhule,Local Nala,Irrigation,1.54,21.055278,74.490556
+MH09LH1980,Khampada,Dhule,,Irrigation,1.2,21.057222,74.483611
+MH09LH1983,Malpimpri,Jalgaon,,Irrigation,1.242,20.804167,75.666111
+MH09LH1984,Mitgaon,Dhule,,Irrigation,1.15,21.611111,74.233333
+MH09LH1985,Nimgul,Dhule,,Irrigation,2.03,20.746944,74.979722
+MH09LH1987,Rohini,Dhule,Bandhara Nala,Irrigation,1.01,21.391667,75.095833
+MH09LH1989,Shewali,Dhule,,Irrigation,1.82,21.0,74.356111
+MH09LH1990,Shirdhane,,,Irrigation,2.55,20.994444,74.541389
+MH09LH1991,Bangaon,,,Irrigation,2.22,20.416389,75.071389
+MH09LH1992,Chitegaon,Jalgaon,,Irrigation,2.494,20.401944,74.955278
+MH09LH1993,Dhanwad,,,Irrigation,2.595,20.898889,75.591111
+MH09LH1994,Ghodasgaon,Jalgaon,,Irrigation,2.976,20.565278,75.517222
+MH09LH1995,Gogadi Nalla,,,Irrigation,3.379,20.6725,75.660833
+MH09LH1996,Gondkhel - 2,Jalgaon,,Irrigation,1.701,20.700278,75.416111
+MH09LH1997,Jamadi,Jalgaon,,Irrigation,2.283,20.348611,75.388889
+MH09LH1998,Kholsar,Jalgaon,,Irrigation,1.627,20.839167,75.1475
+MH09LH1999,Kurha (Bhusawal),Jalgaon,,Irrigation,2.928,20.481667,75.773056
+MH09LH2000,Mundkheda,Jalgaon,,Irrigation,15.488,20.571667,75.805833
+MH09LH2001,Pimpalgaon Golait,Jalgaon,,Irrigation,2.998,20.750278,75.722222
+MH09LH2002,Sheri,Jalgaon,,Irrigation,1.945,20.706111,75.7275
+MH09LH2003,Shahapur,Jalgaon,,Irrigation,2.26,20.724167,75.8
+MH09LH2004,Shendurni,Jalgaon,,Irrigation,2.138,20.636389,75.567778
+MH09LH2005,Shirsoli -1,Jalgaon,,Irrigation,1.944,20.894722,75.559444
+MH09LH2006,Sunasgaon,Jalgaon,,Irrigation,2.366,20.786944,75.645556
+MH09LH2007,Vanegaon Rajuri,Jalgaon,,Irrigation,2.513,20.499444,75.410278
+MH09LH2008,Vitner - 2,Jalgaon,,Irrigation,2.068,20.856111,75.564722
+MH09LH2010,Dighi - 3,Jalgaon,,Irrigation,1.675,20.484444,75.166667
+MH09MH2012,Kang,,,Irrigation,9.769,20.601111,75.912778
+MH09MH2015,Varkhede Londhe Barrage,Jalgaon,,Irrigation,35.587,20.565556,74.861667
+MH09MH2019,Bhurivel,Nandurbar,,Irrigation,3.41,21.114167,73.714444
+MH09MH2024,Dhanpur,Nandurbar,,Irrigation,3.18,21.667778,74.279167
+MH09LH2027,Dhotri,Ahmadnagar,Local Nala,Irrigation,1.57,18.730833,75.335556
+MH09LH2029,Thergaon,Ahmadnagar,,Irrigation,1.08198,18.750833,74.916389
+MH09LH2030,Wadzire,Ahmadnagar,,Irrigation,1.756,19.018889,74.315278
+MH09LH2034,Amrutling,Ahmadnagar,,Irrigation,1.37,18.621667,75.517222
+MH09LH2035,Bhandgaon,Ahmadnagar,Dhakli,Irrigation,1.64,19.083333,74.543889
+MH09HH2037,Shrimant,Nashik,,Irrigation,11.313,20.265278,73.577778
+MH09MH2038,Roshani,Nashik,Rashni,Irrigation,6.176,20.111944,73.4875
+MH09MH2039,Ambai,Nashik,,Irrigation,2.178,19.958889,73.477222
+MH09MH2040,Kachurli,Nashik,,Irrigation,2.113,19.933333,73.499444
+MH09HH2042,Yesarthav,Ahmadnagar,,Irrigation,7.466,19.350833,73.940833
+MH09LH2070,Daresarsam.,Nanded,,Irrigation,2.508,19.491944,78.213611
+MH09LH2073,Dholkheda,,,Irrigation,1.85,20.211111,76.139167
+MH09LH2077,Jadhavjawla,Bid,,Irrigation,4.796,18.7225,75.983056
+MH09LH2079,Jangaltanda,Aurangabad,Devli,Irrigation,1.16,20.643333,75.687778
+MH09MH2080,Kalegaon,Buldhana,,Irrigation,9.608,20.056944,76.430833
+MH09MH2087,Limbachiwadi - 1,Beed,,Irrigation,1.414,18.850556,75.867222
+MH09MH2088,Limbachiwadi - 2,Beed,,Irrigation,1.401,18.678056,75.108333
+MH09MH2089,Lower Dudhana,Parbhani,,Irrigation,344.8,19.531111,76.392778
+MH09MH2091,Manyad (Vaijapur),Aurangabad,,Irrigation,4.75,20.148333,74.733333
+MH09MH2094,Molvan,Latur,,Irrigation,1.02,18.78,76.747778
+MH09MH2096,Nirala,,,Irrigation,2.512,19.805556,78.168333
+MH09MH2098,Pimpaldari (Gangakhed),Parbhani,Machill N,Irrigation,5.512,18.770556,76.7125
+MH09MH2100,Rajwadi (Basmath),,Asana,Irrigation,2.126,19.505556,77.183889
+MH09MH2101,Renapur Sudha,Nanded,,Irrigation,7.95,19.248611,77.718056
+MH09LH2103,Jarud,Beed,,Irrigation,1.936,18.951944,75.855
+MH09LH2104,Sawad,,,Irrigation,1.721,19.747222,77.078333
+MH09LH2105,Shivni (Paithan),Aurangabad,Local Nalla,Irrigation,1.777,19.720833,75.273056
+MH09LH2109,Talni,Nanded,,Irrigation,11.328,18.633333,76.616667
+MH09LH2111,Warsangvi,Nanded,,Irrigation,2.74,19.821944,78.225556
+MH09MH2112,Wazar (S.F) (Mahur),,,Irrigation,2.701,19.813611,77.968056
+MH09MH2114,Katpur,Latur,Local Nalla,Irrigation,3.708,18.365833,76.581111
+MH09HH2116,Digras H.L.Barrage.,Parbhani,,Irrigation / Water Supply,6.385,19.093889,77.011667
+MH09MH2117,Balegaon H.L.Barrage.,Nanded,,Irrigation,4.25,18.969444,77.588889
+MH09MH2118,Babhali H.L.Barrage.,Nanded,,Irrigation,5.549,18.853611,77.820556
+MH09LH0932,Dastapur,Washim,,Irrigation,3.67,20.245833,77.303333
+MH09MH0937,Yelavi,Sangli,,Irrigation,2.582,17.191944,75.299722
+MH09LH0938,Sarola,Latur,,Irrigation,3.478,18.0,76.0
+MH09HH0939,Shekhdari,Amravati,Local Nalla,Irrigation,5.22,21.5275,78.195556
+MH09LH0940,Hivarkheda,Jalgaon,Devnal,Irrigation / Water Supply,5.031,20.636944,75.781111
+MH09MH0941,Ajanta Andheri,Aurangabad,Ajanta,Irrigation,8.53,20.510278,75.757778
+MH09MH0942,Rangawali,Nandurbar,Hangavali,Irrigation,15.02,21.071389,73.862222
+MH09HH0943,Ozarkhed,,,Irrigation,67.96,20.28,73.875556
+MH09LH0944,Tawarja,Latur,,Irrigation / Water Supply / Fishing,27.727,18.310556,76.440833
+MH09MH0946,Manjara,Yavatmal,,Irrigation,3.68,18.663889,75.619444
+MH09HH0947,Isapur,Yavatmal,,Irrigation / Water Supply,1279.06,19.7175,77.425833
+MH09MH0948,Hatnur,Jalgaon,Tapi,Irrigation / Water Supply / Industrial / Flood Control / Other Benefits,388.0,21.072778,75.945833
+MH09MH0951,Shinde,Nashik,,Irrigation,1.69,19.458611,74.687778
+MH09LH0953,Deocope,Palghar,,Irrigation,3.34,19.719444,72.811667
+MH09LH0954,Wani,Nagpur,,Irrigation,2.124,20.619722,79.301111
+MH09MH0956,Wadiwarhe,Nashik,,Irrigation,1.74,19.863056,73.665
+MH09MH0957,Bhadane,Nashik,Tambadi N,Irrigation,1.52,20.561667,73.827778
+MH09MH0960,Anchale,Dhule,,Irrigation,1.05,20.813056,74.927222
+MH09LH0961,Kategaon,Solapur,,Irrigation,1.16,18.376111,75.778056
+MH09MH0964,Urwade,Pune,,Irrigation,2.0,18.486111,73.659444
+MH09MH0965,Ramjiwadi,Pune,Mina R,Irrigation,1.716,19.213611,73.681944
+MH09LH0967,Shelgaon (R),Solapur,,Irrigation,3.272,17.957222,75.835
+MH09LH0968,Nagalgaon,Latur,,Irrigation,1.529,18.410833,77.181944
+MH09LH0969,Hawarga,Latur,Local Nalla,Irrigation,1.308,18.621111,77.089444
+MH09LH0970,Kehal,Parbhani,Local Nalla,Irrigation,1.8,19.657778,76.734722
+MH09LH0971,Pimpalgaon Chilam,Buldhana,,Irrigation,1.27,20.050278,76.021111
+MH09LH0972,Wanwada,Latur,,Irrigation,1.514,18.238333,76.054722
+MH09MH0973,Chare,Solapur,,Irrigation / Water Supply / Fishing,1.502,18.376111,75.801944
+MH09MH0975,Khindwadi,Raigad,,Irrigation,2.411,17.946944,73.409722
+MH09MH0976,Bubali,Nashik,,Irrigation,1.633,20.548333,73.656389
+MH09MH0978,Bhalur,Nashik,,Irrigation,1.16,18.820556,76.091944
+MH09LH0980,Kedarpur,,,Irrigation,2.357,18.188333,76.831667
+MH09LH0983,Jategaon,Nashik,,Irrigation,2.127,20.098889,73.509444
+MH09LH0984,Sakur,Ahmednagar,Dhuweshwar Odha,Irrigation,0.79,19.381389,74.296111
+MH09LH0985,Kini,Nanded,Local Nalla,Irrigation,2.187,19.251667,77.7975
+MH09MH0986,Naigaon 1,Satara,,Irrigation,1.336,17.09,74.956389
+MH09LH0987,Newali,,,Irrigation,3.14,18.355833,76.294444
+MH09LH0989,Kalambwadi,Solapur,Katora,Irrigation,2.61,17.079444,74.188611
+MH09LH0991,Walwad,Solapur,,Irrigation / Water Supply,1.19,18.368611,75.825833
+MH09LH0992,Tawadi,Solapur,,Irrigation / Water Supply / Fishing,1.248,18.236111,75.763333
+MH09MH0994,Keshavshivani,Buldhana,,Irrigation,2.37,20.043056,76.298056
+MH09LH0995,Gormale,Solapur,Local Nala,Irrigation / Water Supply / Fishing,1.744,18.238056,75.841111
+MH09MH0996,Dudhebhavi,Sangli,,Irrigation,3.98,17.158889,74.999444
+MH09MH0997,Panchanadi,Ratnagiri,,Irrigation,1.738,17.6375,73.156667
+MH09MH0998,Belapur Badgi,Ahmednagar,,Irrigation,2.678,19.294444,74.075278
+MH09LH0999,Darfal Bb,Solapur,,Irrigation,2.891,17.806944,75.793889
+MH09LH1000,Chandai,Buldana,,Irrigation,13.2,20.011111,77.263889
+MH09LH1001,Mamdapur,Solapur,,Irrigation,2.527,18.265833,75.841944
+MH09MH1002,Sordi,Sangli,,Irrigation,4.41,17.052778,75.371944
+MH09MH1003,Alandi,Nashik,,Irrigation,29.53,20.116111,73.691667
+MH09MH1005,Borna,Beed,,Irrigation,10.81,18.859167,76.600278
+MH09HH1006,Wadaj,Pune,,Irrigation / Water Supply / Flood Control,35.94,19.151389,73.853611
+MH09LH1007,Chargaon,Chandrapur,,Irrigation / Water Supply / Fishing,21.7,20.389167,79.166389
+MH09LH1008,Pothara,Wardha,,Irrigation,38.42,20.553889,79.032778
+MH09HH1009,Burai,Dhule,,Irrigation,21.33,21.161667,74.379444
+MH09HH1010,Erai,Chandrapur,,Water Supply / Industrial,172.154,20.119167,79.265556
+MH09HH1011,Bhatsa,Thane,Bhatsai,Irrigation / Hydropower / Water Supply / Flood Control,976.1,19.513056,73.4175
+MH09MH1012,Lower Pus,Yavatmal,,Irrigation,81.16,19.818056,77.68
+MH09LH1014,Hanjagi,Solapur,Local Nala,Irrigation,1.812,17.535833,76.113611
+MH09MH1017,Karle,Raigad,,Irrigation,2.084,18.141944,72.996389
+MH09MH1018,Kawadasar,Nashik,,Irrigation,1.68,20.311667,73.644444
+MH09MH1019,Ausare,Raigad,,Irrigation,1.954,19.065556,73.343333
+MH09MH1020,Dhasai,Thane,Dohifodi,Irrigation / Water Supply / Tourism / Fishing / Other Benefits,5.012,19.261667,73.609167
+MH09LH1021,Pimpalgaon Tappa,Bid,Manikaran Nala,Irrigation,1.048,19.059167,75.265278
+MH09MH1022,Vairagwadi,Kolhapur,Local Nala,Irrigation,1.51,16.16,74.361667
+MH09MH1024,Zapade,Ratnagiri,,Irrigation,1.671,16.839722,73.515556
+MH09MH1025,Kudki,Raigad,,Irrigation,1.875,18.210278,73.002778
+MH09MH1026,Vesraf,Kolhapur,Local Nala,Irrigation,3.37,16.585833,73.867222
+MH09LH1027,Ranwadi,Nagpur,Madar N,Irrigation,13.848,21.320556,78.456944
+MH09MH1030,Jategaon,Aurangabad,,Irrigation,2.127,20.560556,75.359167
+MH09LH1031,Dhaba,Chandrapur,,Irrigation,2.53,19.628611,79.610833
+MH09LH1032,Deulgaon Kumbhepal,Buldhana,,Irrigation,2.41,19.965278,76.487778
+MH09MH1033,Chinchwad,Pune,Mula,Irrigation,1.529,18.494444,73.598333
+MH09MH1034,Malgaon Chinchpada,Nashik,,Irrigation,2.82,20.615,73.946667
+MH09MH1035,Eklahare,Nashik,Unanda R,Irrigation,3.54,20.410833,73.754167
+MH09MH1036,Jambhurde,Thane,Gangaur Nala,Irrigation,3.064,19.159444,73.496111
+MH09LH1038,Mandvi,,,Irrigation,1.781,19.795556,78.268333
+MH09LH1039,Kawad,Parbhani,Local Nalla,Irrigation,1.872,19.753056,76.543889
+MH09MH1040,Varandh,Raigad,,Irrigation,2.168,18.146667,73.584722
+MH09LH1042,Charthana,,,Irrigation / Water Supply,1.966,19.658611,76.566389
+MH09MH1043,Pathave,Nashik,Nagaror,Irrigation,1.87,20.666667,74.3
+MH09MH1044,Phansad,Raigad,Local Nala,Irrigation,2.375,18.470278,72.928056
+MH09MH1045,Pimpoli,Pune,,Irrigation,1.539,18.592222,73.605278
+MH09MH1046,Bhoshi,Parbhani,,Irrigation,2.099,19.695,76.656944
+MH09LH1047,Pandharwadi,Latur,,Irrigation,2.452,18.351111,76.878333
+MH09MH1050,Nhavi,Sangli,,Irrigation,2.192,17.315,74.298611
+MH09MH1051,Dahegaon Gondi,Wardha,,Irrigation,3.24,20.946944,78.488333
+MH09LH1052,Zodga,Akola,,Irrigation,1.729,20.444722,77.2025
+MH09LH1055,Katkerwadi,Beed,,Irrigation,1.582,18.728056,76.714722
+MH09LH1056,Jalihal Bk.,Sangli,,Irrigation,2.23,17.048333,75.618889
+MH09MH1057,Nagzari,Latur,,Irrigation,1.458,18.825833,76.920278
+MH09HH1058,Natuwadi,Ratnagiri,,Irrigation,28.08,17.832778,73.399722
+MH09MH1059,Pokhari,Nashik,Dhardar,Irrigation,2.229,20.7,74.254167
+MH09HH1060,Manikdoh,Pune,,Irrigation / Hydropower,308.067,19.234722,73.813889
+MH09HH1061,Kolar,Nagpur,,Irrigation,35.38,21.406111,78.811667
+MH09LH1062,Borgaon (Solapur),Solapur,,Irrigation,2.111,17.656667,76.332222
+MH09LH1063,Ukarwahi,Nagpur,,Irrigation,1.985,20.934167,79.249722
+MH09MH1064,Vanjale,Thane,,Irrigation,1.612,19.265,73.356111
+MH09HH1065,Pimpar,Ratnagiri,ANapurna N,Irrigation,1.881,17.389444,73.274722
+MH09MH1068,Kharade,Thane,,Irrigation,2.316,19.471111,73.553333
+MH09LH1070,Chorbahuli,Nagpur,Anjan,Irrigation,2.079,21.470278,79.329444
+MH09LH1072,Kinhi,Yavatmal,,Irrigation,1.47,20.034444,78.358889
+MH09MH1073,Wakurde,Sangli,,Irrigation,1.676,17.063333,74.041111
+MH09MH1074,Nishanghat,Nagpur,Local Nalla,Irrigation,2.377,20.8125,79.108611
+MH09LH1077,Itkal,Osmanabad,Local Nala,Irrigation,1.189,17.774167,76.133333
+MH09MH1078,Pombre,Kolhapur,Local Nala,Irrigation,6.51,16.708333,73.935
+MH09MH1080,Darati,Yavatmal,,Irrigation,2.74,19.606944,78.111667
+MH09LH1081,Dehegaon,Parbhani,,Irrigation,1.709,19.73,76.585
+MH09MH1082,Divale,Pune,,Irrigation,2.14,18.262778,73.923333
+MH09MH1086,Adale,Pune,Chandkhed,Irrigation,1.274,18.655833,73.626111
+MH09LH1089,Mategaon,Aurangabad,,Irrigation,3.25,20.033333,75.121944
+MH09MH1091,Dundhe,Nashik,Dhardar,Irrigation,1.82,20.633333,74.316667
+MH09MH1092,Khandpe,Thane,,Irrigation,2.059,19.302778,73.461389
+MH09MH1093,Dongargaon,Nashik,Local Nalla,Irrigation,4.81,19.433333,78.164722
+MH09MH1094,Kordi,Nandurbar,,Irrigation,11.49,21.2425,74.042778
+MH09LH1095,Jarul,Aurangabad,,Irrigation,1.98,19.985278,74.7475
+MH09MH1097,Sarwapimpri,,,Irrigation,2.955,20.579167,75.414167
+MH09LH1098,Dandegaon,Hingoli,,Irrigation,1.899,19.450278,77.299167
+MH09HH1100,Amal Nalla,Chandrapur,,Irrigation,22.35,19.699444,79.1625
+MH09HH1101,Morna (Shirala),Sangli,,Irrigation,21.18,16.988611,74.103056
+MH09MH1102,Boriambdari,Nashik,,Irrigation,3.54,20.738333,74.550278
+MH09LH1104,Kandari,Buldhana,,Irrigation,1.74,20.7025,76.338889
+MH09MH1105,Oras (Bk),Sindhudurg,Tarakol,Irrigation,2.419,16.128611,73.7225
+MH09HH1107,Bhira (Forebay),Raigad,Kundalika,Hydropower,5.101,18.445556,73.35
+MH09MH1108,Karanjalipada,Nashik,,Irrigation,1.87,20.411667,73.731389
+MH09MH1110,Nive,Ratnagiri,,Irrigation,2.617,17.039167,73.548889
+MH09LH1111,Kesakarwadi,Latur,Local Nalla,Irrigation,1.427,18.5075,77.063889
+MH09MH1112,Lingwane,Nashik,,Irrigation,1.864,20.181944,73.616944
+MH09LH1113,Amba,Beed,,Irrigation,0.995,20.3075,75.030556
+MH09LH1116,Shindewadi (M),,,Irrigation,1.29,18.999167,76.291944
+MH09MH1120,Ghanand,Sangli,Dabucha Nala,Irrigation,1.44,17.380556,74.739444
+MH09MH1123,Antargaon,Yavatmal,,Irrigation,7.2,20.251389,77.743333
+MH09MH1124,Kasari Ii,Nashik,,Irrigation,1.48,20.203889,74.755
+MH09MH1125,Saradwadi,Nashik,Local Nalla,Irrigation,2.18,19.844444,73.965278
+MH09MH1126,Kadus,Pune,Bhima,Irrigation,0.003,18.895833,73.805556
+MH09LH1127,Kanadgaon,,,Irrigation,2.875,19.601111,75.661389
+MH09LH1128,Rakshaswadi Bk,Ahmednagar,Khosara Nala,Irrigation,1.28,18.518611,74.835
+MH09MH1131,Deogaon,Yavatmal,Local Nalla,Irrigation,7.16,20.163333,77.920278
+MH09MH1132,Bhira (Pickup),Raigad,Kundalika,Hydropower,10.021,18.462222,73.384167
+MH09MH1133,Shirpur,Nanded,,Irrigation,6.054,19.800556,78.299167
+MH09MH1135,Abhora,Jalgaon,,Irrigation,7.44,21.321944,76.003889
+MH09MH1136,Doddanalla,Sangli,Local Nala,Irrigation,7.78,17.218333,75.528611
+MH09MH1137,Nimbawade,Sangli,,Irrigation,6.674,17.468333,74.873333
+MH09MH1138,Kalyan,Jalna,,Irrigation,15.36,19.850833,76.029167
+MH09MH1139,Girija,Aurangabad,,Irrigation,24.5,20.088056,75.3325
+MH09MH1140,Kundlika,Beed,Local Nalla,Irrigation,46.342,18.936111,76.115556
+MH09HH1141,Kanher,Satara,,Irrigation,286.0,17.738056,73.916111
+MH09MH1142,Sina,Ahmednagar,,Irrigation,67.9598,18.828333,74.946667
+MH09HH1143,Dham,Wardha,Dham,Irrigation / Industrial,69.43,20.955833,78.455833
+MH09MH1144,Vasadara,,,Irrigation,1.156,21.298611,74.286667
+MH09LH1146,Balgawade,Sangli,Kapur,Irrigation,1.13,17.131389,74.703056
+MH09LH1149,Kolthan,,,Irrigation,0.72,19.961111,75.396944
+MH09LH1152,Padmalaya,,,Irrigation,1.053,20.926667,75.709167
+MH09LH1154,Haroli,Sangli,Local Nala,Irrigation,1.15,16.973889,74.776111
+MH09MH1156,Punadi,Sangli,Kapur,Irrigation,1.41,17.064167,74.625556
+MH09LH1157,Salimba,Beed,,Irrigation,1.75168,19.028056,76.028611
+MH09LH1159,Sarwadi,,,Irrigation,2.273,19.718889,76.201667
+MH09LH1160,Gugawad,Sangli,Ardakhi Halla,Irrigation,1.775,16.881667,75.158333
+MH09LH1163,Borgaon (Sangli),Sangli,Agrani_River,Irrigation,1.634,17.014167,74.771667
+MH09MH1164,Wandri,Palghar,,Irrigation,37.11,19.616389,72.938611
+MH09MH1165,Pratappur,Sangli,Local Nala,Irrigation,1.67,17.140833,75.0725
+MH09MH1168,Kakani,Dhule,Umral,Irrigation,2.57,20.855,74.423333
+MH09MH1171,Ambidumala,Ahmednagar,,Irrigation,4.39,19.265556,74.115833
+MH09HH1173,Dhamni (Surya),Palghar,,Irrigation / Hydropower / Water Supply / Industrial,285.31,19.921667,73.058333
+MH09HH1174,Majalgaon,Beed,,Irrigation / Hydropower / Water Supply / Industrial / Flood Control / Fishing,454.0,19.16,76.187778
+MH09LH1175,Warwandi,Aurangabad,Local Nalla,Irrigation / Water Supply,1.75,19.701667,75.413056
+MH09MH1177,Khanapur (Kolhapur),Ajara,Local Nala,Irrigation,0.84,16.089444,74.177222
+MH09LH1178,Ghorpadi,Sangli,Belvan,Irrigation,1.5,17.187222,75.015278
+MH09LH1179,Jutpani,Amravati,,Irrigation,1.196,21.508611,76.925556
+MH09MH1181,Diwalwadi,Ratnagiri,,Irrigation,3.538,16.725833,73.738889
+MH09LH1182,Mogarda,Amravati,,Irrigation,1.65,21.434722,76.937222
+MH09LH1183,Borda,Yavatmal,,Irrigation,2.07,19.98,78.831944
+MH09LH1184,Rui,,Savla Nala,Irrigation,0.56,18.132222,76.121111
+MH09MH1185,Loni,Aurangabad,,Irrigation,0.86,20.159722,75.241111
+MH09LH1186,Gambhari,Amravati,Garga,Irrigation,1.527,21.510833,76.806389
+MH09LH1189,Salgara,Nanded,Manar,Irrigation,1.242,18.728611,77.446667
+MH09MH1191,Dighi-2,Jalgaon,,Irrigation,1.057,20.486111,75.179167
+MH09MH1192,Nandora,Nagpur,,Irrigation,2.573,21.173333,78.606111
+MH09MH1197,Khekaranalla,Nagpur,,Irrigation,26.134,21.538333,78.945833
+MH09MH1198,Kalisarar,Bhandara,,Irrigation,28.518,21.171944,80.4525
+MH09MH1200,Koregaon (Solapur),Solapur,,Irrigation,1.96,18.420833,75.756667
+MH09LH1202,Waghevabulgaon,Beed,Local Nalla,Irrigation,4.853,18.743611,75.83
+MH09MH1204,Chorgewadi,Sindhudurg,,Irrigation,3.214,16.079167,73.722778
+MH09LH1206,Nandgaon,,,Irrigation,1.473,19.386111,78.067222
+MH09LH1207,Umrale,Nashik,,Irrigation,1.1,20.253056,73.763611
+MH09MH1209,Karanjiwane,Kolhapur,Venganga,Irrigation,1.52,16.355278,74.224167
+MH09MH1210,Parunde,Pune,Mina R,Irrigation,0.945,19.140556,73.824167
+MH09LH1212,Gawandgaon,Akola,Vishwamitri,Irrigation,1.12,20.416667,76.783333
+MH09MH1214,Kode,Kolhapur,Local Nala,Irrigation,6.061,16.640278,73.872778
+MH09MH1215,Antri (Bk),Sangli,Morna,Irrigation,2.82,17.038611,74.076944
+MH09MH1216,Walen,Pune,,Irrigation,5.11,18.572222,73.508611
+MH09MH1217,Takave,Sangli,,Irrigation,2.97,17.081111,74.111667
+MH09HH1218,Yewati Masoli,Satara,,Irrigation,7.3,17.166111,74.018056
+MH09LH1219,Alsund,Sangli,Local Nala,Irrigation,1.402,17.201389,74.491111
+MH09MH1220,Thangaon,Nashik,Local Nalla,Irrigation,1.42,19.700833,73.921944
+MH09MH1221,Nalegaon,Nashik,,Irrigation,2.25,20.163333,73.755
+MH09MH1222,Chinchani (Ambak),Sangli,Local Nala,Irrigation,4.32,17.191944,74.333333
+MH09MH1223,Girzani,S.Solapur,Local Nala,Irrigation / Other Benefits,2.07,17.858056,74.975278
+MH09MH1224,Kazikanbas,Solapur,,Irrigation,4.031,17.729444,76.295
+MH09HH1226,Dudhaganga,Kolhapur,,Irrigation / Hydropower / Water Supply / Industrial,719.12,16.353056,74.009722
+MH09MH1228,Lower Terna (Makni),Osmanabad,,Irrigation,121.188,18.028333,76.43
+MH09HH1229,Totladoh,Nagpur,,Hydropower / Flood Control,1166.93,21.658889,79.231944
+MH09MH1234,Shivdav,Sindhudurg,,Irrigation,2.687,16.238056,73.786944
+MH09MH1235,Hadashi 1,Pune,Valki,Irrigation,3.072,18.601667,73.522222
+MH09MH1236,Rajura,Osmanabad,Pandharwal,Irrigation,102.29,21.072778,76.496111
+MH09MH1237,Khed,Nashik,,Irrigation,3.797,19.650833,73.699722
+MH09MH1238,Visarwadi,Nandurbar,,Irrigation,6.81,21.147778,73.985833
+MH09MH1239,Ghodambe,Nashik,Girna,Irrigation,2.22,20.511111,73.748056
+MH09MH1240,Rameshwar,Nashik,Aram,Irrigation,2.02,20.611389,74.158056
+MH09MH0018,Nher,Satara,,Irrigation,11.79,17.739444,74.300556
+MH09MH0019,Bhatodi,Ahmadnagar,,Irrigation,1.048,19.060556,74.903333
+MH09MH0021,Shetfal,Pune,,Irrigation,17.54,18.025556,74.969722
+MH09LH0022,Wadshivane,Solapur,,Irrigation,4.352,18.166667,75.2325
+MH09MH0023,Khairbandha,,,Irrigation,16.798,21.4725,80.060556
+MH09LH0024,Khirdisathe,,,Irrigation,2.01,20.139722,74.561944
+MH09MH0025,Pathari,Solapur,Local Nala,Irrigation,11.88,18.322222,75.821667
+MH09LH0027,Pawanpar,Chandrapur,Jodam Nala,Irrigation,4.72,20.294722,79.787222
+MH09HH0028,Chankapur,Nashik,,Irrigation,79.96,20.497778,73.894444
+MH09LH0030,Gadmoshi,,,Irrigation,2.44,20.305833,79.691389
+MH09LH0031,Janala,,Local Nalla,Irrigation,2.02,20.053056,79.606667
+MH09LH0032,Khairi,Ahmednagar,,Irrigation,15.11,18.603889,75.4375
+MH09MH0033,Khindsi,Nagpur,,Irrigation,103.0,21.381944,79.396944
+MH09MH0034,Chandpur,Bhandara,Chandpur N,Irrigation,29.0249,21.532222,79.815
+MH09MH0037,Darna,Nashik,,Irrigation / Hydropower / Water Supply / Industrial,202.42,19.805278,73.74
+MH09LH0038,Pangadi,Gondia,,Irrigation,2.137,21.413889,80.109722
+MH09MH0039,Bodalkasa,Gondia,Badalkosa N,Irrigation,17.392,21.354444,80.0225
+MH09MH0040,Asolamendha,Chandrapur,Jodam Nala,Irrigation,120.568,20.222222,79.815556
+MH09MH0042,Nalleshwar,Shindewahi,,Irrigation,10.93,20.232778,79.580556
+MH09MH0044,Chorkhamara,,,Irrigation,21.051,21.290833,79.947778
+MH09MH0045,Ghorazari,Chandrapur,Bokardoh,Irrigation / Water Supply / Tourism / Fishing,50.243,20.537778,79.638611
+MH09HH0047,Bhandardara,Ahmednagar,,Irrigation / Hydropower / Water Supply / Flood Control,312.6,19.5475,73.757222
+MH09HH0048,Bhatghar,Pune,,Irrigation / Hydropower / Water Supply / Industrial / Fishing,672.65,18.173611,73.869722
+MH09MH0050,Bhoj,Thane,,Irrigation / Water Supply,2.5245,19.123333,73.235
+MH09MH0051,Mas,Buldhana,,Irrigation,17.5,20.605833,76.660278
+MH09MH0054,Visapur,Ahmadnagar,,Irrigation,25.61,18.805278,74.590556
+MH09LH0056,Gondur,Dhule,Manyad,Irrigation,1.17,20.946111,74.721667
+MH09LH0057,Gherdi,Solapur,Arpura,Irrigation,2.912,17.241667,75.271389
+MH09LH0058,Hotagi,Solapur,,Irrigation / Water Supply / Flood Control,5.28,17.600556,75.962222
+MH09LH0059,Mhaiswadi,Solapur,,Irrigation,2.043,18.379444,75.260556
+MH09LH0061,Javala,Solapur,Arpura,Irrigation,1.481,17.2625,75.252222
+MH09LH0064,Durgaon,Ahmednagar,Nandi,Irrigation,2.05,18.550556,74.917222
+MH09LH0065,Zadi,,,Irrigation,1.27,20.39,74.379444
+MH09HH0067,Radhanagari,Kolhapur,Bhogavati,Irrigation / Hydropower,236.79,16.407778,73.961111
+MH09MH0069,Velhale,Jalgaon,,Irrigation,1.99,21.000833,75.8675
+MH09LH0070,Gunodi,Ahmadnagar,,Irrigation,6.49667,18.876944,74.806944
+MH09MH0071,Banganga,Satara,,Irrigation,6.5,17.929167,74.388889
+MH09MH0073,Purmepeda,Dhule,kanoli,Irrigation,16.582,20.733333,74.685556
+MH09MH0074,Daruj,Satara,,Irrigation,2.89,17.672222,74.411667
+MH09LH0075,Kolgaon,Ahmednagar,,Irrigation,1.364,18.703889,74.661389
+MH09LH0077,Piserve,Pune,,Irrigation,1.74,18.386944,74.171389
+MH09MH0078,Ranand,Satara,,Irrigation,7.12,17.727778,74.630833
+MH09LH0081,Rawanwadi,Bhandara,,Irrigation,6.904,21.043056,79.721667
+MH09MH0082,Jui,Jalna,Jul,Irrigation,6.03,20.323889,75.828889
+MH09MH0083,Dheku,Aurangabad,,Irrigation,1.353,20.099167,74.938056
+MH09LH0085,Kuchi,Sangli,,Irrigation,2.239,17.074167,74.868611
+MH09MH0086,Khadakozer,,,Irrigation,8.43,20.2525,74.131667
+MH09MH0087,Wanjarwadi,Beed,,Irrigation,2.893,18.975278,75.635833
+MH09LH0089,Kasner,Aurangabad,,Irrigation,1.792,19.716667,75.405833
+MH09LH0090,Satighat,Nagpur,,Irrigation,3.281,20.893333,79.414722
+MH09LH0091,Vairag,Solapur,,Irrigation / Water Supply / Fishing,1.456,18.068611,75.823056
+MH09MH0092,Sindphana,Beed,,Irrigation,7.358,18.995556,75.387778
+MH09MH0093,Salegaon,,Chulbandh,Irrigation,3.393,21.153889,80.337222
+MH09MH0095,Kedarnath,Nanded,,Irrigation,7.816,19.61,77.639167
+MH09MH0096,Ekburji,Washim,Chandrabhaga,Irrigation / Water Supply,14.1,20.045556,77.101667
+MH09MH0097,Jivrekha,Jalna,,Irrigation,6.88,20.090556,75.967778
+MH09MH0099,Upper Dudhana,Jalna,,Irrigation / Water Supply,15.39,19.916667,75.695278
+MH09VH0100,Koyna,Satara,,Hydropower,2980.68,17.401944,73.751667
+MH09LH0102,Gortha,Nanded,Local Nalla,Irrigation,1.48,19.080556,77.6
+MH09LH0106,Bhategaon,Hingoli,,Irrigation,1.54,19.404167,77.400278
+MH09MH0109,Ambhore,,,Irrigation,1.98,19.462778,74.273889
+MH09LH0110,Sapatne,Solapur,Bhima,Irrigation,2.84,18.011944,75.243889
+MH09MH0112,Harni,Osmanabad,,Irrigation,12.58,17.825833,76.091944
+MH09HH0113,Gangapur,Nashik,,Irrigation / Water Supply / Industrial / Tourism / Fishing,160.103,20.048611,73.679722
+MH09HH0115,Bor,Wardha,Bor,Irrigation,134.542,20.961667,78.705278
+MH09HH0116,Veer,Pune,,Irrigation / Hydropower,287.49,18.128333,74.096944
+MH09MH0117,Ghod,Pune,Ghod,Irrigation,169.3,18.68,74.496944
+MH09LH0119,Amthana,Nanded,,Irrigation,1.197,19.273889,77.852778
+MH09MH0122,Karla,Nanded,Local Nalla,Irrigation,1.947,19.111111,77.598889
+MH09MH0124,Tisangi,S.Solapur,,Irrigation,2.446,17.615556,75.215556
+MH09LH0125,Lohare Kasare,Ahmednagar,,Irrigation,1.22,19.654444,74.360833
+MH09LH0130,Galhati,Jalna,,Irrigation,16.37,19.507778,75.734167
+MH09MH0133,Wan,Beed,Local Nalla,Irrigation / Water Supply / Industrial,83.46,18.869722,76.433333
+MH09MH0134,Bhudihal,Sangli,Ramghat,Irrigation,32.05,17.298889,74.994167
+MH09LH0135,Malegaon,Latur,,Irrigation,1.339,18.103333,76.671667
+MH09LH0136,Adegaon,Nagpur,,Irrigation,1.407,21.363611,79.485556
+MH09LH0139,Mukhed,Nanded,,Irrigation,1.3742,18.684167,77.333056
+MH09LH0141,Bedrali,Nanded,Pus,Irrigation,1.94,19.068056,77.725833
+MH09MH0142,Risala,,Risara,Irrigation,6.579,21.263056,79.896667
+MH09MH0143,Durug,Yavatmal,,Irrigation,3.59,20.388056,78.351944
+MH09MH0145,Nirgudi,Aurangabad,,Irrigation,2.43,20.1175,75.211944
+MH09MH0148,Soygaon,Aurangabad,,Irrigation / Water Supply,2.544,20.561667,75.612222
+MH09MH0149,Sanjul,,Girja,Irrigation,3.092,20.1175,75.422222
+MH09MH0150,Bhutakarwadi,Latur,,Irrigation,3.31,18.616667,76.861944
+MH09MH0152,Nalganga,Buldhana,,Irrigation,71.86,20.731667,76.186667
+MH09LH0153,Suwardhara,Nagpur,,Irrigation,1.937,21.486111,79.120278
+MH09LH0154,Mulzara,Nanded,,Irrigation,1.951,19.353611,77.974722
+MH09MH0155,Yemai,Osmanabad,,Irrigation,1.7,17.946111,76.077222
+MH09MH0156,Khari,Amravati,,Irrigation,2.55,21.458333,76.841667
+MH09LH0157,Kolegaon,,,Irrigation,2.288,18.333889,76.124444
+MH09LH0158,Mauj,Beed,,Irrigation,1.7,18.984722,75.871389
+MH09LH0160,Katwat,Beed,,Irrigation,1.339,18.976944,75.821944
+MH09MH0161,Pimparala,Nanded,Lakhadi,Irrigation,2.632,19.332222,77.5775
+MH09MH0165,Banoti,Aurangabad,,Irrigation,3.37,19.948889,75.329722
+MH09MH0167,Tambve,Satara,,Irrigation,5.42,18.0,74.166667
+MH09MH0168,Sukhana,Aurangabad,,Irrigation / Water Supply,1.805,19.809722,75.52
+MH09MH0169,Kurnur,Osmanabad,,Irrigation,35.26,17.84,76.268889
+MH09MH0170,Manar,Nanded,,Irrigation / Water Supply / Fishing,146.921,18.830278,77.315278
+MH09HH0172,Siddheshwar,Hingoli,,Irrigation / Water Supply / Flood Control,250.85,19.590556,76.955833
+MH09LH0173,Apchunda,Latur,Sol,Irrigation,2.229,18.200833,76.594722
+MH09LH0176,Ladaka,Nanded,,Irrigation,2.508,18.909167,77.374722
+MH09MH0177,Dhanora,Nanded,,Irrigation,2.82,21.068333,76.463889
+MH09MH0178,Pingori,Pune,Rudragnaga,Irrigation,0.566,18.228056,74.121389
+MH09LH0179,Jamwadi,Jalna,,Irrigation,1.385,19.905,75.912222
+MH09MH0180,Munjala,Yavatmal,,Irrigation,2.1,20.181111,78.641944
+MH09LH0181,Pargaon Sudrik,Ahmadnagar,,Irrigation,1.104,18.703889,74.660556
+MH09LH0183,Anvi,,,Irrigation,1.798,19.951389,75.776111
+MH09LH0185,Amla,Beed,,Irrigation,1.896,18.905556,76.285556
+MH09MH0187,Nignoor,Yavatmal,,Irrigation,3.63,19.651667,77.848333
+MH09LH0188,Gondegaon,Latur,,Irrigation,2.435,18.42,76.339444
+MH09LH0189,Tungi,Latur,,Irrigation,2.774,18.004167,76.0
+MH09LH0190,Kamargaon,Ahmadnagar,,Irrigation,2.23135,18.993611,74.604722
+MH09LH0191,Chincholi Tapse,Latur,Local Nalla,Irrigation,3.81,18.134167,76.535833
+MH09LH0192,Nasardi,,,Irrigation,2.323,21.011944,74.966111
+MH09MH0193,Kundrala,Nanded,,Irrigation,11.77,18.592778,77.315833
+MH09MH0194,Gharni,Latur,Gharni,Irrigation / Water Supply,25.08,18.378333,76.825278
+MH09LH0195,Dolwahal (Weir),Raigad,,Irrigation / Water Supply / Industrial,147.2,18.426111,73.220556
+MH09HH0196,Girna,Nashik,,Irrigation / Hydropower / Water Supply / Industrial / Flood Control / Fishing,608.45,20.479167,74.715833
+MH09LH0197,Khadki,Nagpur,,Irrigation,1.108,20.946389,78.869722
+MH09LH0199,Kamtha,Osmanabad,,Irrigation,1.37,18.076667,76.056389
+MH09LH0200,Sonkhed,Nanded,,Irrigation,1.342,19.04,77.230278
+MH09LH0201,Ieet,Beed,,Irrigation,1.387,19.030278,75.902222
+MH09LH0203,Itola,Yavatmal,Dudani N,Irrigation,1.47,20.035278,77.726667
+MH09LH0207,Satkund,Aurangabad,,Irrigation,1.805,20.184722,75.086389
+MH09MH0208,Managad,,,Irrigation,7.83,21.241389,80.511944
+MH09MH0209,Garkhed,Buldhana,Taroli,Irrigation,2.26,19.895,76.228333
+MH09LH0210,Pimpaldari,Hingoli,,Irrigation,2.446,19.58,77.199167
+MH09LH0211,Massajog,Beed,,Irrigation,2.704,18.7625,75.953056
+MH09LH0212,Sangrampur,,Amba Nala,Irrigation,4.33,21.411667,80.029167
+MH09LH0214,Achakdani,Solapur,Local Nala,Irrigation,1.598,17.541111,75.074167
+MH09LH0215,Sugaon,Loha,,Irrigation,3.478,18.920833,77.4175
+MH09MH0216,Dasane,Nashik,,Irrigation,2.57,20.607778,74.573889
+MH09MH0220,Nimkhed,Buldhana,,Irrigation,3.04,20.533333,76.5675
+MH09MH0221,Daraswadi,Nashik,,Irrigation,3.06,20.2525,74.131389
+MH09MH0222,Gadadgad,Aurangabad,Jamkhora Nala,Irrigation / Water Supply,5.49,20.213889,75.233889
+MH09MH0223,Malangaon,Dhule,,Irrigation,13.03,21.093889,74.099444
+MH09LH0224,Kosari,Sangli,,Irrigation,1.45,17.127778,75.12
+MH09HH0226,Karwand,,,Irrigation,15.776,21.452778,74.964444
+MH09MH0227,Itiadoh Dam,Gondia,,Irrigation / Water Supply / Flood Control / Fishing,381.59,20.8025,80.164722
+MH09MH0228,Sirpur,Gondia,,Irrigation / Water Supply / Fishing,171.1,21.058889,80.448611
+MH09MH0229,Pujaritola,Gondia,,Irrigation,65.11,21.238333,80.438611
+MH09MH0230,Anjani,Sangli,Agrani_River,Irrigation,2.099,17.101389,74.788056
+MH09LH0231,Nanand,,,Irrigation,2.22,18.114167,76.699167
+MH09MH0234,Manpadale,Kolhapur,,Irrigation,1.44,16.813889,74.222222
+MH09LH0235,Navegaon,Nagpur,,Irrigation,1.019,20.906667,79.529167
+MH09MH0236,Dokshet,Raigad,,Irrigation / Water Supply,2.633,18.658611,73.274444
+MH09MH0237,Musai,Thane,,Irrigation,3.805,19.4525,73.468889
+MH09MH0239,Morale,Sangli,,Irrigation,0.65,17.194722,74.699444
+MH09LH0240,Ghanegaon,,,Irrigation,1.032,19.866111,75.212222
+MH09MH0242,Takli Borkhedi,Wardha,Local Nalla,Irrigation,1.741,19.848333,76.025278
+MH09LH0243,Golatgaon,Aurangabad,Lahuki,Irrigation / Water Supply,1.355,19.833611,75.611111
+MH09LH0244,Banpuri,Sangli,,Irrigation,1.42,17.3525,74.859722
+MH09MH0245,Unhere,Raigad,,Irrigation / Water Supply,1.859,18.563611,73.210556
+MH09LH0246,Sendursena,,,Irrigation,1.884,19.47,77.138056
+MH09MH0249,Karanja,Beed,,Irrigation,2.534,18.75,76.158333
+MH09LH0250,Khadki,Beed,,Irrigation,1.108,18.133333,75.633333
+MH09LH0251,Parola,Hingoli,Local Nalla,Irrigation,2.113,19.786111,77.1525
+MH09MH0252,Gotala,Latur,,Irrigation,3.434,18.635278,76.894444
+MH09LH0253,Nandera,Nagpur,,Irrigation,3.356,20.744167,79.166944
+MH09MH0254,Konambe,Nashik,,Irrigation,1.54,19.774444,73.913056
+MH09LH0256,Gondegaon,Aurangabad,,Irrigation,2.435,20.654444,75.616944
+MH09MH0257,Shirawali,Ratnagiri,,Irrigation,3.365,17.753333,73.429444
+MH09MH0261,Umri Dam,,,Irrigation,5.776,21.430278,78.8075
+MH09LH0263,Kulthe,Dhule,,Irrigation,3.47,20.677778,74.736944
+MH09MH0264,Alegaonpaga,Pune,,Irrigation,0.02,18.640556,74.337222
+MH09MH0265,Bodhegaon,Beed,,Irrigation,4.199,18.859444,76.359167
+MH09MH0266,Morna,Akola,,Irrigation,44.74,20.420833,76.997222
+MH09HH0267,Gyanganga,Buldhana,,Irrigation / Water Supply / Industrial / Flood Control,36.26,20.464722,76.658611
+MH09HH0268,Upper Pus  (Pus),Yavatmal,,Irrigation,113.91,19.995,77.4625
+MH09LH0269,Khapri,Wardha,,Irrigation,2.198,21.538333,78.945833
+MH09MH0271,Teliya,Chandrapur,,Irrigation,1.152,20.200833,79.351111
+MH09MH0272,Ped,Sangli,Local Nala,Irrigation,1.57,17.213056,74.666944
+MH09MH0273,Donwat,,,Irrigation,3.67,18.781111,73.255
+MH09MH0274,Dolkhamb,Thane,,Irrigation,4.703,19.504167,73.575278
+MH09MH0275,Baslapur,Amravati,,Irrigation,1.526,20.850556,77.933889
+MH09LH0276,Paradsinga,Nagpur,Local Nalla,Irrigation,1.862,21.296944,78.491944
+MH09MH0277,Salaimendha,Nagpur,,Irrigation,2.23,21.039722,78.880556
+MH09LH0278,Gautala,,Shivna,Irrigation / Water Supply,1.44,20.216667,75.15
+MH09MH0279,Warthan,Aurangabad,,Irrigation,1.53,20.498889,75.369444
+MH09LH0281,Gondkhed,Jalgaon,,Irrigation,1.484,20.785833,75.706667
+MH09MH0283,Bhilwani,Aurangabad,,Irrigation,0.96,20.046944,74.73
+MH09LH0284,Belkheda,Parbhani,,Irrigation,1.599,19.571111,76.626944
+MH09LH0286,Walki,Ahmadnagar,,Irrigation,3.08,19.369444,77.556944
+MH09MH0287,Manyarwadi,Beed,,Irrigation,1.897,17.25,75.941667
+MH09LH0288,Gosaikanadi,Beed,,Irrigation,2.266,19.709722,76.314167
+MH09LH0289,Belura,Beed,,Irrigation,2.154,19.038889,75.609722
+MH09LH0290,Shedol,,,Irrigation,2.298,18.191111,76.6425
+MH09MH0291,Kesapuri,Aurangabad,,Irrigation,1.72,19.956111,75.191944
+MH09MH0292,Phanaswadi,Ratnagiri,Panch,Irrigation,1.408,17.65,73.179167
+MH09LH0293,Anala,Osmanabad,,Irrigation,8.9902,18.430833,75.405278
+MH09MH0294,Bagalwadi,Osmanabad,,Irrigation,1.656,18.567778,75.553056
+MH09MH0295,Bhambarde,Sangli,Local Nala,Irrigation,1.32,17.3,74.576111
+MH09MH0296,Pare,Sangli,Local Nala,Irrigation,1.534,17.239444,74.608056
+MH09MH0297,Pabhare,,,Irrigation,2.287,18.166944,73.119444
+MH09LH0298,Mohari Pathardi,Ahmednagar,,Irrigation,2.053,19.147222,75.245556
+MH09MH0299,Titwi,Buldana,,Irrigation / Water Supply,3.1,19.906944,76.5425
+MH09MH0302,Jambhe,Thane,Lenadi N,Irrigation,5.18,19.378056,73.402222
+MH09MH0303,Lohashingave,Nashik,,Irrigation,1.92,20.168056,74.65
+MH09LH0304,Karunde,Solapur,,Irrigation,2.2,17.9,74.655833
+MH09LH0305,Kankraj,Jalgaon,,Irrigation,2.452,20.921389,75.069167
+MH09MH0306,Konad,,Koli,Irrigation,4.03,20.2625,76.173611
+MH09MH0308,Deulgaon Sidhi,Ahmednagar,Local Nala,Irrigation,2.322,18.902222,74.724722
+MH09MH0309,Malkhed,Amravati,Local Nalla,Irrigation,10.907,20.844167,77.918889
+MH09HH0311,Pawana,Nanded,,Irrigation,2.156,19.313889,77.780278
+MH09HH0313,Bhojapur,Nashik,,Irrigation,13.66,19.681389,74.058611
+MH09MH0314,Atpadi,Sangli,Dabucha Nala,Irrigation,8.726,17.410556,74.914722
+MH09MH0315,Saikheda,Yavatmal,,Irrigation,38.51,20.110833,78.483056
+MH09HH0316,Mula,Ahmednagar,,Irrigation,736.23,20.586667,74.621667
+MH09LH0318,Akharga,Nanded,,Irrigation,1.775,18.655,77.376111
+MH09LH0619,Umarda Mi Project,Yavatmal,,Irrigation,362.0,20.356944,78.014722
+MH09MH0620,Fattepur,Buldhana,Torna,Irrigation,1.782,20.489444,76.582778
+MH09MH0621,Arabwadi,Satara,,Irrigation,1.89,17.836667,74.075556
+MH09LH0623,Aurala,Aurangabad,,Irrigation,1.587,20.183889,74.843333
+MH09MH0624,Khadakdoh,Yavatmal,,Irrigation,2.63,19.910833,78.7775
+MH09LH0627,Wasangaon,,,Irrigation,2.0,18.373611,76.5375
+MH09LH0628,Paradgaon,Nagpur,,Irrigation,4.085,20.924722,79.224722
+MH09MH0629,Vikharan,Dhule,,Irrigation,2.12,21.466944,74.805
+MH09MH0630,Ganeshpur,Aurangabad,Purna,Irrigation / Water Supply,2.719,20.436111,75.373889
+MH09LH0632,Galorgi,Solapur,Bori,Irrigation / Water Supply,2.079,17.473611,76.227222
+MH09MH0633,Wakwad,Dhule,,Irrigation,2.91,21.119722,74.786389
+MH09MH0634,Kalikarad,Dhule,,Irrigation,2.14,21.375,75.024167
+MH09MH0635,Walunj,Sangli,,Irrigation,1.68,17.329722,74.6
+MH09MH0637,Birnal,Sangli,Korada,Irrigation,2.426,17.07,75.171667
+MH09MH0639,Dhondpargaon,Ahmadnagar,Nandini,Irrigation,2.25051,18.644444,75.309722
+MH09MH0640,Mozari,Akola,,Irrigation,3.25,20.5575,77.298333
+MH09MH0641,Khamkheda,Dhule,,Irrigation,3.22,21.426111,74.531944
+MH09MH0642,Rihe,Pune,Mula,Irrigation,1.58,18.568889,73.645833
+MH09LH0643,Hangargi,Solapur,Dodda Halla,Irrigation,1.84,17.226111,75.323333
+MH09LH0644,Bhose (Solapur),Solapur,,Irrigation,2.18,17.310278,75.394722
+MH09LH0645,Lavangi,Solapur,,Irrigation,1.143,17.243611,75.477222
+MH09LH0646,Therodi,Ahmednagar,,Irrigation,3.11,18.489444,74.925278
+MH09MH0647,Chichondipatil,Ahmadnagar,,Irrigation,2.80391,19.031389,74.914444
+MH09MH0650,Ramganga,,,Irrigation,6.136,18.516667,75.621944
+MH09LH0651,Jakapur,Osmanabad,Local Nala,Irrigation,10.176,17.83,76.569722
+MH09MH0654,Siddhnath,Sangli,,Irrigation,6.43,16.9925,75.406667
+MH09HH0656,Suki,Jalgaon,,Irrigation / Water Supply,50.16,21.268889,75.930278
+MH09MH0657,Hingani (Pangaon),Solapur,,Irrigation / Water Supply / Fishing,45.56,18.1325,75.8325
+MH09MH0658,Yedgaon,Pune,,Irrigation / Hydropower / Fishing,69.2,19.168611,74.023611
+MH09MH0659,Bori,Jalgaon,,Irrigation,1.354,20.7775,75.037778
+MH09HH0660,Adan,Washim,,Irrigation,78.32,20.408333,77.561111
+MH09MH0661,Shirur,Nanded,,Irrigation,1.781,18.7025,77.305833
+MH09LH0662,Somdurg,Latur,,Irrigation,2.089,18.261389,76.43
+MH09LH0664,Varkute,Pune,,Irrigation,1.43,18.052778,74.919722
+MH09MH0666,Vapholi,Sindhudurg,,Irrigation / Water Supply,2.394,15.844444,73.874722
+MH09MH0667,Nileli,Sindhudurg,,Irrigation,1.843,16.038611,73.847222
+MH09MH0668,Shiposhi,Ratnagiri,,Irrigation,2.605,16.939167,73.646667
+MH09MH0669,Velholi,Thane,,Irrigation,3.245,19.379722,73.519167
+MH09MH0671,Jambhivali,Thane,Ulhas,Irrigation,2.265,19.178611,73.211389
+MH09LH0677,Hanegaon-Ii,Nanded,Kaulas Vagu,Irrigation,1.0338,18.33,77.433333
+MH09MH0679,Revnal,Sangli,Korda N,Irrigation,2.38,17.109167,75.202778
+MH09LH0681,Khandala,Buldhana,,Irrigation,6.257,19.985556,76.39
+MH09MH0682,Bhokarbari,Jalgaon,,Irrigation,7.09,20.917222,75.113333
+MH09MH0683,Mahirawani,Nashik,,Irrigation,2.63,19.964167,73.660556
+MH09LH0685,Horti,,,Irrigation,1.345,18.871111,76.296944
+MH09MH0686,Tringalwadi,Nashik,,Irrigation,3.135,19.730833,73.5575
+MH09LH0687,Guttewadi,Bid,,Irrigation,1.813,18.751389,76.663333
+MH09MH0688,Nagalwadi,Nagpur,,Irrigation,2.396,21.575556,79.032778
+MH09LH0689,Janegaon,Beed,,Irrigation,1.686,18.737222,76.149444
+MH09LH0692,Wangi,,,Irrigation,1.637,18.988333,76.316667
+MH09MH0696,Telewadi,Ratnagiri,,Irrigation,2.122,17.184722,73.603611
+MH09LH0697,Mungsapur,Aurangabad,,Irrigation,1.34,20.231389,74.938333
+MH09LH0698,Chinchoti,Beed,,Irrigation / Water Supply / Fishing,2.009,19.029167,76.060833
+MH09LH0699,Januna,,Murna,Irrigation,1.31,20.477222,77.038889
+MH09MH0700,Nangole,Sangli,Local Nala,Irrigation,1.298,17.018611,74.923889
+MH09MH0701,Kondgaon,,,Irrigation,3.77,18.589167,73.306389
+MH09LH0706,Sajatpur,Beed,Galhati R,Irrigation,2.48,19.501389,75.694722
+MH09LH0707,Ghanwatpur,Buldhana,Penganga,Irrigation,2.88,20.131944,76.593889
+MH09LH0709,Dighol,Beed,,Irrigation,2.231,18.655,76.280556
+MH09MH0711,Ghota,Akola,Nirguna Nala,Irrigation,2.04,20.571389,77.305833
+MH09MH0712,Khanapur,Beed,Local Nalla,Irrigation,2.99663,19.341667,76.341667
+MH09MH0714,Karewadi,,,Irrigation,1.157,18.871111,76.297222
+MH09MH0716,Rengepar,Gondia,,Irrigation,3.96,21.265556,80.127222
+MH09LH0717,Chatgaon,,,Irrigation,3.667,18.979167,76.241944
+MH09MH0718,Makardhokada,Nagpur,Local Nalla,Irrigation,17.375,20.871111,79.209722
+MH09MH0719,Shivani,Beed,Local Nalla,Irrigation,1.69,20.161944,78.433056
+MH09MH0720,Shirvalwadi,Solapur,,Irrigation,3.261,17.594444,76.325833
+MH09MH0722,Betekar Bothali,Bhandara,Bodha Nala,Irrigation,4.156,21.427222,79.55
+MH09LH0723,Ambegaon,Pune,,Irrigation,1.86,19.328611,76.556111
+MH09MH0725,Rajur,Osmanabad,,Irrigation,2.29,20.401389,78.398056
+MH09HH0726,Tulshi,Kolhapur,,Irrigation,98.29,16.525,74.015278
+MH09LH0727,Wafgaon,Pune,,Irrigation,0.003,18.884722,73.975556
+MH09MH0732,Mahur,Pune,,Irrigation,2.378,18.193889,74.051667
+MH09MH0733,Lahuki,Aurangabad,,Irrigation,6.5814,19.912778,75.555
+MH09MH0734,Hanga,Ahmadnagar,Hanga,Irrigation,1.83,18.988889,74.481389
+MH09MH0735,Karadkhed,Nanded,Karadkhed Nala,Irrigation,12.39,18.476944,77.486667
+MH09MH0736,Kankatrewadi,Satara,Chand,Irrigation,1.24,17.483056,74.591944
+MH09MH0737,Ambadi,Aurangabad,,Irrigation / Water Supply / Industrial,11.76,20.282778,75.091667
+MH09MH0739,Waghadi,Yavatmal,,Irrigation,41.11,20.258333,78.302778
+MH09LH0740,Burzad,Dhule,,Irrigation,11.6,21.028333,74.698333
+MH09HH0741,Aner,Dhule,,Irrigation,92.7,21.31,75.138056
+MH09LH0742,Sonali,Kolhapur,Local Nala,Irrigation,1.08,16.448611,74.175
+MH09MH0743,Shirgaon,Sindhudurg,,Irrigation,1.596,16.375278,73.593056
+MH09MH0744,Dhardedigar,Nashik,Punad,Irrigation,0.96,20.612778,73.968333
+MH09MH0745,Vhel,Ratnagiri,,Irrigation,1.54,16.790278,73.638611
+MH09MH0746,Amboli,Nashik,,Irrigation,3.66,19.965833,73.476389
+MH09LH0747,Lengarpath,Sangli,,Irrigation,2.22,17.090833,74.957778
+MH09MH0748,Raitale,Palghar,Valau N,Irrigation,1.95,19.933889,72.833611
+MH09MH0749,Ghotwade,Raigad,Uttara,Irrigation,2.768,18.681667,73.316111
+MH09LH0750,Rabhang,Amravati,Rabang Nala,Irrigation,1.52,21.430556,76.8725
+MH09LH0751,Mahukheda,Jalgaon,,Irrigation,1.4,20.85,75.804167
+MH09LH0753,Jogwada,Parbhani,,Irrigation,1.476,19.635,76.596389
+MH09MH0754,Ambatkhol,Ratnagiri,Kapshi N,Irrigation,2.405,17.3675,73.548889
+MH09LH0759,Lahasar,,,Irrigation,1.6415,20.788333,75.84
+MH09LH0760,Sakur,Nashik,Sakhi,Irrigation,0.79,20.555278,74.780278
+MH09MH0762,Naigaon Deogaon,Pune,,Irrigation,1.32,18.293056,73.890833
+MH09MH0763,Tambola,Buldana,,Irrigation,1.69,19.990278,76.452778
+MH09MH0764,Sayalwadi,Nanded,,Irrigation,0.915,19.357778,77.426111
+MH09LH0765,Sawarkhede,Akola,,Irrigation,1.66,20.479444,77.273889
+MH09LH0766,Loni,Nanded,,Irrigation,0.86,18.968056,74.875
+MH09MH0768,Yenere,Pune,,Irrigation,2.067,19.165278,73.791944
+MH09LH0769,Dhaner,Nashik,,Irrigation,1.23,20.329722,74.525833
+MH09LH0770,Moha,,,Irrigation,2.372,18.886111,76.211111
+MH09LH0772,Parite,Solapur,Local Nala,Irrigation,1.0,17.954722,75.257778
+MH09MH0774,Babhulgaon,Beed,Saraswati,Irrigation,2.532,18.990556,76.2175
+MH09LH0775,Sawana,,,Irrigation,2.359,19.908333,77.070833
+MH09MH0776,Talwade Bahmer,Nashik,,Irrigation,1.51,20.807778,74.298889
+MH09MH0777,Dhorasangvi,Latur,Patoda Nala,Irrigation,2.25,18.619444,77.125
+MH09LH0781,Talegaon,Jalna,,Irrigation,2.17,19.658056,75.950833
+MH09MH0782,Vejegaon,Sangli,,Irrigation,2.221,17.377222,74.622222
+MH09LH0785,Lulle,Nashik,,Irrigation,1.44,20.738333,74.479722
+MH09LH0786,Belkund,,,Irrigation,2.303,18.120556,76.385556
+MH09MH0787,Sanmadi,Sangli,,Irrigation,1.982,17.171944,75.328333
+MH09MH0788,Mordham,Nagpur,Local Nalla,Irrigation,50.021,21.215556,78.807222
+MH09LH0789,Jawaharwadi,Beed,,Irrigation,2.798,19.173611,75.673889
+MH09LH0790,Rakshaswadi,Ahmednagar,Lokhara Nala,Irrigation,1.86,18.578333,74.831667
+MH09LH0792,Palashi,Ahmednagar,,Irrigation,1.06,19.265,74.409444
+MH09LH0793,Pimpalgaon Alwa,Ahmadnagar,Kanhuri,Irrigation,2.845,18.645833,75.369444
+MH09MH0794,Garade,Pune,Karha,Irrigation / Water Supply / Fishing,1.85,18.3425,73.9575
+MH09MH0796,Malad,Pune,,Irrigation,1.74,18.383611,74.575278
+MH09HH0797,Waghad,Nashik,,Irrigation,67.73,20.231111,73.729444
+MH09MH0798,Koradi,Buldhana,,Irrigation,22.58,20.213056,76.507222
+MH09MH0799,Kawadas (Pickup),Palghar,,Irrigation,13.7,19.925,72.993333
+MH09MH0800,Mandohol,Ahmednagar,,Irrigation,11.3,19.200833,74.308611
+MH09MH0801,Bhiwapur,Nagpur,,Irrigation,4.047,20.783611,79.511944
+MH09LH0802,Mahurkund,Nagpur,,Irrigation,1.516,21.522778,78.997778
+MH09MH0805,Manor,Palghar,,Irrigation,2.52,19.726389,72.894722
+MH09MH0806,Solekh,Raigad,,Irrigation / Other Benefits,2.334,19.115278,73.365278
+MH09MH0809,Kelamba,Ratnagiri,,Irrigation,2.231,16.862778,73.589167
+MH09MH0811,Kandalgaon,Kolhapur,Local Nala,Irrigation,1.71,16.6325,74.246667
+MH09LH0812,Kurha,Wardha,Local Nalla,Irrigation,1.95,20.784167,78.392778
+MH09MH0813,Khoch,Palghar,,Irrigation,1.988,19.891389,73.405
+MH09MH0814,Manivali,Thane,,Irrigation,4.808,19.291389,73.593611
+MH09LH0819,Manora,,,Irrigation,1.815,19.881667,79.496111
+MH09LH0820,Branjala,,,Irrigation,1.129,20.178611,75.885278
+MH09LH0821,Ner,Yavatmal,Local Nalla,Irrigation / Water Supply / Fishing,1.16,20.474444,77.861667
+MH09MH0824,Adivali,Thane,Bhim Nala,Irrigation,2.219,19.431111,73.525278
+MH09MH0825,Kelewadi,Ahmednagar,,Irrigation,0.91,19.235556,74.163611
+MH09MH0827,Sondheghar,Ratnagiri,,Irrigation / Water Supply / Flood Control,2.851,17.82,73.291111
+MH09LH0829,Shevade,Dhule,,Irrigation,1.31,21.165,74.599444
+MH09LH0830,Mirwad,Sangli,,Irrigation,1.58,16.975556,75.073611
+MH09MH0831,Talegaonghogaon,Satara,,Irrigation,1.59,17.136667,74.051389
+MH09LH0833,Rui Chatrapati,Ahmednagar,,Irrigation,1.35353,18.923333,74.561944
+MH09MH0835,Vadgaon (Satara),Satana,,Irrigation,2.56,18.25,75.916667
+MH09LH0837,Tikondi (I),Sangli,,Irrigation,3.24,17.028333,75.597778
+MH09LH0838,Mhaswe,Jalgaon,,Irrigation,3.463,20.893056,75.156389
+MH09MH0839,Sakhalinala,Yavatmal,Sakli Nala,Irrigation,7.27,20.552778,77.7125
+MH09MH0840,Whatti,Latur,,Irrigation,9.512,18.638056,76.740833
+MH09MH0841,Pethwadaj,Nanded,Local Nalla,Irrigation,11.493,18.775278,77.317778
+MH09HH0842,Haranbari,Nashik,,Irrigation,34.78,20.796944,74.031111
+MH09HH0843,Ujjani,Solapur,,Irrigation / Hydropower / Water Supply / Industrial / Flood Control / Fishing,3320.01,18.075,75.120278
+MH09LH0844,Kolyachiwadi,Ahmednagar,Local Nalla,Irrigation,1.09,19.398056,74.450278
+MH09MH0846,Bhulgad,Yavatmal,,Irrigation,2.06,20.271111,78.598611
+MH09MH0848,Pulas,Sindhudurg,Karli,Irrigation,1.535,16.018056,73.873056
+MH09MH0851,Kalwande,Ratnagiri,,Irrigation,1.967,17.481389,73.485833
+MH09LH0852,Godri,Jalgaon,Meh,Irrigation,0.915,20.581389,75.891667
+MH09MH0853,Shendri,Kolhapur,Local Nala,Irrigation,1.88,16.271667,74.352222
+MH09MH0854,Kasari,Beed,,Irrigation,78.56,18.621111,73.665
+MH09MH0855,Beni,Ratnagiri,,Irrigation,2.446,16.878333,73.581111
+MH09MH0856,Kasari-I,Nashik,,Irrigation,1.48,20.237778,74.765278
+MH09LH0857,Chorkund,Yavatmal,,Irrigation,1.51,20.172222,78.355556
+MH09MH0858,Hattipada,Palghar,Tansa,Irrigation,2.057,19.495556,72.948333
+MH09MH0862,Marsul,Yavatmal,,Irrigation,2.37,19.663889,77.661111
+MH09MH0863,Mahim Kelwa,Palghar,,Irrigation,3.4,19.634167,72.818056
+MH09MH0865,Nimbhora,,,Irrigation,1.558,20.319722,75.204167
+MH09LH0866,Pathrad,Jalgaon,Girna,Irrigation,1.273,20.658611,75.075
+MH09LH0868,Malkunji,Latur,,Irrigation,1.738,18.121389,76.471389
+MH09MH0870,Kone,Nashik,,Irrigation,2.11,20.069444,73.5275
+MH09MH0871,Narewadi,Gadhingalaj,Local Nala,Irrigation,2.21,16.149167,74.421944
+MH09MH0873,Khandani,Yavatmal,,Irrigation,3.22,20.063889,78.706667
+MH09MH0874,Rajdehare,Jalgaon,,Irrigation,1.941,20.310556,74.863333
+MH09MH0875,Padali,,,Irrigation,2.807,19.754722,76.478056
+MH09MH0877,Pahuchibari,Nashik,,Irrigation,1.57,20.510278,73.748333
+MH09LH0878,Keli,,,Irrigation,2.859,19.548333,76.903333
+MH09MH0880,Kaldari,Aurangabad,Rudragnaga,Irrigation,3.9,18.251389,73.988889
+MH09LH0881,Nilanjgaon,Aurangabad,,Irrigation,1.434,19.731389,75.379722
+MH09LH0882,Lonimawala,Ahmadnagar,,Irrigation,1.341,19.016389,74.281111
+MH09LH0885,Pokharapur,Solapur,Local Nala,Irrigation,1.863,17.802778,75.588056
+MH09LH0886,Dawarvadi,Aurangabad,Virabhadra,Irrigation / Water Supply,1.549,19.544167,75.531111
+MH09MH0887,Warni,Beed,,Irrigation,1.91,19.061667,75.382222
+MH09MH0889,Khadkuna,Dhule,,Irrigation,6.25787,21.541944,73.878056
+MH09LH0890,Malghar,Ratnagiri,,Irrigation,2.01,17.495278,73.436389
+MH09LH0891,Inayatpur,Aurangabad,Local Nalla,Irrigation / Water Supply,2.028,19.598333,75.534722
+MH09LH0892,Takali Khandeshwari,Ahmadnagar,,Irrigation,1.13266,18.661111,74.0325
+MH09LH0893,Mahalingi,Nanded,,Irrigation,5.492,18.700278,77.098333
+MH09LH0895,Belgaon,Latur,,Irrigation,1.594,18.630278,76.827778
+MH09HH0896,Kelzar,Nashik,,Irrigation,17.1,20.654167,73.976111
+MH09MH0898,Dhoki,Ahmednagar,Kalu,Irrigation,1.26,19.174167,74.424444
+MH09MH0899,Uma,Akola,,Irrigation / Water Supply / Fishing,14.01,20.6025,77.388056
+MH09MH0900,Bassappawadi,Sangli,Local Nala,Irrigation,7.78,17.035833,75.006389
+MH09MH0901,Sonal,Washim,Local Nalla,Irrigation / Water Supply,20.27,20.316667,77.208333
+MH09MH0902,Siddhewadi,Sangli,,Irrigation,8.58,17.162778,74.769722
+MH09MH0903,Masoli,Parbhani,,Irrigation,34.08,18.898611,76.746389
+MH09MH0904,Goki,Yavatmal,,Irrigation,50.22,20.284444,77.906111
+MH09LH0906,Maroli,Solapur,,Irrigation,1.98,17.266667,75.47
+MH09LH0908,Bobdoh,Amravati,,Irrigation,1.15,21.4775,76.878889
+MH09MH0909,Usran,,,Irrigation,2.055,18.906944,73.147778
+MH09MH0911,Persodi,Wardha,Kar,Irrigation,1.11,21.215278,78.429444
+MH09HH0912,Barewadi,Ratnagiri,,Irrigation,1.969,16.720556,73.624722
+MH09MH0913,Salai,Amravati,Mas Nala,Irrigation,1.453,21.466667,76.866667
+MH09MH0914,Andur,Kolhapur,,Irrigation,5.751,16.621389,73.930556
+MH09MH0917,Kadwai,Ratnagiri,Asavi,Irrigation,1.765,17.279167,73.564444
+MH09MH0918,Gavane,Ratnagiri,Beni,Irrigation,1.934,16.891111,73.491667
+MH09MH0922,Jakhod,Nashik,Karanjadi N,Irrigation,2.34,20.739444,74.084167
+MH09LH0925,Lagam,Gadchiroli,,Irrigation,3.725,19.561111,79.895833
+MH09LH0927,Kumbhej,Solapur,,Irrigation,1.325,18.31,75.175
+MH09MH0928,Bharaj,,,Irrigation,2.31,20.320833,76.087778
+MH09MH0929,Shelbari,Dhule,,Irrigation,1.58,20.836944,74.143056
+MH09LH0930,Ajang,Nashik,Machill N,Irrigation,1.4,18.705833,76.596389
+MH09MH0320,Benikre,Kolhapur,Venganga,Irrigation,1.823,16.396389,74.237778
+MH09MH0321,Osargaon,,,Irrigation,1.376,16.200556,73.697778
+MH09MH0322,Walekhindi,Sangli,,Irrigation,4.13,17.181389,75.097778
+MH09MH0323,Ambeghar,,Bhogeshwar,Irrigation,2.543,18.733333,73.116667
+MH09MH0324,Lore,Sindhudurg,,Irrigation,2.836,16.386389,73.781111
+MH09LH0325,Pethsangvi,Osmanabad,Local Nalla,Irrigation,1.134,17.969167,76.551111
+MH09LH0326,Bhagimahari,Nagpur,,Irrigation,1.637,21.417778,79.130833
+MH09MH0328,Godada,Jalgaon Jamod,,Irrigation,1.9,21.098889,76.517778
+MH09MH0329,Ramshej,Nashik,Banganga,Irrigation,1.69,20.095833,73.766111
+MH09MH0332,Pota,Nanded,Local Nalla,Irrigation,1.754,19.313889,77.780556
+MH09LH0333,Naikwadi,Nashik,,Irrigation,1.08,20.094167,73.639167
+MH09MH0336,Sadrabadi,Amravati,,Irrigation,1.366,21.446667,76.803333
+MH09MH0337,Khadakjam,Nashik,,Irrigation,0.51,20.25,74.069444
+MH09MH0338,Kandali,Nanded,,Irrigation,1.255,19.185556,77.82
+MH09MH0339,Dongaste,Palghar,Tansa,Irrigation,4.029,19.5125,73.055833
+MH09LH0340,Rawangaon,Nanded,Lakhadi,Irrigation,1.384,19.371944,77.558056
+MH09MH0342,Ekurka,Latur,,Irrigation,1.641,18.491111,77.079722
+MH09MH0344,Kannamwargram,Wardha,,Irrigation,1.57,21.097222,78.52
+MH09MH0346,Shivanijat,Buldhana,,Irrigation,1.48,19.896389,76.593056
+MH09LH0347,Mulegaon,Beed,,Irrigation,1.664,18.718333,76.230833
+MH09MH0348,Karanji,Yavatmal,Local Nalla,Irrigation,2.94,20.149722,78.611389
+MH09LH0349,Ranisawargaon,Parbhani,Galati,Irrigation,1.273,18.85,76.876111
+MH09LH0350,Hoal,Beed,,Irrigation,1.925,18.712222,76.242778
+MH09LH0353,Zilpa,,,Irrigation,1.8,21.338889,78.698333
+MH09MH0354,Khand,Palghar,,Irrigation,4.76,19.773333,73.115
+MH09LH0355,Hajipirwadi,Aurangabad,,Irrigation,1.32,20.062778,74.932222
+MH09LH0356,Chorjawala,,,Irrigation,2.556,19.828889,77.090833
+MH09LH0357,Wadali,Parbhani,Local Nalla,Irrigation,3.075,19.620556,76.624167
+MH09MH0358,Burudakhe,Dhule,,Irrigation,1.47,21.160833,74.107778
+MH09LH0361,Bhutanihipparga,Nanded,Local Nalla,Irrigation,2.276,18.377222,77.490556
+MH09MH0363,Kari,Solapur,Local Nala,Irrigation,1.702,18.262778,75.926667
+MH09MH0364,Kelgaon,Aurangabad,,Irrigation,2.13,20.474444,75.509444
+MH09MH0365,Hatgaon-I,Jalgaon,,Irrigation / Water Supply,1.643,20.378333,74.84
+MH09MH0366,Giroli,Washim,Gokhi Nala,Irrigation,3.1,20.202222,77.464167
+MH09MH0368,Sarswati,Amravati,,Irrigation,7.23044,20.841667,77.985833
+MH09LH0369,Rampur,Solapur,Local Nala,Irrigation,3.1,17.647778,76.061667
+MH09MH0370,Bardari,Ahmednagar,,Irrigation,1.86493,19.114722,74.85
+MH09MH0371,Dahiwadi,Pune,,Irrigation,1.35,18.714167,74.3075
+MH09LH0372,Landgewadi,Sangli,,Irrigation,1.05,17.035278,74.829722
+MH09MH0373,Hatti,Dhule,,Irrigation,2.87,21.219444,74.348056
+MH09LH0376,Shemali,Nashik,,Irrigation,1.2,20.528333,74.251667
+MH09MH0378,Padawalkarwadi,Solapur,,Irrigation,2.99,17.192222,75.378333
+MH09MH0379,Dahikute,Nashik,Local Nala,Irrigation,3.57,20.626389,74.941389
+MH09MH0380,Bhalwani,Ahmednagar,,Irrigation,2.61,19.135556,74.567222
+MH09MH0382,Bhutwada,Ahmadnagar,Wincharna,Irrigation,3.37,18.784167,75.323333
+MH09MH0383,Chhawadi,Dhule,Pan,Irrigation,4.44,21.099167,74.498611
+MH09HH0384,Upper Vaitarana,Nasik,,Irrigation / Hydropower / Water Supply,353.96,19.814444,73.573056
+MH09HH0385,Panzara,Dhule,,Irrigation,43.41,20.933889,74.100556
+MH09MH0386,Yeralwadi,Satara,,Irrigation,32.8,17.525,74.4925
+MH09HH0387,Manyad,Jalgaon,,Irrigation,53.95,20.478056,74.795278
+MH09LH0389,Arasnal,Latur,,Irrigation,1.407,18.306389,77.028611
+MH09LH0390,Irrachiwadi,,,Irrigation,1.841,18.611944,75.789722
+MH09LH0392,Poip,Sindhudurg,Kasal,Irrigation,1.212,16.166667,73.585556
+MH09MH0394,Zilpi,Nagpur,,Irrigation,1.56,21.063333,78.869444
+MH09MH0395,Karve,Sangli,Ped,Irrigation,1.05,16.9825,74.181111
+MH09MH0396,Kotwalbordi,Nagpur,,Irrigation,1.717,21.213611,78.763611
+MH09LH0399,Sawangi,Wardha,Local Nalla,Irrigation,2.07,20.7175,78.593611
+MH09MH0400,Gaolandoh,Amravati,,Irrigation,1.626,21.444722,76.783056
+MH09LH0401,Chilgaon,Jalgaon,,Irrigation / Water Supply,0.809,20.696944,75.6125
+MH09MH0404,Bhose (Sangli),Sangli,,Irrigation,1.01,16.958333,74.746944
+MH09LH0407,Salsingi,,,Irrigation,1.373,20.919167,75.940556
+MH09MH0408,Kaneriwadi,Kolhapur,Local Nala,Irrigation,2.6002,16.629722,74.281944
+MH09LH0409,Anjandoh,Aurangabad,,Irrigation,1.34,19.983333,75.564167
+MH09LH0410,Morhal,Akola,,Irrigation,1.06,20.509167,77.407778
+MH09LH0411,Hanumantkheda,Aurangabad,Dudhana,Irrigation,1.405,20.479444,75.306389
+MH09MH0412,Guhaghar,Ratnagiri,,Irrigation,4.474,17.491667,73.219722
+MH09LH0414,Dudhad,Nanded,,Irrigation,2.42,19.326389,77.828889
+MH09MH0415,Jambutke,Nashik,,Irrigation,1.78,20.298333,74.015833
+MH09MH0416,Rohana,Washim,Arunavati,Irrigation,2.92,20.274444,77.476944
+MH09MH0417,Ghoti,Osmanabad,Chakravati,Irrigation,2.32,20.419444,78.284444
+MH09LH0418,Ambulga,Nanded,Parvati,Irrigation,1.152,18.815,77.243611
+MH09MH0419,Virkhel,Dhule,,Irrigation,0.8,20.655278,74.817222
+MH09LH0420,Kamalapur,,,Irrigation,2.323,19.226667,80.2225
+MH09MH0421,Pimpalkhuti,Yavatmal,Ramganga N,Irrigation,2.38,20.355556,78.511111
+MH09MH0422,Bhilavale,Raigad,,Irrigation,2.15,18.898889,73.273889
+MH09MH0423,Warshi,Nashik,,Irrigation,1.16,20.416667,74.082778
+MH09MH0425,Pimpri,Latur,Landlara Nala,Irrigation,2.195,18.422222,77.128333
+MH09LH0426,Shevaga,Jalgaon,,Irrigation,1.82,20.685556,75.935556
+MH09LH0427,Botezari,Nagpur,,Irrigation,2.485,20.745,79.328889
+MH09LH0428,Sorna,Bhandara,,Irrigation,6.172,21.436944,79.588889
+MH09MH0429,Kasarbalkund,Latur,,Irrigation,2.49,17.935556,76.850833
+MH09MH0430,Khandlay,Dhule,,Irrigation,1.593,21.005278,74.480556
+MH09LH0431,Bagheda,,,Irrigation,4.995,21.474444,79.656667
+MH09MH0432,Kothare,Dhule,,Irrigation,3.464,20.326389,73.994722
+MH09MH0433,Ambebara,Nandurbar,Varaskhal,Irrigation,2.37,21.583333,74.216667
+MH09LH0434,Govindwadi,Beed,,Irrigation / Industrial,8.077,19.239444,75.739444
+MH09LH0438,Vinchurni,Satara,,Irrigation,1.33,17.928889,74.427222
+MH09LH0440,Dongargaon,Nanded,,Irrigation,4.81,20.036944,74.666111
+MH09MH0445,Chulbandh,Gondia,,Irrigation / Fishing,20.53,21.223333,80.216111
+MH09LH0446,Hanamgaon,Solapur,,Irrigation,2.9,17.590833,76.036944
+MH09MH0447,Kacharewasti,,Dabucha Nala,Irrigation,3.137,17.367222,74.855556
+MH09LH0448,Autewadi,Ahmadnagar,Ambil,Irrigation,3.18986,18.623333,74.733333
+MH09MH0449,Paldhag,Buldhana,,Irrigation,9.14,20.596667,76.300556
+MH09LH0450,Dhamna,,,Irrigation,10.72,20.441667,75.894167
+MH09MH0451,Dina,Gadchiroli,,Irrigation,72.75,19.756111,80.118333
+MH09MH0452,Kanoli,Dhule,kanoli,Irrigation,11.9,20.662222,74.783889
+MH09MH0453,Nazare,Pune,,Irrigation,22.316,18.295833,74.192222
+MH09HH0454,Karanjwan,Nashik,,Irrigation / Hydropower,161.43,20.290278,73.779167
+MH09MH0455,Katepurna,Akola,,Irrigation / Water Supply / Industrial / Fishing,97.67,20.481111,77.156389
+MH09LH0457,Kallur,Latur,,Irrigation,1.194,18.472222,77.0825
+MH09MH0459,Panjra Bothli,Wardha,Rohokund Nala,Irrigation,2.05,20.905556,78.349722
+MH09LH0460,Salebardi,Bhandara,,Irrigation,1.592,20.904444,79.956667
+MH09MH0462,Bamnoli,,,Irrigation,2.53,18.674722,72.883333
+MH09LH0463,Adeli,Sindhudurg,Talvda,Irrigation,1.33,15.929444,73.728333
+MH09MH0464,Piparia,,Sur,Irrigation,1.389,21.163611,79.661667
+MH09MH0466,Umri,Wardha,,Irrigation,2.55,20.914167,78.404722
+MH09MH0469,Mohakhurd,Palghar,,Irrigation,4.89,19.75,73.101389
+MH09MH0473,Hingangaon (Satara),Satara,Nani,Irrigation,1.48,17.399444,74.3525
+MH09LH0475,Pimpalgaon Nath,Buldhana,,Irrigation,1.63,20.636667,76.326389
+MH09LH0477,Dhumalwadi,Satara,Local Nala,Irrigation,1.35,17.879167,74.479444
+MH09MH0478,Sondo,,,Irrigation,2.149,19.649444,79.255278
+MH09LH0479,Wakadi,Jalgaon,,Irrigation,2.576,20.654167,75.820833
+MH09LH0482,Khandezari,Nagpur,,Irrigation,1.694,20.715278,79.29
+MH09LH0484,Pimpalgaon Hande,Akola,Pinjar,Irrigation,1.37,20.456667,77.298056
+MH09LH0485,Zari,Latur,Local Nalla,Irrigation / Water Supply,1.992,18.595,76.794722
+MH09LH0490,Bhadbhadya,,Olara N,Irrigation,3.02,21.307778,79.965278
+MH09MH0491,Aundha,Hingoli,,Irrigation,1.791,19.525556,77.039444
+MH09LH0492,Nakhatwadi,Parbhani,,Irrigation,1.766,18.880556,76.627222
+MH09LH0495,Deodhari,,,Irrigation,2.066,19.675278,77.361389
+MH09MH0498,Morbe,Raigad,,Irrigation,3.22,19.069444,73.215833
+MH09LH0499,Takalgaon,Nanded,,Irrigation,1.445,19.056111,77.343333
+MH09LH0500,Ganori,Aurangabad,Phulmasta,Irrigation,2.32,20.05,75.333333
+MH09LH0501,Mugaon,,,Irrigation,1.0,18.384167,75.388333
+MH09LH0502,Pedgaon,Parbhani,Pingalgad N,Irrigation,2.617,19.281944,76.662222
+MH09LH0504,Shirasmani,Jalgaon,,Irrigation,1.759,20.774722,75.958056
+MH09LH0506,Nagthana,Bhandara,,Irrigation,3.11,21.393889,79.626944
+MH09MH0507,Waghdare,Aurangabad,,Irrigation / Water Supply,3.47,20.908333,75.933333
+MH09LH0508,Malwadi,Nashik,,Irrigation,2.0,19.813889,74.075
+MH09MH0510,Kadegaon,Sangli,Local Nala,Irrigation,2.503,17.288611,74.317222
+MH09MH0511,Pimpalgaon Chambhare,Akola,,Irrigation,2.993,20.488056,77.313889
+MH09MH0512,Ambikhalsa,Ahmednagar,,Irrigation,1.74,19.339167,74.181111
+MH09MH0513,Tippehalli,Sangli,,Irrigation,1.582,17.082778,75.191389
+MH09MH0514,Yeliv,Satara,,Irrigation,2.06,17.481667,74.339444
+MH09MH0515,Budaki,Dhule,,Irrigation,2.15,21.519167,74.875278
+MH09MH0518,Motsawanga,Washim,Local Nalla,Irrigation,5.43,20.254444,77.257222
+MH09LH0520,Lingnoor,Sangli,,Irrigation,2.43,16.821389,74.859722
+MH09MH0521,Kudala,Nanded,,Irrigation,4.88,19.041667,77.573889
+MH09MH0523,Tikhol,Ahmednagar,,Irrigation,2.43,19.663611,74.392222
+MH09MH0524,Kothurde,Raigad,,Irrigation,2.72,18.194167,73.396389
+MH09MH0525,Khadakmalegaon,Nashik,,Irrigation,0.51,20.168056,74.158333
+MH09LH0526,Wadgaon Tandli,Ahmednagar,,Irrigation,1.9057,18.913611,74.784444
+MH09HH0527,Kolkewadi,Ratnagiri,,Hydropower,36.22,17.473056,73.643889
+MH09MH0528,Ghodegaon,Ahmadnagar,,Irrigation,2.99,18.632222,74.758056
+MH09MH0529,Shegaon,Sangli,,Irrigation,8.08,17.149444,75.155556
+MH09MH0530,Nirguna,Akola,,Irrigation,32.29,20.341389,76.854444
+MH09MH0531,Karpara,Parbhani,,Irrigation,28.82,19.514444,76.630278
+MH09HH0532,Palkhed,Nashik,,Irrigation,20.13,20.188889,73.888333
+MH09LH0533,Khandala,Jalgaon,,Irrigation,1.224,20.59,77.880556
+MH09LH0534,Hadga,Latur,,Irrigation,1.484,18.188056,76.715556
+MH09MH0535,Sonpethwadi,Nanded,,Irrigation / Hydropower / Industrial / Fishing,1.605,18.676667,77.346389
+MH09LH0536,Gadhepimpalgaon,Aurangabad,,Irrigation,2.01,19.7125,74.900278
+MH09MH0537,Jaldhara,Nanded,,Irrigation,1.97,19.395278,78.105833
+MH09LH0538,Bhisi,Chandrapur,,Irrigation,2.29,20.635278,79.381111
+MH09LH0540,Anjagaon,Nagpur,,Irrigation,1.192,20.886389,78.866667
+MH09MH0541,Lahadevi,Wardha,Local Nalla,Irrigation,0.83,20.982778,78.293333
+MH09MH0542,Sawalikheda,Amravati,,Irrigation,1.249,21.354444,76.693889
+MH09MH0545,Nanda,Nagpur,,Irrigation,1.105,21.4325,78.746944
+MH09MH0546,Hudi,Nanded,,Irrigation,1.622,19.351667,78.003889
+MH09LH0548,Raibasa,Nagpur,,Irrigation,1.591,21.471389,78.841111
+MH09MH0549,Amboli,Sindhudurg,,Irrigation,3.66,19.995278,73.483611
+MH09MH0550,Hateri,Sindhudurg,,Irrigation,2.109,16.056667,73.76
+MH09LH0552,Gothangaon,Nagpur,,Irrigation,2.2,20.898333,79.544722
+MH09MH0554,Pimpalgaon,Yavatmal,Local Nalla,Irrigation,7.219,19.703056,77.784167
+MH09MH0555,Kalote Makoshi,,,Irrigation,4.34,18.864722,73.28
+MH09LH0562,Ambazari,Wardha,,Irrigation,2.24,20.96,78.316389
+MH09MH0563,Inambari,Peth,,Irrigation,2.47,20.263611,73.599722
+MH09MH0565,Harkul,Sindhudurg,,Irrigation,2.652,16.33,73.797778
+MH09LH0566,Khadkisim,Jalgaon,,Irrigation,1.246,20.578333,74.929167
+MH09LH0567,Moykhedadigar,,,Irrigation,1.867,20.740278,75.928889
+MH09MH0568,Gandhari,Buldhana,Local Nalla,Irrigation,2.4,19.871944,76.615
+MH09LH0569,Goradwadi,Sangli,Dabucha Nala,Irrigation,1.099,17.416111,74.895278
+MH09LH0570,Takalwadi,Parbhani,,Irrigation,1.512,18.939167,76.739444
+MH09MH0571,Pawashi,Sindhudurg,,Irrigation,3.256,16.023611,73.704722
+MH09MH0573,Mandwa,Amarawati,,Irrigation,4.101,21.528333,76.925278
+MH09LH0574,Manyarkhada,Jalgaon,,Irrigation,1.767,20.982222,75.620278
+MH09LH0575,Pardeshwadi,Aurangabad,Kham,Irrigation,2.193,19.815,75.209722
+MH09MH0578,Shalgaon,Sangli,,Irrigation,2.287,17.379444,74.326944
+MH09MH0579,Talsangi,,,Irrigation,1.364,17.430278,75.490556
+MH09MH0580,Asola,Washim,,Irrigation,3.56,20.2775,77.526944
+MH09MH0581,Khaperkheda,Nandurbar,,Irrigation,2.71,20.479444,74.715833
+MH09LH0582,Motewadi,Pune,,Irrigation,0.001,17.829167,74.936111
+MH09MH0583,Gobapur,Nashik,,Irrigation,2.25,20.439167,73.938333
+MH09MH0584,Bordaivat,Nashik,,Irrigation,1.97,20.459722,73.844444
+MH09MH0586,Raiwadi,Sangli,Local Nala,Irrigation,2.169,17.155278,74.903611
+MH09MH0587,Otur,Nashik,,Irrigation,2.55,20.604444,74.387778
+MH09MH0588,Devbhane,Dhule,,Irrigation,2.31,21.017778,74.771667
+MH09MH0589,Panchadhara,Wardha,,Irrigation,9.68,20.905833,78.607222
+MH09MH0590,Kanholibara,Nagpur,,Irrigation,22.213,20.940556,78.840556
+MH09MH0591,Dighanchi,Sangli,Man,Irrigation,4.04,17.534444,74.883056
+MH09HH0594,Adhala,Ahmednagar,,Irrigation,30.01,19.637778,74.0325
+MH09MH0595,Tiru,Latur,,Irrigation,23.32,18.555,77.057778
+MH09HH0596,Kamthikhairy (Pench),Nagpur,,Irrigation,180.984,21.460833,79.190278
+MH09HH0597,Jayakwadi,Aurangabad,,Irrigation / Hydropower / Water Supply / Industrial,2909.04,19.483056,75.368889
+MH09LH0598,Dahifal,,,Irrigation,1.863,18.588611,75.718056
+MH09LH0599,Chincholijoga,Latur,Local Nalla,Irrigation,2.643,18.110833,76.578333
+MH09LH0600,Pentipakka,Gadchiroli,Godavari,Irrigation,1.161,18.784722,80.029444
+MH09MH0602,Takalibhan,Ahmednagar,Local Nalla,Irrigation,5.58,19.589167,74.785
+MH09MH0604,Thakurwadi,Thane,,Irrigation / Water Supply,3.741,19.228889,73.419722
+MH09LH0605,Anji Borkhedi,Wardha,,Irrigation,2.26,20.901111,78.559444
+MH09MH0607,Sutarwadi,Raigad,,Irrigation / Water Supply,2.319,18.4225,73.284444
+MH09MH0608,Shirwal,Sindhudurg,,Irrigation,3.752,15.771667,73.983611
+MH09LH0609,Mondala,,,Irrigation,1.085,20.063889,76.861944
+MH09MH0610,Muchi,Yavatmal,,Irrigation,1.41,20.047778,78.611667
+MH09LH0611,Ghatshiras,Ahmednagar,Kusna N,Irrigation,0.828,19.1325,75.045556
+MH09LH0613,Kharabwadi,Beed,,Irrigation,1.22,18.983333,75.05
+MH09MH0614,Usgaon,Thane,,Irrigation / Water Supply,5.15,19.47,73.009167
+MH09LH0616,Khokarmoha,Beed,,Irrigation,1.415,18.978889,75.576111
+MH09LH0617,Jogaiwadi,Beed,,Irrigation,1.234,18.713889,76.383056
+MH09LH0618,Junone,,,Irrigation,1.38,20.949444,75.951944
+MH09HH1242,Patgaon,Kolhapur,Venganga,Irrigation / Hydropower / Industrial / Other Benefits,105.25,16.123333,73.931667
+MH09MH1243,Kayankanda,Dhule,,Irrigation,2.22,20.888889,74.405833
+MH09HH1245,Kasari,Kolhapur,,Irrigation,78.56,16.856944,73.794722
+MH09MH1247,Mogha,Latur,,Irrigation,7.892,18.716389,77.012222
+MH09MH1249,Adol,Washim,Adhal,Irrigation,15.27,20.1,76.983333
+MH09MH1250,Mandwadwadi,Nashik,,Irrigation,1.28,20.251944,74.586111
+MH09MH1251,Chikhalgi,Solapur,,Irrigation,8.74,17.290278,75.418889
+MH09HH1252,Shahanoor,Amravati,,Irrigation,47.85,21.2625,77.330278
+MH09MH1253,Lower Wunna (Nand),Nagpur,,Irrigation,62.182,20.726667,79.116389
+MH09MH1259,Punade,Raigad,,Irrigation,1.72,18.8375,73.031944
+MH09MH1260,Asurde,Ratnagiri,Mode,Irrigation,1.85,17.3625,73.515833
+MH09MH1262,Oturvaghadara,Pune,,Irrigation,2.063,19.274722,74.018611
+MH09MH1263,Shivani,Sangli,,Irrigation,1.69,17.011667,74.121389
+MH09MH1264,Taloshi,Nashik,,Irrigation,1.397,19.675833,73.612222
+MH09LH1265,Surabardi,Nagpur,,Irrigation / Water Supply / Fishing,2.365,21.157778,78.935556
+MH09MH1267,Dattapur,Osmanabad,,Irrigation,1.68,20.408056,78.321667
+MH09LH1268,Bhurikawathe,Solapur,,Irrigation,1.97,17.651389,76.405278
+MH09LH1269,Gaulane,Nashik,Local Nalla,Irrigation,1.04,19.916389,73.72
+MH09MH1272,Adare,Ratnagiri,Vaitarni,Irrigation,3.424,17.461111,73.569722
+MH09MH1275,Khaire,Raigad,,Irrigation,1.791,18.045556,73.341111
+MH09MH1276,Kuttarwadi,Ahmednagar,,Irrigation,1.814,19.231667,74.229722
+MH09MH1277,Fondshiras,Solapur,,Irrigation,2.92,17.926111,74.784167
+MH09MH1278,Vidrupa,Buldana,,Irrigation / Water Supply / Fishing,4.566,19.888056,76.315556
+MH09LH1279,Tervanmedhe,Sindhudurg,,Irrigation / Hydropower,2.026,15.782222,74.088333
+MH09MH1280,Lamkani,Nanded,,Irrigation,2.948,20.0,77.75
+MH09MH1281,Tithawali,Sindhudurg,,Irrigation,1.733,16.570556,73.683889
+MH09MH1282,Nagyasakya,Nashik,,Irrigation,15.62,20.350833,74.604722
+MH09MH1283,Pedgaon,Parbhani,Wagdara Nala,Irrigation,2.617,19.817222,77.239167
+MH09MH1284,Khirad,Nashik,,Irrigation,1.4,20.453889,73.788056
+MH09MH1286,Sanamtemb,Sindhudurg,Terekhol,Irrigation,2.45,15.983889,73.895278
+MH09MH1287,Chinchwad,Nashik,,Irrigation,1.529,20.086389,73.475
+MH09MH1289,Vihirgaon,Yavatmal,,Irrigation,3.17,20.232778,78.638611
+MH09LH1290,Pimpalgaon,Jalgaon,Local Nalla,Irrigation,7.219,21.449167,78.554167
+MH09LH1291,Hatola,Akola,Guodhari,Irrigation,2.26,20.499722,77.200556
+MH09MH1292,Khopad,,,Irrigation,1.863,17.542222,73.460278
+MH09LH1293,Pimpalkota Bholane,Jalgaon,Jhiri Nala,Irrigation,2.41,20.919444,74.983333
+MH09LH1294,Dafalapur,Sangli,Local Nala,Irrigation,1.39,16.988889,75.0675
+MH09MH1295,Morzalwadi,Beed,,Irrigation,1.47,18.939722,75.436111
+MH09MH1296,Uthala,Beed,,Irrigation,8.17,19.040833,75.520833
+MH09MH1297,Sakol,Latur,Gharni,Irrigation,12.689,18.308056,76.890556
+MH09MH1298,Tondapur,Jalgaon,,Irrigation / Water Supply,6.3022,20.571667,75.806111
+MH09MH1299,Vyghra Nalla,Buldhana,,Irrigation / Water Supply / Fishing,8.4,20.7975,76.056389
+MH09MH1301,Dhaur,Nashik,,Irrigation,1.72,20.265278,73.576944
+MH09MH1302,Daryachevadgaon,Kolhapur,,Irrigation,0.85,16.596389,74.227778
+MH09MH1303,Markand Pimpri,Nashik,,Irrigation,1.15,20.409167,73.938056
+MH09MH1306,Gopalwadi,Ratnagiri,Dhokiwada Nala,Irrigation,1.41,18.4,76.033056
+MH09LH1308,Bandgarwadi,Sangli,,Irrigation,2.06,16.941389,74.869444
+MH09MH1312,Khumari,Nagpur,Local Nalla,Irrigation,2.12,21.317222,78.851944
+MH09MH1313,Pakadiguddam,Chandrapur,,Irrigation,13.31,19.698611,79.043611
+MH09MH1314,Belpara,Ahmednagar,,Irrigation,6.994,19.008889,75.3275
+MH09MH1315,Torna,Buldana,,Irrigation / Flood Control,8.48,20.458333,76.726389
+MH09MH1316,Nagthana,Amarawati,Local Nalla,Irrigation,3.11,21.549444,78.259167
+MH09MH1318,Sangavishirval,Satara,Nira,Irrigation,1.335,18.131667,73.976389
+MH09HH1319,Upper Wardha,Amravati,,Irrigation / Water Supply / Industrial / Tourism / Flood Control / Fishing,678.27,21.274444,78.060556
+MH09MH1321,Konde,Ratnagiri,,Irrigation,1.741,16.596111,73.5675
+MH09MH1322,Shenwad,Nashik,,Irrigation,2.906,19.697778,73.640278
+MH09MH1324,Pimpurna,Palghar,,Irrigation,2.324,20.013333,73.1725
+MH09LH1325,Bola,Jalgaon,,Irrigation,1.309,20.78,75.033889
+MH09MH1328,Gangapuri,Jalgaon,,Irrigation,2.392,21.35,76.095278
+MH09LH1331,Ughadewadi,Solapur,,Irrigation,1.38,17.802222,75.075278
+MH09LH1332,Sawarkheda,Jalgaon,,Irrigation,2.156,20.748611,75.069167
+MH09MH1333,Sangavi,Ahmednagar,Adula,Irrigation,2.5,19.655833,73.884722
+MH09LH1334,Saikinalla,Nagpur,Amb,Irrigation,8.98,20.911111,79.188611
+MH09MH1336,Vadri,Jalgaon,,Irrigation,2.796,21.280833,75.685278
+MH09MH1337,Bokani,Latur,,Irrigation,9.458,18.306389,77.118056
+MH09MH1340,Jawalgaon,Solapur,Nagzari,Irrigation,29.6,18.015833,75.9025
+MH09MH1341,Tembhapuri,Aurangabad,,Irrigation / Water Supply / Fishing,21.27,19.746389,75.193611
+MH09LH1342,Hiwara,Jalgaon,Jambhul,Irrigation,1.99,20.605833,75.676111
+MH09MH1343,Arunawati,Yavatmal,,Irrigation / Water Supply / Fishing,198.39,20.120278,77.798056
+MH09MH1347,Borkhind,Nashik,,Irrigation,1.57,19.794167,73.860278
+MH09MH1348,Karandewadi,Sangli,Local Nala,Irrigation,1.374,17.364444,74.282778
+MH09MH1349,Tulyachapada,Palghar,,Irrigation,1.985,19.968333,73.416111
+MH09LH1353,Borgaon M.I. Tank,Solapur,,Irrigation,0.0708,18.136944,75.940278
+MH09LH1358,Rotha- I,Wardha,,Irrigation,2.05,20.757778,78.550556
+MH09LH1359,Rotha -Ii,Wardha,,Irrigation,1.07,20.760833,78.542778
+MH09HH1360,Kondivali,Ratnagiri,,Irrigation,4.685,17.65,73.383333
+MH09MH1361,Tangar,Ratnagiri,,Irrigation,3.575,17.874722,73.277778
+MH09MH1362,Patur,Akola,,Irrigation,2.08,20.395,76.924167
+MH09MH1364,Gunwati,,,Irrigation,6.117,18.953333,76.331389
+MH09LH1365,Bilur (Kesaral),Sangli,Ardakhi Halla,Irrigation,1.67,16.9375,75.154722
+MH09MH1366,Jangamhatti,Kolhapur,Honhal,Irrigation / Industrial,34.21,15.863889,74.290556
+MH09MH1367,Shivankhurd,Akola,,Irrigation,4.66,20.641667,77.441667
+MH09MH1369,Kalmeshwar,Buldhana,,Irrigation,5.24,20.251667,76.936944
+MH09MH1370,Bhogalwadi,Beed,,Irrigation,1.94382,18.928333,76.173889
+MH09MH1371,Takali,Amravati,,Irrigation / Flood Control,5.302,20.4575,78.103889
+MH09MH1373,Kasarsai,Pune,,Irrigation,17.3803,18.622222,73.665278
+MH09MH1375,Malkapur,,,Irrigation,0.945,18.368611,75.893889
+MH09HH1376,Waldevi,Nashik,,Irrigation / Hydropower,34.01,19.896667,73.680833
+MH09MH1377,Narayangad,Beed,,Irrigation,5.286,19.081389,75.750556
+MH09MH1378,Bramhanwada,Buldhana,,Irrigation,1.325,20.045,77.241111
+MH09MH1379,Tisgaon,Nashik,,Irrigation,1.95,20.255556,73.9575
+MH09MH1380,Mukane,Nashik,,Irrigation,214.16,19.825,73.658611
+MH09MH1382,Sankh,Sangli,Bor,Irrigation,19.93,17.082222,75.533333
+MH09LH1386,Sarekha,Nagpur,Local Nalla,Irrigation,1.4,21.471389,79.268333
+MH09MH1389,Olwan,Kolhapur,Local Nala,Irrigation,1.87,16.391667,73.852778
+MH09LH1391,Waghla-Ii,Jalgaon,,Irrigation / Water Supply,1.31,20.423056,75.128333
+MH09MH1393,Yenechiwandi,Kolhapur,Local Nala,Irrigation,1.55,16.175278,74.433056
+MH09MH1397,Gohe,Pune,Ghod,Irrigation,1.28901,19.071389,73.7325
+MH09MH1399,Terni,Kolhapur,Local Nala,Irrigation,3.48,16.126944,74.479444
+MH09LH1400,Dhavaleshwar,Sangli,Local Nala,Irrigation,2.64,17.263889,74.516667
+MH09MH1401,Thodga,Latur,,Irrigation,5.626,18.709444,76.975278
+MH09HH1404,Shil,Ratnagiri,,Irrigation,3.898,17.039444,73.345833
+MH09LH1407,Nashirabad,Jalgaon,,Irrigation,3.124,20.979167,75.645278
+MH09LH1408,Masalga,,,Irrigation,14.676,18.248611,76.715278
+MH09MH1409,Domri,Beed,,Irrigation,11.215,18.887222,75.548889
+MH09MH1410,Vishwamitri,Akola,,Irrigation,11.23,20.414444,76.770278
+MH09MH1411,Jam,Katol,,Irrigation / Water Supply / Industrial / Fishing,29.0,21.223889,78.638611
+MH09MH1412,Lodhe,Sangli,,Irrigation,4.64,17.084167,74.671111
+MH09MH1413,Ghorvadi,Pune,Rudragnaga,Irrigation / Water Supply / Fishing,1.912,18.305278,74.008889
+MH09MH1414,Ballalwadi,Pune,Pushpavanti,Irrigation,1.95,19.261944,73.91
+MH09MH1415,Vir Nalla,Pune,,Irrigation,2.554,18.120278,74.096667
+MH09MH1417,Vidhe,Thane,,Irrigation / Water Supply,1.6105,19.241111,73.484444
+MH09MH1418,Rawalgaon,Nashik,,Irrigation,1.33,20.141944,73.713889
+MH09MH1419,Aad,Nashik,,Irrigation,1.653,20.261111,73.600833
+MH09LH1421,Umari,,,Irrigation,2.69,20.0075,79.934167
+MH09LH1422,Bhasbhoran,,,Irrigation,2.983,20.15,79.705556
+MH09MH1423,Kunsawali,Osmanabad,,Irrigation,1.165,17.698333,76.3825
+MH09MH1425,Harangaon,Nashik,,Irrigation,5.14,20.323889,73.594722
+MH09MH1427,Padasali,Kolhapur,,Irrigation,6.91,16.7,73.843056
+MH09MH1431,Talegaon Trambak,Nashik,,Irrigation,4.25,19.937222,73.493333
+MH09LH1432,Pawana,Pune,Pauna,Irrigation / Water Supply,305.26,18.681944,73.494167
+MH09MH1437,Jondhalkheda,Jalgaon,,Irrigation,2.114,21.057778,76.336667
+MH09MH1438,Wai,Yavatmal,Local Nalla,Irrigation,9.313,20.083611,78.629444
+MH09MH1439,Warud,Yavatmal,Local Nalla,Irrigation,8.94,20.324722,78.523611
+MH09MH1440,Krishnapuri,Jalgaon,,Irrigation,2.74,20.5925,74.866111
+MH09LH1441,Palasnilgaon,Osmanabad,,Irrigation,5.68,17.741111,76.181944
+MH09MH1443,Andhali,Satara,,Irrigation,9.27,17.754722,74.499167
+MH09HH1444,Kadwa,Nashik,,Irrigation / Hydropower,54.47,19.768611,73.7925
+MH09MH1445,Bahula,Jalgaon,,Irrigation,20.032,20.699444,75.390278
+MH09MH1446,Lower Wunna (Wadgaon),Nagpur,,Irrigation / Water Supply,151.496,20.825833,79.035833
+MH09MH1447,Mankarnika,Beed,,Irrigation,11.59,19.0875,75.982222
+MH09LH1448,Belunki,Sangli,Local Nala,Irrigation,2.006,17.020278,75.045
+MH09LH1450,Kardi,Buldhana,,Irrigation,5.898,20.387222,75.980556
+MH09MH1451,Nawargaon,Yavatmal,,Irrigation,14.9843,20.075,78.769444
+MH09MH1452,Kesakarwadi,Kolhapur,,Irrigation,1.427,16.831667,73.733333
+MH09MH1453,Marnewadi,Pune,,Irrigation,0.874,18.478611,73.6375
+MH09MH1456,Here,Kolhapur,Dhotlikand,Irrigation,3.88,15.8825,74.175
+MH09MH1457,Kumari,Kolhapur,Local Nala,Irrigation,2.59,15.996111,74.303611
+MH09MH1458,Shere,Pune,,Irrigation,1.76,18.519444,73.558333
+MH09MH1460,Wawa,Raigad,,Irrigation / Water Supply,3.174,18.286111,73.161389
+MH09MH1462,Hingangaon (Sangali),,Navali Halla,Irrigation,7.56,17.4,74.343333
+MH09MH1465,Hanabarwadi,Kolhapur,Ambegol,Irrigation,2.67,16.294444,74.324722
+MH09MH1467,Sadagaon Ladachi,Nashik,Kashyapi R,Irrigation,5.89,20.104722,73.616667
+MH09MH1468,Gadaddeo,Dhule,,Irrigation,1.65,21.600278,74.840556
+MH09MH1469,Nandgaon,Osmanabad,,Irrigation,1.473,17.7525,76.324722
+MH09MH1472,Umarzari,Gondia,,Irrigation / Water Supply,6.102,21.163333,80.258056
+MH09LH1473,Anepemdara,Pune,,Irrigation,2.11488,19.188889,74.25
+MH09MH1474,Mahakoshi,Pune,,Irrigation,2.278,18.058056,73.790833
+MH09MH1475,Rayangan,Nandurbar,Rayangan,Irrigation,7.78,21.128611,73.921389
+MH09MH1476,Jalod,Dhule,,Irrigation,2.61,21.466111,74.7525
+MH09MH1478,Hatgaon-Ii,Jalgaon,,Irrigation,5.998,20.388611,74.841389
+MH09HH1479,Kashypi,Nashik,,Irrigation,52.698,20.071111,73.607778
+MH09MH1480,Ranmala,Dhule,Anvar,Irrigation,4.9,20.818333,74.782778
+MH09MH1482,Mandvi,Parbhani,,Irrigation,1.781,19.796667,78.265556
+MH09MH1483,Masrul,Buldana,,Irrigation,9.518,20.432778,75.9475
+MH09MH1484,Purnaneopur,,,Irrigation,11.88,20.389444,75.323611
+MH09MH1485,Panderi,Ratnagiri,Savitri,Irrigation,4.01,18.022222,73.214444
+MH09MH1486,Punegaon,Nashik,,Irrigation,20.39,20.356667,73.8375
+MH09MH1487,Sonwad,Dhule,,Irrigation,17.52,21.072778,74.612778
+MH09MH1489,Gurdhal,Latur,Lendi,Irrigation,3.765,18.383889,77.186111
+MH09MH1490,Narangi,Aurangabad,,Irrigation,13.29,19.934167,74.716667
+MH09MH1491,Bor Dahegaon,Aurangabad,,Irrigation,13.4,19.939167,74.897778
+MH09MH1494,Kalamsare,Jalgaon,Sonad,Irrigation / Water Supply / Fishing,6.919,20.676111,75.565278
+MH09MH1497,Nandari,Kolhapur,,Irrigation,3.21,16.788889,73.948056
+MH09MH1498,Harashi,Wardha,,Irrigation,1.747,21.0475,78.34
+MH09MH1499,Kumbhawade,Kolhapur,,Irrigation,5.61,16.791667,73.773611
+MH09MH1502,Khadakohol,Kolhapur,Local Nala,Irrigation,1.816,15.893056,74.271111
+MH09HH1503,Awashi,Ratnagiri,,Irrigation,11.151,17.891389,73.287222
+MH09MH1504,Dhanoli,Nashik,,Irrigation,4.92,20.575278,73.781944
+MH09MH1506,Dhangarwadi,Kolhapur,Hiranyakeshi,Irrigation,2.64,16.062778,74.0925
+MH09MH1507,Jamalewani,Nashik,,Irrigation,2.534,20.441667,73.807222
+MH09LH1510,Haladwadhona,Latur,Jalkot Nala,Irrigation,3.694,18.608611,77.217222
+MH09MH1513,Palaiguda,Nanded,,Irrigation,5.978,19.788889,78.076389
+MH09HH1514,Erandol,Kolhapur,Chitri,Irrigation,4.21,16.060278,74.177222
+MH09LH1515,Yesodi,Ahmednagar,,Irrigation,1.62,18.433056,74.868889
+MH09HH1516,Khirkund,Amravati,,Irrigation,5.608,21.220556,77.178889
+MH09MH1517,Vadiwale,Pune,,Irrigation / Water Supply / Industrial / Flood Control,40.87,18.820833,73.516944
+MH09HH1518,Nagewadi,Satara,,Irrigation,6.47,17.924444,73.859444
+MH09MH1520,Pimpalgaon Joge,Pune,Pushpavati,Irrigation,235.52,19.310278,73.881111
+MH09HH1522,Chaskaman,Pune,Bhima,Irrigation,241.69,18.960833,73.785556
+MH09MH1523,Jambnala,Yavatmal,,Irrigation,9.68,19.794167,77.657222
+MH09MH1525,Karivade,Sindhudurg,Terekhol,Irrigation,1.414,15.917778,73.86
+MH09MH1529,Malawandi,Pune,,Irrigation,3.687,18.655833,73.516944
+MH09MH1530,Nituur 2,Kolhapur,,Irrigation,4.38,16.006389,74.366944
+MH09MH1531,Shinde (Peth),,,Irrigation,1.22576,19.185,74.324167
+MH09MH1532,Kalasgade,Kolhapur,Kharal,Irrigation,1.91,15.832778,74.215833
+MH09HH1533,Kondoshi,Kolhapur,Local Nala,Irrigation,2.76,16.197222,74.009722
+MH09MH1534,Julugade-I,Kolhapur,Bandra,Irrigation,4.86,15.853611,74.227778
+MH09MH1535,Khamboli,Pune,,Irrigation,2.045,18.604167,73.585278
+MH09MH1537,Manoli,Kolhapur,,Irrigation,5.2,16.945278,73.801389
+MH09HH1538,Lakikatti,Kolhapur,,Irrigation,9.24,15.963611,74.335833
+MH09MH1539,Jamb,Osmanabad,Local Nala,Irrigation,1.095,18.5325,75.575833
+MH09HH1540,Bhegu,Nashik,,Irrigation,2.77,20.596667,73.793333
+MH09HH1541,Kadavi,Kolhapur,Kadvi,Irrigation,71.24,17.013889,73.875
+MH09HH1542,Warana,Sangli,,Irrigation / Hydropower / Water Supply / Industrial,974.18,17.136111,73.863889
+MH09HH1543,Kitwad,Kolhapur,Local Nala,Irrigation,5.55,15.9725,74.420278
+MH09HH1544,Temghar,Pune,,Irrigation / Hydropower / Water Supply,107.96,18.4525,73.540833
+MH09HH1546,Paleshwar,Kolhapur,,Irrigation,9.12,16.896389,73.879722
+MH09MH1547,Mahadikwadi,Sangli,,Irrigation,2.09,17.543333,74.866944
+MH09HH1548,Khandvan,Kolhapur,,Irrigation,6.92,17.047222,73.877778
+MH09MH1549,Dongargaon,,,Irrigation,14.178,19.605833,79.403333
+MH09HH1552,Gunjwani,Pune,,Irrigation / Hydropower,104.69,18.301944,73.624722
+MH09HH1553,Chilewadi,Pune,,Irrigation,25.3,19.343056,73.968333
+MH09HH1554,Niradevghar,Pune,,Irrigation / Hydropower,337.396,18.100556,73.723611
+MH09MH1556,Kar,Wardha,,Irrigation,25.96,21.228056,78.453889
+MH09HH1558,Dimbhe,Pune,Ghod,Irrigation / Hydropower / Water Supply / Flood Control / Fishing,382.06,19.096111,73.744167
+MH09HH1560,Wan,Akola,,Irrigation / Hydropower / Water Supply / Flood Control,83.46,21.183333,76.771944
+MH09MH1561,Yester,Latur,,Irrigation,2.162,18.771389,76.881944
+MH09MH1563,Patane,Kolhapur,Dhotlikand,Irrigation,4.53,15.868611,74.230556
+MH09LH0001,Dhamapur,Sindhudurg,,Irrigation / Water Supply,2.867,16.033333,73.594167
+MH09LH0003,Mudana,,,Irrigation,1.06,19.738611,77.759167
+MH09MH0007,Ekrukh,Solapur,,Irrigation,61.16,17.726667,75.905278
+MH09MH0008,Mayani,Satara,,Irrigation,1.46,17.441667,74.569444
+MH09MH0011,Shirsufal,Pune,,Irrigation,10.1,18.505,75.037778
+MH09HH0013,Khadakwasla,Pune,,Irrigation,85.31,18.439444,73.772222
+MH09MH0014,Ashti,Solapur,,Irrigation,23.01,18.796667,75.165278
+MH09MH0017,Mhaswad,Sangli,,Irrigation,47.88,17.583333,74.588333
+MH290MH3805,Devhari,,,Irrigation,3.104,20.638056,75.829444
+MH410MH3807,Amdapur,Yavatmal,Local Nalla,Irrigation,14.83,19.680278,77.924722
+MH401MH3810,Bhakuchiwadi,Sangli,Local Nala,Irrigation,7.39,17.360278,74.548611
+MH401MH3811,Jambhulani,Sangli,Dabucha Nala,Irrigation,3.039,17.410278,74.751111
+MH401LH3812,Malewasti,Sangli,,Irrigation,1.88,17.287778,74.8075
+MH401MH3813,Umrani,Sangli,,Irrigation,1.138,16.874722,75.250833
+MH404MH3814,Devibhoyare,,Padal,Irrigation,2.792,19.009167,74.320278
+MH429LH3815,Adgaon S.T.,Nanded,,Irrigation,1.111,19.012778,77.051111
+MH422MH3819,Dongargaon S.T,Latur,Patoda Nala,Irrigation,7.9,18.561667,77.198889
+MH422HH3820,Icchagavhan,Nandurbar,Local Nala,Irrigation,2.61,21.635833,74.060833
+MH430MH3821,Khumarinala,Nagpur,,Irrigation,5.1058,20.946111,78.869444
+MH423MH3822,Chondhi Lmi Project,Buldhana,,Irrigation / Water Supply / Fishing,8.4095,20.983889,76.631667
+MH411HH3823,Baglinga M I Project Tq Chikhaldara,Amravati,Datpari,Irrigation,7.28,21.36,77.3525
+MH605LH3824,Paras Barrage,Akola,,Industrial,10.04,20.719722,76.763611
+MH426LH3825,Agnawati,Jalgaon,,Irrigation,3.74,20.548056,75.214722
+MH422MH3826,Anandwadi Storage Tank,Latur,,Irrigation,2.027,18.569722,76.859722
+MH608LH3827,Ganeshpur Mi Tank,Buldana,Mahes,Irrigation,1.06,20.528056,76.502222
+MH520LH3828,Hiwra Lahe M.I. Tank,Washim,,Irrigation,1.59,20.495556,77.580278
+MH523LH3829,Nimgaon Mi,,,Irrigation,2.11,18.883056,76.318333
+MH520LH3832,Hatola  M.I. Tank,,Sakli Nala,Irrigation,2.15385,20.452222,77.635833
+MH402HH3833,M. I. Tank Upavade,Kolhapur,Local Nala,Irrigation,2.73,16.630278,74.03
+MH644MH3834,Shivsagar Dam,,,Water Supply,1.81,18.716389,73.377778
+MH658LH3836,Gip Dam,Thane,,Water Supply,2.27,19.173889,73.184444
+MH658LH3837,Palasdhari Dam,Raigad,,Water Supply,1.54,18.880278,73.320556
+MH658MH3838,Bhusi Dam,Pune,,Water Supply,0.593,18.7225,73.396389
+MH658MH3839,Rada Dam,Thane,,Water Supply / Fishing,0.298,19.654722,73.466944
+MH698LH3840,Sukanda Mi Tank,,,N/A,70.36,20.293889,77.973333
+MH431HH3841,Storage Tank Padmalay Ii,,,Irrigation,70.36,20.858333,75.423889
+MH431HH3842,Islampur Dam,Buldana,,Irrigation,0.0,21.030278,76.411667
+MH431HH3843,Bhagpur Lift Irrigation Scheme,,,Irrigation,188.5,20.951667,75.672778
+MH431MH3844,Lower Tapi Project (Padalase Dam),,,Irrigation,0.0,21.186944,75.000278
+MH431HH3845,Junone,,,Irrigation,0.0,20.950833,76.003889
+MH433MH3846,M.I.Tank Khekada,Nandurbar,,Irrigation,1.44,21.126944,73.666389
+MH433MH3847,M.I.Tank Mugdhan,Nandurbar,,Irrigation,2.73,18.783889,77.116667
+MH433MH3848,M.I.Tank Sulipada,Nandurbar,,Irrigation,1.82,21.151944,73.842778
+MH433MH3849,M.I.Tank Sonkhadaki,Nandurbar,,Irrigation,3.35,21.118056,73.875
+MH433MH3850,M.I.Tank Khokasa,Nandurbar,,Irrigation,1.52,21.047222,73.938056
+MH433MH3851,M.I.Tank Haldani,Nandurbar,,Irrigation,3.62,21.144444,73.9625
+MH433MH3852,M.I.Tank Shanimandal,,,Irrigation,3.307,21.262222,74.339722
+MH433LH3853,M.I.Tank Khadaki,Nandurbar,,Irrigation,1.45,21.232222,74.035556
+MH433MH3854,M.I.Tank Navali,Nandurbar,,Irrigation,1.75,21.255,74.108611
+MH433MH3855,M.I.Tank Kholghar,Nandurbar,,Irrigation,4.31,21.235833,74.141111
+MH433MH3856,M.I.Tank Thanepada,Nandurbar,,Irrigation,2.88,21.261389,74.293611
+MH433LH3857,M.I.Tank Pavle,Nandurbar,,Irrigation,1.88,21.373056,74.055278
+MH433LH3858,M.I.Tank Kokanipada,Nandurbar,,Irrigation,2.245,21.361111,74.1325
+MH433MH3859,M.I.Tank Dhanibara,Nandurbar,,Irrigation,1.74,21.238889,74.173611
+MH433MH3860,M.I.Tank Rozave,Nandurbar,,Irrigation,1.74,21.647778,74.219722
+MH433HH3861,M.I.Tank Singaspur,Nandurbar,,Irrigation,2.27,21.690556,74.362778
+MH433MH3862,M.I.Tank Padalpur,Nandurbar,,Irrigation,1.7,21.656667,74.234722
+MH433MH3863,M.I.Tank Gadawali,Nandurbar,,Irrigation,0.94,18.846667,77.060278
+MH433MH3864,M.I.Tank Shahane,Nandurbar,,Irrigation,1.88,21.602222,74.750833
+MH433LH3865,M.I.Tank Langadibhavani,Nandurbar,,Irrigation,0.97,21.570278,74.723611
+MH433MH3866,M.I.Tank Kondaval,Nandurbar,,Irrigation,1.88,21.510556,74.634444
+MH433MH3867,M.I.Tank Dudhakheda,Nandurbar,,Irrigation,3.6,21.561667,74.638889
+MH433HH3868,M.I.Tank Ranipur,Nandurbar,,Irrigation,3.49,21.751667,74.499444
+MH433MH3869,M.I.Tank Londhare,Nandurbar,,Irrigation,3.05,21.528889,74.604722
+MH433MH3870,M.I.Tank Mahupada,Nandurbar,,Irrigation,2.85,21.554444,73.910833
+MH433MH3871,M.I.Tank Umrani,Nandurbar,,Irrigation,0.94,21.848889,74.214167
+MH398MH3872,Talere Mi,Sindhudurg,,Irrigation,4.36,16.463333,73.635556
+MH292LH3399,Dhanori Mi,Osmanabad,,Irrigation,1.5,17.965556,76.400278
+MH292MH3400,Pargaon (Joge.)No.2,Beed,Local Nala,Irrigation,1.715,18.7975,75.165556
+MH292MH3401,Lohara Mi,Osmanabad,,Irrigation,2.16,17.975833,76.326667
+MH292MH3402,Belwadi St,Osmanabad,Moga Khurd Odha,Irrigation,1.17,17.9375,76.2975
+MH292MH3403,Malegaon (Pa) St,Osmanabad,,Irrigation,2.52,17.926667,76.373889
+MH292LH3405,Gopalwadi,,,Irrigation,1.41,18.416389,74.56
+MH292HH3406,Jewali S.T.No.1,Osmanabad,Benitura,Irrigation,1.492,17.899167,76.384167
+MH292HH3407,Jewali S.T.No.2,Osmanabad,,Irrigation,1.266,17.919167,76.383611
+MH292MH3408,Borgaon (Dh) M.I.,,,Irrigation,4.461,18.543056,75.846667
+MH292MH3409,Malkapur S.T.,Wardha,,Irrigation,1.07,21.225,78.180833
+MH292MH3410,Phulsangvi,Ahmadnagar,,Irrigation,2.859,19.120833,75.572778
+MH292LH3411,Naandgaon S.T.,,,Irrigation,1.42,18.453611,75.766944
+MH292LH3412,Jamb M.I.,Osmanabad,Local Nala,Irrigation,2.214,18.714167,76.773889
+MH292MH3413,Wangav St,Bid,,Irrigation,1.95,18.040556,75.703611
+MH292MH3414,Wadgaon Bhandarwadi St,Bid,,Irrigation,2.77,18.858611,75.826667
+MH292MH3415,Pipalwandi,Beed,Sindphana,Irrigation,4.15,18.946944,75.360556
+MH292MH3416,Hipparaga (Rava) St,Osmanabad,,Irrigation,1.453,17.959722,76.278333
+MH292MH3417,Bedarwadi,Beed,,Irrigation,2.45,18.972778,75.333333
+MH292LH3418,Umachwadi S.T.,,,Irrigation,1.486,18.588056,75.563889
+MH292LH3419,Kadknathwadi S.T.,,Sandas,Irrigation,1.138,18.406389,75.806389
+MH292LH3420,Wadala M.I.,Osmanabad,,Irrigation,5.232,18.071389,76.226944
+MH292LH3421,Khamaswadi M.I.,,,Irrigation,2.25,18.096667,76.115556
+MH292LH3422,Ghugi M.I.,,,Irrigation,1.906,18.245,76.284444
+MH292LH3423,Yeoti M.I.,,,Irrigation,1.095,18.272778,76.2475
+MH292LH3424,Sonegaon M.I.,,,Irrigation,1.932,18.243889,75.952222
+MH292LH3425,Walgud S.T.,,,Irrigation,1.16,18.188611,76.041667
+MH292LH3427,Kaudgaon S.T.,,,Irrigation,1.072,18.300556,76.032778
+MH292MH3428,Ambejawalga S.T.,,,Irrigation,1.2,18.233889,75.959444
+MH292LH3429,Kond S.T.,,,Irrigation,3.794,18.320833,76.2975
+MH292LH3430,Takali M.I.,,,Irrigation,1.489,20.086111,75.217222
+MH292LH3431,Keshegaon M.I.,,,Irrigation,2.018,18.086111,76.140556
+MH292MH3432,Upla S.T.1,,,Irrigation,1.166,18.238333,76.055
+MH292MH3433,Borgaon Raje S.T.,,,Irrigation,2.935,18.201944,76.21
+MH292LH3434,Khed S.T.,,,Irrigation,2.228,18.283333,76.033333
+MH292LH3435,Upla S.T.3,,,Irrigation,1.197,18.266667,76.5
+MH292MH3436,Chandapur,Beed,Borna,Irrigation,3.012,18.805278,76.554167
+MH292LH3437,Shekapur S.T.,,,Irrigation,2.697,18.15,76.1
+MH292MH3438,Malewadi,,,Irrigation,1.49,18.315,76.583611
+MH292MH3439,Gopalpur,Beed,Wap N,Irrigation,1.419,18.888333,76.386667
+MH292LH3440,Sanja S.T.1,,Savla Nala,Irrigation,2.106,18.178333,76.088889
+MH292LH3441,Sanja S.T.2,,,Irrigation,1.115,18.178333,76.088333
+MH292LH3442,Waruda S.T.,,,Irrigation,1.114,18.251667,76.112778
+MH292LH3443,Alani S.T.1,Osmanabad,,Irrigation,1.255,18.284167,76.997222
+MH292LH3444,Alani S.T.2,,,Irrigation,1.193,18.231667,76.026667
+MH292MH3445,Naholi,Bid,,Irrigation,1.082,18.681389,75.901944
+MH292LH3446,Bembali S.T.,,,Irrigation,2.182,18.173611,76.158611
+MH292LH3447,Khanapur M.I.,,,Irrigation,1.456,18.189167,76.004722
+MH292LH3448,Shiradhon M.I.,Osmanabad,,Irrigation,1.319,18.498056,76.178056
+MH292LH3449,Kothalwadi M.I.,Osmanabad,,Irrigation,4.493,18.535278,75.942222
+MH292LH3450,Devdhanora M.I.,Osmanabad,,Irrigation,1.358,18.46,76.114722
+MH292LH3451,Bhatsangavi S.T.,,,Irrigation,2.103,18.568333,75.9875
+MH292MH3452,Sarodi St,Osmanabad,Local Nalla,Irrigation,4.348,17.989722,76.6525
+MH292LH3453,Yedeshwari S.T.,,,Irrigation,1.092,18.365556,75.869167
+MH292MH3454,Undri (Jawalban),Beed,,Irrigation,5.289,18.673333,76.179444
+MH292LH3455,Narangwadi St,Osmanabad,,Irrigation,3.177,17.973611,76.612778
+MH292LH3456,Ghulewadi S.T.,Osmanabad,,Irrigation,1.46,18.628611,75.5175
+MH292LH3457,Girlgaon S.T.,,,Irrigation,1.368,18.621389,75.517222
+MH292MH3458,Koral St,Osmanabad,,Irrigation,1.266,17.886944,76.456944
+MH292LH3459,Selu M.I.,,,Irrigation,1.495,18.628611,75.867222
+MH292MH3460,Supatgaon St,Osmanabad,,Irrigation,1.099,17.8875,76.425
+MH292LH3461,Para S.T.1,Osmanabad,,Irrigation,1.28,18.626944,75.8225
+MH292MH3462,Kalnimbala Mi,Osmanabad,Local Nala,Irrigation,2.399,17.891944,76.512778
+MH292LH3463,Para S.T.2,Osmanabad,,Irrigation,1.22,18.631111,75.805278
+MH292LH3464,Bavi S.T.,,,Irrigation,1.477,18.513611,75.875556
+MH292LH3465,Shelgaon M.I.,,,Irrigation,1.377,18.497778,75.333889
+MH292MH3466,Dalimb St,Osmanabad,Local Nala,Irrigation,1.996,17.843333,76.497778
+MH292MH3467,Balsur St No.1,Osmanabad,,Irrigation,1.952,17.914167,76.541111
+MH292LH3468,Balsur St No.2,Osmanabad,Local Nala,Irrigation,1.403,17.914444,76.551111
+MH292LH3469,Wagdari St,Osmanabad,,Irrigation,1.211,17.911111,76.6475
+MH292LH3470,Bhikarsangavi St,Osmanabad,,Irrigation,5.825,17.764722,76.669444
+MH292MH3471,Kesarjawalga St No.2,Osmanabad,,Irrigation,1.245,17.665556,76.442778
+MH292MH3472,Gunjoti St,Osmanabad,Benithora,Irrigation,1.473,17.776389,76.582778
+MH292HH3473,Khasagi St,Osmanabad,,Irrigation,1.534,17.746944,76.576111
+MH292LH3474,Kader St,Osmanabad,,Irrigation,1.484,17.775833,76.558889
+MH292VH3475,Gunjotiwadi St,Osmanabad,Benithora,Irrigation,1.35,17.779167,76.601667
+MH292MH3476,Murali St,Osmanabad,,Irrigation,3.332,17.781111,76.530833
+MH292MH3477,Kolsur Mi,Osmanabad,,Irrigation,5.303,17.8075,76.734167
+MH292MH3478,Talmodwadi St,Osmanabad,,Irrigation,1.245,17.844444,76.750278
+MH292MH3480,Ghagarwada,Beed,,Irrigation,2.784,18.844444,76.044444
+MH292LH3481,Dagaddhanora St,Osmanabad,,Irrigation,8.694,17.730278,76.692222
+MH292LH3482,Khandala,Osmanabad,,Irrigation / Water Supply / Fishing,6.257,17.781944,76.302778
+MH292HH3483,Satana,Aurangabad,,Irrigation,1.38,19.864722,74.780833
+MH292MH3484,Murambi,Beed,,Irrigation,5.689,18.695556,76.498056
+MH292HH3485,Gavlishivra,Aurangabad,Narli,Irrigation,2.18,19.886389,75.075278
+MH292MH3486,Kolhi,Aurangabad,Koli,Irrigation,3.64,20.055833,74.825278
+MH292MH3487,Ghatnandur,Beed,,Irrigation,1.149,18.761944,76.556389
+MH292MH3488,Deogaon,Parbhani,,Irrigation,7.16,19.737222,76.348056
+MH292LH3489,Sindfal S.T.,Osmanabad,,Irrigation / Water Supply,1.967,18.179167,76.015
+MH292LH3490,Apsinga S.T.,Osmanabad,,Irrigation,1.28,18.201944,76.018333
+MH292LH3491,Hangarga (Tul) S.T.,Osmanabad,,Irrigation,2.031,17.981111,76.127222
+MH292LH3492,Banchai M.I.,Osmanabad,Local Nala,Irrigation,1.216,17.982222,76.067222
+MH292MH3493,Tandulwadi,Beed,,Irrigation,2.726,19.832778,76.158333
+MH292LH3494,Khandala S.T.,Osmanabad,,Irrigation,1.372,18.025556,76.185
+MH292MH3495,Wadgaon (L) S.T.,Osmanabad,,Irrigation,1.274,18.021667,76.16
+MH292LH3496,Tadwala S.T.,Osmanabad,,Irrigation,1.515,18.003889,76.096944
+MH292LH3499,Kumbhari (K) S.T.,Osmanabad,,Irrigation,2.505,17.910833,75.987222
+MH292LH3500,Dev Kurali S.T.,Osmanabad,,Irrigation,1.29,17.850278,76.04
+MH292HH3501,Chapaner,Aurangabad,,Irrigation,1.957,20.183333,75.065556
+MH292LH3502,Takali,Aurangabad,,Irrigation,5.302,20.128611,75.225833
+MH292MH3505,Tisgaon,Aurangabad,,Irrigation,1.95,19.873056,75.258333
+MH292MH3506,Devhari (Soyegaon),Aurangabad,,Irrigation / Water Supply,1.907,20.559167,76.347222
+MH292MH3507,Karla (Karla),Latur,Tirna,Irrigation,1.639,18.093056,76.629444
+MH292LH3509,Deogaon 2,Aurangabad,,Irrigation / Water Supply,1.474,19.750833,76.3225
+MH292MH3510,Ambegaon,Parbhani,,Irrigation,1.86,18.439167,73.842222
+MH292MH3511,Aurad Latur Type Barrage,Latur,,Irrigation,3.669,18.056111,76.916111
+MH292MH3512,Tagarkheda L. T. Barrage,Latur,,Irrigation,0.772,18.063333,76.943333
+MH292MH3513,Madansuri L. T. Barrage,Latur,,Irrigation,1.742,18.048889,76.719722
+MH292MH3514,Hanmantwadi Storage Tank,,Manjra,Irrigation,1.682,18.135833,76.900278
+MH292MH3515,Hangarga Storage Tank,,,Irrigation,4.227,18.109722,76.841667
+MH292MH3516,Charthana,Parbhani,,Irrigation,1.966,19.6375,76.555
+MH292MH3517,Shivli,,,Irrigation,1.54,18.229722,76.33
+MH292MH3518,Dapegaon,Latur,,Irrigation / Water Supply,7.2,18.151944,76.485556
+MH292LH3519,Kodari,Parbhani,,Irrigation,2.764,18.832222,76.685833
+MH292MH3520,Khuntegaon,Latur,,Irrigation,4.988,18.085556,76.1425
+MH292MH3521,Panchincholi S.T.,Latur,Local Nalla,Irrigation,1.261,18.291389,76.649167
+MH292MH3522,Sarola Sonwati S.T.,Latur,Local Nalla,Irrigation,2.199,18.416667,76.644444
+MH292MH3523,Wanjarkheda Barrage,Latur,,Irrigation / Water Supply,3.606,18.548333,76.365556
+MH292MH3524,Wangdari Barrage,Latur,,Irrigation,0.843,18.546111,76.404444
+MH292MH3525,Limbala Barrage,Latur,,Irrigation,0.283,18.057778,76.7575
+MH292MH3526,Killari No.2 Barrage,Latur,,Irrigation,1.3041,18.041667,76.6325
+MH292LH3527,Ner,,,Irrigation,1.35,20.474444,77.863611
+MH292LH3528,Pokhari,Jalna,Khadki Nala,Irrigation,2.229,19.709722,76.314444
+MH292LH3529,Pangari,Jalna,,Irrigation,2.39,19.530556,76.3925
+MH295MH3530,Kurje,Dahanu.,,Irrigation,39.05,20.091944,72.938333
+MH295HH3531,Nandgavhan,,,Irrigation,0.0,20.066944,77.652222
+MH295HH3532,Nilona,,,Water Supply,6.89,20.325833,78.146667
+MH295HH3533,Chapdoh,,,Irrigation,13.12,20.260278,78.213333
+MH295LH3534,Sakhre,Palghar,Suseri N,Water Supply,4.07,19.909167,72.813333
+MH295MH3535,Talegaon,,,Irrigation,0.0,18.724444,73.666667
+MH295LH3536,Umate,,,Water Supply,2.44,18.554444,73.023056
+MH295MH3537,Nandvipurar,,,Irrigation,0.38,18.106944,73.283056
+MH295HH3538,Motinala,,,Irrigation,1.69,20.862222,74.7475
+MH295HH3539,Malmatha,,,Water Supply,0.004,20.738889,74.48
+MH295MH3540,Barvi,Thane,,Irrigation,340.48,19.190556,73.335833
+MH295MH3541,Savitri,Raigad,,Water Supply / Industrial,29.45,17.979722,73.480833
+MH295LH3542,Murbadi,Thane,,Water Supply,1.6,19.222222,73.471111
+MH295LH3543,Ransai,Raigad,,Water Supply,10.0,18.895556,73.068611
+MH295HH3545,Nimn Man,Akola,,Industrial,10.46,20.6575,76.780556
+MH295LH3546,Kham,,,Water Supply,2.97,19.938056,75.356667
+MH295HH3547,Over (Harsul),,,Water Supply,0.0,19.925556,75.331667
+MH295MH3548,Dedargaon,,Anvar,Irrigation,3.39,20.789722,74.777222
+MH295LH3550,Kalamba,,Katyani Nala,Irrigation,2.75,16.657778,74.212222
+MH295MH3551,Ambazari,,Krishna Nala,Irrigation,2.24,21.039167,78.828333
+MH295LH3552,Gorewada,,Pioli Nadi,Irrigation,8.84,21.198056,79.045556
+MH295VH3553,Chehedi,Nashik,,Irrigation,3.88,19.931111,73.858333
+MH295HH3554,Talwade,,,N/A,1.174,20.385833,74.321111
+MH295MH3555,Pelhar,Palghar,Tungar Nala,Water Supply,3.68,19.443611,72.896389
+MH295MH3556,Modaksagar,Thane,,Water Supply,204.98,19.670278,73.290833
+MH295LH3557,Tansa,Thane,,Water Supply,184.6,19.556111,73.256111
+MH295LH3558,Middle Vaitarna,Palghar,,Water Supply,203.293,19.705556,73.433889
+MH295LH3559,Vihar,Mumbai Suburban,,Water Supply,41.41,19.143611,72.9
+MH295LH3560,Tulsi,Mumbai,,Water Supply,1.967,17.966667,73.222778
+MH295MH3561,Pise,Thane,Bhatsai,Water Supply,4.277,19.314444,73.183889
+MH295LH3562,Morbe,Raigad,,Irrigation / Water Supply,190.89,18.908333,73.25
+MH295MH3563,Jaisinghrao Tank,,Dudhganga,Irrigation,0.0,16.593611,74.310556
+MH295LH3564,Panval,Ratnagiri,Panval,Irrigation,0.0,17.004167,73.413333
+MH295HH3565,Nargol,,,Irrigation,0.0,17.757778,73.240278
+MH295HH3566,Dehrang,Raigad,,Water Supply,3.57,19.031944,73.245
+MH295MH3567,Ghanewadi,,,Water Supply,10.0,19.916944,75.86
+MH295MH3568,Banshelki,,Madan,Irrigation,1.3,18.358889,77.093611
+MH295HH3569,Barabangla,,,Irrigation,105.0,19.701389,73.563611
+MH295LH3570,Waghdardi,,,N/A,3.11,20.2475,74.404167
+MH295LH3571,Dahegaon,,,Irrigation,3.39,20.176111,78.725278
+MH295LH3572,Mulshi Gravity,Mulshi,,Hydropower,752.76,18.525278,73.511944
+MH295HH3573,Thokarwadi Gravity Dam,Pune,,Hydropower,363.7,18.864722,73.568611
+MH295MH3574,Lonavala,Pune,,Hydropower,11.78,18.741944,73.404722
+MH295HH3575,Shirwata,Pune,,Hydropower,212.97,18.810278,73.480278
+MH295MH3576,Walvhan Gravity Dam,Pune,,Hydropower,72.55,18.764722,73.424444
+MH295LH3577,Kundali,Pune,,Hydropower,7.14,18.845,73.485833
+MH295MH3578,Ambawane,Pune,,Irrigation / Tourism,8.575,18.175,73.87
+MH295MH3579,Visakhar,,,Water Supply,4.208,18.611944,73.41
+MH295HH3580,Kolavli,Pune,,Water Supply,0.0,17.9675,73.223333
+MH295LH3581,Upper Tank,Pune,,Irrigation,0.0502,18.534167,73.730278
+MH295HH3582,Sir Pirajirao Tank,,,Irrigation,2.91,16.391667,74.208889
+MH295MH3583,Dasave,Mulshi,,Irrigation,0.0,18.397778,73.502778
+MH295MH3584,Gadli,,Mutha,N/A,0.0,18.389444,73.457222
+MH287LH3585,Nimgaon Mhalungi M.I.Tank,Pune,,Irrigation,0.003,18.729167,74.202778
+MH287LH3586,Dhaval,Satara,,Irrigation,1.08,17.8975,74.308889
+MH287LH3587,Varvand,Pune,,Irrigation / Water Supply / Industrial / Fishing,5.55,18.433611,74.418333
+MH287LH3588,Karanjgaon,Kolhapur,Dhotlikand,Irrigation,3.5,15.900278,74.241667
+MH287LH3589,Kasarde,Kolhapur,Local Nala,Irrigation,4.28,16.929722,73.862222
+MH287LH3590,Pingali Mi Tank,Satara,Man,Irrigation,2.39,17.687778,74.538056
+MH287LH3591,Jambhulani Mi Tank,Satara,Local Nala,Irrigation,2.4,17.566667,74.766667
+MH286LH3594,Babhulgaon,Solapur,,Irrigation,6.4,18.316389,75.777222
+MH286LH3595,Talsangi New,Solapur,,Irrigation,1.055,17.432222,75.489167
+MH286LH3596,Chincholijoga,Solapur,Local Nala,Irrigation,3.81,17.480278,75.173889
+MH286LH3597,Bori,Solapur,,Irrigation / Water Supply / Flood Control / Fishing,23.294,17.617222,76.217222
+MH286LH3598,Rajuri,Solapur,Bopale Bet,Irrigation,2.52,18.345833,75.004444
+MH286LH3599,Nerle,Solapur,,Irrigation,2.747,18.279167,75.338611
+MH286LH3600,Veet,Solapur,,Irrigation,2.53,18.362222,75.138611
+MH286LH3601,Hingani (K),Solapur,Kumbhargaon Nala,Irrigation,2.22,18.313889,74.937778
+MH286LH3602,Kondej,Solapur,,Irrigation,1.791,18.281944,75.1975
+MH286LH3603,Mangi,Solapur,,Irrigation,30.72,18.460278,75.170833
+MH286LH3604,Parewadi,Solapur,Bopale Bet,Irrigation,5.194,18.305,74.970278
+MH286LH3605,Sangavi,Solapur,Nira,Irrigation,2.5,18.047222,74.465833
+MH286LH3606,Nimgaon (Madha),Solapur,,Irrigation,1.73,18.055833,75.267222
+MH286LH3608,Mohari,Ahmadnagar,,Irrigation,1.76,18.669722,75.489722
+MH286LH3609,Bhutwada New,Ahmadnagar,,Irrigation,1.37,18.782778,75.3275
+MH286LH3610,Walki,Ahmednagar,,Irrigation,3.08,18.960833,74.723333
+MH288LH3612,Aktitola,Gondia,Lamba Nala,Irrigation,2.147,20.883333,80.510278
+MH288LH3613,Rajoli,,Dhobal Nala,Irrigation,1.05,20.693056,80.231111
+MH288LH3614,Gudhari,Bhandara,Doda Nala,Irrigation,1.897,21.1,79.923611
+MH288LH3615,Tambegadi Mendha,,,Irrigation,1.506,20.204167,79.782222
+MH288LH3616,Maulzari,,,Irrigation,2.43,20.049444,79.568056
+MH288LH3617,Wakeshwar,Nagpur,Local Nalla,Irrigation,2.131,20.972778,79.051667
+MH288LH3618,Urkudapar,Nagpur,,Irrigation,4.935,20.629167,79.218611
+MH288LH3619,Chichala,Nagpur,Local Nalla,Irrigation,2.265,20.758333,79.340278
+MH288LH3620,Karhandla,Nagpur,,Irrigation,3.065,20.846389,79.414722
+MH288LH3621,Pandharabodi,Nagpur,,Irrigation,13.86,20.825,79.281389
+MH288LH3622,Wena,Nagpur,,Irrigation / Water Supply / Industrial / Fishing,23.567,21.143056,78.87
+MH288LH3623,Madhuganga,Nagpur,,Irrigation,4.885,21.311944,78.801667
+MH288LH3624,Ashti,Wardha,,Irrigation,1.72,21.208056,78.193056
+MH288LH3625,Dongargaon,Solapur,Local Nala,Irrigation,1.52,17.441111,75.428889
+MH288LH3626,Junewani 2,,,Irrigation,1.573,21.277222,78.523056
+MH288LH3627,Kesarnala,Nagpur,,Irrigation,4.3,21.365278,78.835278
+MH289LH3628,Shirale,Nashik,,Irrigation,1.904,20.273333,73.503611
+MH290LH3629,Sulwade,Dhule,,Irrigation,65.07,21.290556,74.776944
+MH290LH3630,Pimpri,Jalgaon,Vang,Irrigation,2.195,20.655,75.909722
+MH290LH3631,Gondegaon,Jalgaon,Gogdi,Irrigation / Water Supply,2.435,20.676667,75.666389
+MH290LH3632,Lamkani,Dhule,,Irrigation,2.948,21.091944,74.538333
+MH291LH3633,Sukali,Wardha,Local Nalla,Irrigation,11.93,20.8675,78.468889
+MH292LH3634,Pimparkheda,Jalna,Mantha N,Irrigation,1.54,19.721667,76.376389
+MH292LH3635,Sirpur,Jalna,,Irrigation,171.1,19.883333,76.433333
+MH292LH3636,Dhoksal,Jalna,,Irrigation,1.63,19.736667,76.348333
+MH292LH3637,Pimpalgaon Kolte,,Khatkali Nala,Irrigation,1.2329,20.083889,75.617222
+MH292LH3638,Pralhadpur,,Khelna,Irrigation,1.2528,20.301111,75.756389
+MH292LH3639,Kalyan Girija,Jalna,Girja,Irrigation,11.1746,19.830833,76.161667
+MH292LH3640,Tandulwadi (Palam),,,Irrigation / Water Supply,2.257,18.850278,76.940556
+MH292LH3641,Apegaon H.L.Barrage,Aurangabad,Godavari,Water Supply,7.129,19.441667,75.483611
+MH292LH3642,Khelna,Aurangabad,,Irrigation,12.6,20.396389,75.653611
+MH292LH3643,Kunjkheda,,Local Nalla,Irrigation,1.04,20.245833,75.194167
+MH292LH3644,Anjana Palshi,Aurangabad,,Irrigation,1.555,20.291944,75.319722
+MH292LH3645,Dindegaon M .I.,Osmanabad,Local Nala,Irrigation,3.282,17.844722,76.131667
+MH292LH3646,Kalegaon S.T.,Latur,,Irrigation,6.041,18.725833,76.912778
+MH292LH3647,Dhekri St,Osmanabad,Local Nala,Irrigation,1.908,18.027222,76.006944
+MH292LH3648,Koregaon Mi,Osmanabad,,Irrigation,4.612,17.858333,76.633333
+MH292LH3649,Hipparga (R) Mi,Osmanabad,Bendkal Odha,Irrigation,1.714,17.975833,76.256389
+MH292LH3650,Kesarjawlaga St -1,Osmanabad,,Irrigation,1.992,17.663889,76.468611
+MH292LH3651,Diggi,Osmanabad,Benithora,Irrigation,1.598,17.716944,76.69
+MH292LH3652,Benitura Mp,Osmanabad,Benithora,Irrigation,12.813,17.793889,76.46
+MH292LH3653,Turori Mp,Osmanabad,,Irrigation,10.378,17.800833,76.680278
+MH292LH3654,Achler St,Osmanabad,Local Nala,Irrigation,1.296,17.724167,76.386667
+MH292LH3655,Chi-Umerga,Osmanabad,,Irrigation,1.574,17.704167,76.105278
+MH292LH3656,Alur Mi,Osmanabad,Local Nala,Irrigation,1.123,17.679444,76.433056
+MH292LH3657,Koregaonwadi Mi,Osmanabad,,Irrigation,1.434,17.868056,76.607778
+MH292LH3658,Hangarga (Tul) Mi,Osmanabad,Bori,Irrigation,2.02,18.001667,76.095833
+MH292LH3659,Wagholi M.P.,,,Irrigation,7.246,18.251389,76.113056
+MH292LH3660,Ambehol S.T.,,Local Nala,Irrigation,4.15,18.161667,75.988611
+MH292LH3661,Pohaner M.I.,,Savla Nala,Irrigation,1.167,18.215278,76.023611
+MH292LH3662,Watefal S.T.,Osmanabad,,Irrigation,4.266,18.463056,75.4125
+MH292LH3663,Mandwa M.I.,,,Irrigation,1.892,18.516667,75.833333
+MH292LH3664,Wadaji S.T.,,,Irrigation,1.753,18.481667,75.780556
+MH292LH3665,Yermala S.T.,,,Irrigation,1.409,18.386944,75.849722
+MH292LH3666,Pathrud M.I.,Osmanabad,,Irrigation,2.352,18.563333,75.533889
+MH292LH3667,Wakwad S.T.,Osmanabad,,Irrigation,0.998,18.534722,75.700556
+MH292LH3668,Sangmeshwar M.P.,,,Irrigation,16.82,18.663333,75.619444
+MH292LH3669,Chorakhali S.T.,,Local Nala,Irrigation,3.434,18.339444,75.904167
+MH292LH3670,Gaosud M.I.,,Local Nala,Irrigation,1.701,18.126111,76.033056
+MH292LH3671,Sakat M.P.,,,Irrigation,14.49,18.385,75.508611
+MH292LH3672,Arsoli M.I.,Osmanabad,,Irrigation,9.231,18.436389,75.721944
+MH292LH3673,Raigavhan M.P.,Osmanabad,Murud Nalla,Irrigation,12.703,18.490833,76.259444
+MH292LH3674,Gormala M.I.,Osmanabad,Local Nala,Irrigation,1.289,18.474444,75.595
+MH292LH3675,Dhoki M.L.,,,Irrigation,2.21,18.399444,76.085556
+MH292LH3676,Tintraj M.I.,,,Irrigation,1.393,18.600278,75.494722
+MH292LH3677,Khandeshwar M.P.,Osmanabad,,Irrigation,10.84,18.505,75.422778
+MH292LH3678,Raghuchiwadi M.I.,,Local Nala,Irrigation,2.07,18.150556,76.017778
+MH292LH3679,Terna M.P.,,,Irrigation / Water Supply / Industrial,20.554,18.328889,76.122778
+MH292LH3680,Walgud M.I.,,,Irrigation,1.62,18.25,75.0
+MH292LH3681,Chandani M.P.,,,Irrigation,23.78,18.25,75.536111
+MH292LH3682,Khasapur M.P.,Osmanabad,,Irrigation,13.59,18.304722,75.491667
+MH292LH3683,Chera S.T 1,Latur,Local Nalla,Irrigation,1.881,18.67,77.1125
+MH292LH3684,Gudsur,Latur,,Irrigation,1.939,18.526111,77.128611
+MH292LH3685,Anantwadi,Latur,,Irrigation,2.443,18.2075,76.939167
+MH292LH3686,Mandurki St,Latur,,Irrigation,1.332,18.497778,76.912778
+MH292LH3687,Sangamwadi Mi,Latur,Local Nalla,Irrigation,8.554,18.494167,76.985278
+MH292LH3688,Morwad St,Latur,,Irrigation,2.402,18.597222,76.458333
+MH292LH3689,Karepur St,Latur,Local Nalla,Irrigation,2.15,18.6175,76.707222
+MH292LH3690,Yeldari,,Local Nalla,Irrigation / Water Supply,1.325,18.810556,76.828889
+MH292LH3691,Renapur M.P.,Latur,Rena,Irrigation,21.685,18.601111,76.596389
+MH292LH3692,Rachnnawadi Mi,Latur,,Irrigation,5.327,18.509444,76.971111
+MH292LH3693,Devarjan,Latur,Local Nalla,Irrigation,12.412,18.332222,76.994722
+MH292LH3694,Ganjur Mi,Latur,Adol Nala,Irrigation,1.498,18.480556,76.733333
+MH292LH3695,Bothi Mi,Latur,,Irrigation,1.819,18.497222,76.923889
+MH292LH3696,Kanherwadi,Beed,,Irrigation,3.294,18.795556,76.494444
+MH292LH3697,Pimpala,Beed,Bindusura,Irrigation,1.5,19.078056,75.580833
+MH292LH3698,Madalmohi,Beed,,Irrigation,1.117,19.142778,75.706111
+MH292LH3699,Mainda,Beed,Local Nalla,Irrigation,1.72,19.0125,75.991667
+MH292LH3700,Karchundi St,Bid,Bindusura,Irrigation,2.902,18.892778,75.699167
+MH292LH3701,Dokewada St,Bid,,Irrigation,8.92,18.9225,75.672778
+MH292LH3702,Golangri Minor Irrigation Tank,Bid,Local Nalla,Irrigation,1.89,18.730556,75.641389
+MH292LH3703,Massawadi Minor Tank,Bid,Local Nalla,Irrigation,1.582,18.789444,75.701111
+MH292LH3704,Khatkali Minor Tank,Bid,Local Nalla,Irrigation,2.279,18.875833,75.760556
+MH292LH3705,Bendsura Mi Project,Bid,,Irrigation,7.9,18.913056,75.738333
+MH292LH3706,Kambli ( Medium),Beed,Bindusura,Irrigation,2.077,18.933056,75.010556
+MH292LH3707,Koyal,Beed,,Irrigation,1.337,18.8275,74.947778
+MH292LH3708,Balewadi,Beed,,Irrigation,2.073,18.69,75.136111
+MH292LH3709,Wasantwadi,Beed,,Irrigation,1.48,18.833333,75.363889
+MH292LH3710,Bhurewadi,Beed,,Irrigation,1.93,18.826111,75.334167
+MH292LH3711,Lambarwadi,Beed,,Irrigation,2.02,18.838056,75.320833
+MH292LH3712,Pandhari,Beed,,Irrigation,1.2,18.794167,75.220278
+MH292LH3713,Pimpri Ghumari,Beed,Sina,Irrigation,1.236,18.814444,74.987222
+MH292LH3714,Dhamangav,Beed,,Irrigation,1.709,19.9875,75.060833
+MH292LH3715,Khuntephal (S.T.),Beed,,Irrigation,1.385,18.907778,74.965
+MH292LH3716,Mungewadi,Beed,,Irrigation,1.289,18.8075,75.51
+MH292LH3717,Bhayala,Beed,Bindusura,Irrigation,1.839,18.850556,75.618611
+MH292LH3718,Kel,Beed,,Irrigation,1.724,19.085,74.940833
+MH292LH3719,Daskhed,Beed,Local Nalla,Irrigation,1.042,18.756389,75.914167
+MH292LH3720,Wadgaon,Beed,,Irrigation,5.155,18.793056,75.111667
+MH292LH3721,Incharna (Lmi),Beed,Sindphana,Irrigation,2.63,18.861667,75.301667
+MH292LH3722,Pachangri,Beed,Local Nalla,Irrigation,1.379,18.730556,75.586944
+MH292LH3723,Mehkari,Beed,,Irrigation,16.108,18.865833,75.003056
+MH292LH3724,Mahasangavi,Beed,,Irrigation,6.748,18.795556,75.449444
+MH292LH3725,Suleman Devla,Beed,,Irrigation,2.283,19.011111,75.010833
+MH292LH3726,Ashti (Nimgaon-Choba) (Lmi),,,Irrigation,8.14,18.848333,75.073889
+MH292LH3727,Matkuli,Beed,,Irrigation,1.758,18.794167,75.292222
+MH292LH3728,Belgaon,Beed,,Irrigation,1.594,18.875833,75.186111
+MH292LH3729,Welturi,Beed,,Irrigation,1.797,19.064167,75.043056
+MH292LH3730,Loni,Beed,,Irrigation,0.86,18.977222,74.835556
+MH292LH3731,Bramgaon,Beed,Local Nala,Irrigation,1.66,18.777778,75.270278
+MH292LH3732,Kadi  ( Medium),Beed,kadi,Irrigation,7.58,18.978611,75.095
+MH292LH3733,Kini,Beed,,Irrigation,2.187,18.898611,75.169167
+MH292LH3734,Kada( Medium),Beed,Local Nala,Irrigation,9.96,18.940278,75.110833
+MH292LH3735,Talwar( Medium),Beed,,Irrigation,3.773,18.759167,75.1625
+MH292LH3736,Ruty( Medium),Beed,Local Nala,Irrigation,11.933,18.794167,75.291389
+MH293LH3737,Mit Bhode,Pune,,Irrigation,0.108324,18.429722,73.557222
+MH293LH3738,Mit Pasure,Pune,,Irrigation,0.115432,18.184722,73.768333
+MH293LH3739,Mit Varve ( Khu),Pune,,Irrigation,0.7393,18.319167,73.886667
+MH293LH3740,M.I. Tank Nechal,Satara,,Irrigation,0.99205,17.368611,73.698056
+MH293LH3741,Storage Tank Kamth (M),Sangli,,Irrigation / Fishing,1.278,17.39,74.836944
+MH293LH3742,S.T. Nerle,Solapur,Sina,Irrigation,1.05,18.270278,75.381667
+MH293SH3743,"S.T. Gholasgaon,",Solapur,,Irrigation,0.0949,17.684167,76.349444
+MH293LH3744,Talavali Percolation. Tank,,,Irrigation,0.25977,17.541111,73.284722
+MH293LH3745,Mhasa,Thane,Local Nala,Irrigation,1.126,19.256667,73.756667
+MH293LH3746,Mohop,Thane,,Irrigation,1.193,19.441667,73.810556
+MH293LH3747,Kishor,Thane,Local Nala,Irrigation,0.532,19.471944,73.616111
+MH293LH3748,Kedurli,Thane,,Irrigation,0.208,19.310556,73.881111
+MH293LH3749,Kusur Percolation Tank,Sindhudurg,Aruna N,Irrigation,0.096,16.536944,73.729722
+MH293LH3750,Kamarle M.I. Tank,Raigad,Local Nala,Water Supply / Other Benefits,0.708,18.698889,72.947778
+MH293LH3751,Khandpe M.I. Tank,Raigad,,Irrigation,0.642,19.302778,73.462778
+MH293LH3752,Pathraj M.I. Tank,Raigad,,Irrigation / Other Benefits,0.493,18.321389,75.820556
+MH293LH3753,Balivare M.I. Tank,Raigad,,Irrigation,0.351,19.112778,73.505556
+MH293LH3754,Aktargaon Mandad P.T,Raigad,,Irrigation,0.55,18.760278,73.321111
+MH293LH3755,Vavarle P.T. Tank,Raigad,,Irrigation,0.37,19.630833,73.717778
+MH293LH3756,Shevgal Tanda S.T,Jalna,,Irrigation,1.132,19.628889,76.072222
+MH293LH3757,Tanwadi S.T.,Jalna,,Irrigation,1.784,19.500833,75.951667
+MH293LH3758,Shindodi,Ahmednagar,,Irrigation,0.585,19.353889,74.365
+MH293LH3759,Shivajinagar,Ahmednagar,,Irrigation,2.74,19.701667,73.859722
+MH293LH3760,(Mi) Ranipur,Nandurbar,Varaskhal,Irrigation,1.36,21.656944,74.236389
+MH293LH3763,(M.I ) Parsul,Nashik,Parsul,Irrigation / Water Supply,0.336,20.405556,74.313056
+MH294LH3765,Dastapur,Amravati,Local Nalla,Irrigation,2313.67,21.105556,77.973889
+MH294LH3766,Sarswati,Beed,,Irrigation / Water Supply / Fishing,7.23044,19.120278,75.573056
+MH294LH3768,Malegaon,Amravati,,Irrigation,11.75,21.077778,77.968611
+MH294LH3769,Amdari,,,Irrigation,2.07,20.1425,77.515278
+MH294LH3770,Pimperkhed.,Buldana,Taroli,Irrigation,3.03,19.901111,76.213611
+MH294LH3771,Khandala,Washim,Local Nalla,Irrigation,6.257,20.058889,77.050556
+MH294LH3772,Zari,Buldhana,,Irrigation,1.992,20.468056,76.068889
+MH330LH3774,Kalmeshwar (Malegaon),Washim,Murna,Irrigation,5.22,20.253333,76.941111
+MH330LH3775,Bramhanwada (Malegaon),Washim,,Irrigation,1.32,20.3275,76.968889
+MH330LH3776,Dhanora,Buldhana,,Irrigation,0.978,19.240278,77.628889
+MH330LH3777,Mendgaon,Buldana,,Irrigation,1.53,20.153056,76.301389
+MH330LH3779,Mun,Buldana,,Irrigation,42.48,20.462778,76.663611
+MH330LH3780,Pimpalner,Buldhana,Local Nalla,Irrigation,2.08,19.941111,76.571667
+MH330LH3781,Raidhar,Buldhana,,Irrigation,1.17,20.505833,76.616667
+MH330LH3782,Karanja Ramjanpur,Akola,,Irrigation,10.92,20.850833,76.831389
+MH330LH3783,Shahapur 2,Akola,,Irrigation,7.79,21.093056,77.091667
+MH330LH3784,Zodga 2,Washim,,Irrigation,6.7914,20.562222,77.544444
+MH331LH3785,Borgaon,Yavatmal,,Irrigation,8.41,20.456944,78.189722
+MH331LH3786,Arjuna,Yavatmal,Datpari Nala,Irrigation,1.79,20.320278,78.051944
+MH331LH3787,Hiwara,Yavatmal,,Irrigation,1.99,20.545833,78.326667
+MH331LH3788,Bangaon,Yavatmal,Aran,Irrigation,2.16398,20.430278,77.793889
+MH331LH3789,Chandrabhaga,Achalpur,,Irrigation / Water Supply,41.427,21.341389,77.390556
+MH331LH3790,Antargaon 2,Chandrapur,,Irrigation,1.841,20.211389,79.879722
+MH333LH3791,Parsul,Nashik,Parsul,Irrigation,1.67,20.405833,74.3125
+MH333LH3792,Malunje,,,Irrigation,1.1,19.481667,74.313611
+MH333LH3795,Rankheda,,Pal,Irrigation,1.38,20.292778,80.163333
+MH333LH3796,Pimpalnare,,Alandi R,Irrigation,2.25,20.130556,73.778056
+MH333LH3797,Gautami Godavari,Nashik,,Irrigation / Hydropower / Water Supply / Flood Control / Fishing,53.218,19.980833,73.636389
+MH333LH3799,Kalu  Bruhat,,Kalu,Irrigation,8.188,19.341111,73.581667
+MH333LH3800,Waki,Ahmadnagar,,Irrigation / Water Supply,2.832,19.566944,73.766944
+MH333LH3801,Ghatshil Pargaon,,,Irrigation,12.374,19.121389,75.358889
+MH290LH2931,Nandre,Dhule,,Irrigation,2.17,21.500278,74.844167
+MH294HH2932,Kapra,,Local Nalla,Irrigation,1.318,20.461111,78.0675
+MH294LH2933,Mahagaon,Yavatmal,,Irrigation,5.66,20.213889,77.901944
+MH294LH2934,Saganapur,Yavatmal,Nirguda Nala,Irrigation,1.0048,20.05,78.746111
+MH294MH2935,Gondwakadi,Yavatmal,Kuni,Irrigation,0.95,19.972778,78.519444
+MH294HH2936,Wadhona,Yavatmal,Local Nalla,Irrigation,1.02,20.143611,78.591389
+MH294HH2937,Shiwanala,Yavatmal,Local Nalla,Irrigation,1.38,20.784444,79.678056
+MH290LH2938,Pimpriumberhol,Jalgaon,Tittur,Irrigation,2.46,20.39,74.934167
+MH294MH2939,Rampur,Solapur,,Irrigation,2.92,21.259167,77.357778
+MH294MH2940,Pendhari,,,Irrigation,2.71,20.016111,78.741944
+MH294MH2941,Singandohn,Yavatmal,,Irrigation / Water Supply,2.35,20.894167,80.304167
+MH294MH2942,Jamwadi T,,,Irrigation,1.09,20.364167,78.014167
+MH294MH2943,Lohatwadi,,,Irrigation,1.423,20.485556,77.788611
+MH287LH2944,Dhom Balakavdi Dam,Satara,Krishna,Irrigation / Hydropower,115.53,17.951111,73.711111
+MH294MH2945,Kumbharkinhi,Yavatmal,,Irrigation,11.594,20.293333,77.681111
+MH290LH2946,Sarangkheda,Nandurbar,,Irrigation,92.18,21.426111,74.531667
+MH294MH2947,Wanjari,Yavatmal,,Irrigation / Water Supply,1.271,19.941389,78.574444
+MH294MH2948,Ghoti,,,Irrigation,2.32,20.011111,78.220833
+MH294MH2949,Dhotra,Yavatmal,,Irrigation,1.055,20.425,78.426667
+MH294MH2950,Maregaon,,,Irrigation,2.8,20.088056,78.805833
+MH294MH2951,Pahur Tanda,Yavatmal,,Irrigation,1.57,20.236944,78.386389
+MH294MH2952,Zatala,Yavatmal,,Irrigation / Water Supply,1.3649,19.816667,78.001389
+MH294MH2953,Kasola,Yavatmal,,Irrigation,1.605,20.215278,77.300278
+MH294LH2954,Ghanmukh,,Penganga,Irrigation / Water Supply,1.1329,19.900556,77.239167
+MH294MH2955,Gajipur,,Chulan Nala,Irrigation / Water Supply,1.147,19.934722,77.482778
+MH294LH2956,Pofali,,Nilku N,Irrigation,1.65,19.691944,77.61
+MH294HH2957,Dhanj Tanda,,Dhanwada N,Irrigation / Water Supply,1.17,20.059444,77.688611
+MH294MH2958,Ambona,,Lonadi N,Irrigation,2.3,19.612222,77.712222
+MH294LH2959,Senad,,,Irrigation,1.42,19.703889,77.689167
+MH287LH2960,Mandve Mi Tank,Satara,,Irrigation,3.26,17.564444,73.988889
+MH294MH2961,Piranji,,,Irrigation,1.057,19.621944,77.797778
+MH290LH2962,Valthan,,,Irrigation / Water Supply,2.176,20.3625,74.985
+MH287LH2963,Thoseghar Mi Tank,Satara,,Irrigation,1.91,17.601111,73.828056
+MH290LH2964,Vavad,Nandurbar,,Irrigation,1.51,18.676667,77.346389
+MH287LH2965,Kumthe Mi Tank,Satara,,Irrigation,2.86,17.598889,73.953611
+MH287LH2966,Lodhawade Mi Tank,Satara,,Irrigation,0.99,17.630278,74.628889
+MH290LH2967,Vitner,,,Irrigation,1.135,20.826667,75.5425
+MH287LH2968,Dhakani Mi Tank,Satara,,Irrigation,3.05,17.586944,74.680833
+MH293SH2969,Mit Pusane,Pune,,Irrigation,0.1447,18.641111,73.608056
+MH290LH2970,Wadi,Dhule,,Irrigation,1.48,21.150833,74.575556
+MH287LH2971,Mahabaleshwarwadi Mi Tank,Satara,,Irrigation,2.01,17.503611,74.778889
+MH290LH2972,Waghla - I,Jalgaon,,Irrigation / Water Supply,1.417,20.423889,75.123889
+MH287LH2973,Masalwadi Mi Tank,,,Irrigation,2.41,17.670278,74.838611
+MH287LH2974,Gangoti Mi Tank,Satara,Local Nala,Irrigation,1.79,17.583333,74.763333
+MH290LH2975,Chinchpani,Jalgaon,,Irrigation / Other Benefits,2.40474,21.285556,75.526111
+MH290LH2976,Devali Bhoras,,Girna,Irrigation / Water Supply,2.005,20.961944,75.508333
+MH290LH2977,Pimpalgaon (W),Jalgaon,Jambhul,Irrigation,0.899,20.665556,75.713333
+MH287LH2979,Jhashi Mi Tank,Satara,Waghzai,Irrigation,3.91,17.710833,74.671389
+MH330MH2980,Mandwa,Buldhana,,Irrigation,4.101,19.895833,76.6725
+MH287LH2981,Pargaon Mi Tank,Satara,,Irrigation,1.09,17.444444,74.299167
+MH287LH2982,Shirawadi Mi Tank,Satara,,Irrigation,1.93,17.498611,74.444444
+MH287LH2983,Satewadi Mi Tank,Satara,,Irrigation,1.04,17.630833,74.627222
+MH287LH2984,Dambewadi Mi Tank,Satara,,Irrigation,0.77,17.585556,74.576667
+MH287LH2985,Bichukale  Mi Tank,Satara,,Irrigation,1.07,17.836111,74.123889
+MH287LH2986,Hivare  Mi Tank,Satara,Wangna,Irrigation,2.74,17.835,74.205833
+MH287LH2987,Nandwal  Mi Tank,Satara,,Irrigation,1.79,17.965833,74.069167
+MH287LH2988,Deur Mi Tank,Satara,Wasna,Irrigation,1.844,17.864444,74.134444
+MH287LH2989,Chaphal  Mi Tank,Satara,,Irrigation,1.451,17.394722,73.985556
+MH287LH2990,Mahind  Mi Tank,Satara,,Irrigation,2.404,17.275278,73.889722
+MH287LH2991,Chalkewadi  Mi Tank,Satara,,Irrigation,0.8,17.196667,74.011944
+MH289LH2992,Kavele,Raigad,,Irrigation,2.817,18.62,73.232778
+MH289LH2993,Ranavali,Raigad,Local Nala,Irrigation,2.272,18.078056,73.059444
+MH289LH2994,Sanderi,Raigad,,Irrigation / Water Supply,2.508,18.083889,73.236944
+MH289LH2995,Shrigaon,Raigad,,Irrigation,3.003,18.653889,73.003333
+MH293MH2999,M.I. Tank Varkute,Satara,,Irrigation,1.46,17.507778,74.830833
+MH293LH3000,Naigaon 2,Satara,,Irrigation,1.216,18.091944,73.955278
+MH293HH3001,Palsawade,Satara,,Irrigation,1.82446,17.627222,73.861944
+MH293LH3002,Yelgaon Mi Tank,,,Irrigation,1.9,17.131389,74.018333
+MH293LH3003,Jinti Mi Tank,Satara,Mad N,Irrigation,1.037,17.120278,74.081944
+MH293MH3004,Tulsan Savade,Satara,,Irrigation,0.589284,17.19,74.059722
+MH293MH3005,M.I. Tank Undale,Satara,,Irrigation,0.88678,17.156111,74.086667
+MH289LH3006,Madkhol,Sindhudurg,,Irrigation,2.25,15.9325,73.86
+MH293MH3007,M.I. Tank Yenape,Satara,,Irrigation,1.834,17.105833,74.034167
+MH289LH3008,Talewadi (Digas),Sindhudurg,,Irrigation,2.52,16.097778,73.741667
+MH293MH3009,M.I. Tank Kiwal,Satara,,Irrigation,0.589284,17.421667,74.234167
+MH293LH3010,M.I. Tank Matekarwadi,Satara,,Irrigation,0.99991,17.110833,74.046389
+MH293HH3011,M.I. Tank Kiwal Khdjaiwadi,Satara,,Irrigation,0.185681,17.432222,74.233056
+MH293MH3013,M.I.Tank Bilur,Sangli,,Irrigation,2.076,21.8625,74.785
+MH293MH3014,S.T. Umrani No.2,,,Irrigation,0.62,16.896944,75.230556
+MH293LH3015,Storage Tank Manewadi (Jakrai Dara),Sangli,,Irrigation / Fishing,1.124,17.253611,74.801111
+MH293MH3016,Storage Tank Zare,Sangli,,Irrigation / Fishing,2.297,17.44,74.781111
+MH293LH3017,Storage Tank Mitki (Dabai),Sangli,,Irrigation / Fishing,2.047,17.365,74.833889
+MH289LH3018,Ozaram,Sindhudurg,,Irrigation,1.911,16.43,73.647222
+MH293LH3019,Storage Tank Wakshewadi,Sangli,,Irrigation / Fishing,1.598,17.4275,74.806944
+MH293HH3021,M.I.Tank Girjawde,Sangli,,Irrigation,3.074,17.088889,74.075556
+MH293MH3022,M.I.Tank Tikondi,Sangli,,Irrigation,1.565,17.021389,75.57
+MH293MH3023,M.I. Tank Asane,Kolhapur,,Irrigation,1.953,16.329444,73.863056
+MH293LH3024,M.I. Tank Khamkarwadi,Kolhapur,,Irrigation,1.162,16.549444,74.008611
+MH293LH3025,M.I. Tank Nandwal,Kolhapur,,Irrigation,0.939,16.619444,74.191667
+MH293LH3026,M.I.Malatwadi,Kolhapur,,Irrigation,1.524,15.995556,74.342778
+MH293MH3027,M.I.Gavase,Kolhapur,,Irrigation,1.20507,16.845833,74.1275
+MH289LH3028,Dabhachiwadi,Sindhudurg,Local Nala,Irrigation / Water Supply,2.441,16.109167,73.688611
+MH293LH3029,M.I. Tank Barki,Kolhapur,,Irrigation,1.643,16.773611,73.841667
+MH293LH3030,M.I. Tank Chandoli,Kolhapur,,Irrigation,1.762,16.963333,73.849722
+MH289LH3031,Shirsadi,Ratnagiri,,Irrigation,4.408,17.893889,73.331389
+MH293MH3032,M.I.Nittur  No.01,Chandgad,,Irrigation,1.904,16.003889,74.359444
+MH293LH3033,M.I.Kudnur,Kolhapur,,Irrigation,1.195,15.976667,74.424167
+MH293LH3034,M. I. Kalamwadi,Kolhapur,,Irrigation,0.52043,16.353056,74.009444
+MH289LH3035,Tilari Interstate Project,Sindhudurg,,Irrigation / Hydropower / Water Supply / Industrial,462.17,15.760833,74.089167
+MH293LH3036,M.I. Tank Bhandarwadi,Kolhapur,,Irrigation,1.201,16.858333,73.843889
+MH289LH3037,Tilari Forebay Dam,,,Hydropower,2.124,15.8075,74.184444
+MH293LH3038,S.T. Airewadi,Kolhapur,Kasari Nai,Irrigation,0.55,16.821667,73.863056
+MH289LH3039,Tilari Main Dam Dhamane,Kolhapur,,Hydropower,106.65,15.798056,74.348889
+MH293LH3040,M.I.Halkarni,Chandgad,,Irrigation,1.041,15.897778,74.292778
+MH289LH3041,Deoghar,Sindhudurg,Local Nala,Irrigation / Hydropower / Water Supply / Industrial / Fishing,100.428,16.425,73.8
+MH293MH3042,M.I. Tank Vakoli,Kolhapur,,Irrigation,1.158,16.982778,73.856667
+MH293MH3043,M.I.Tank  Ghatakarwadi,Kolhapur,,Irrigation,1.614,16.043889,74.069444
+MH293MH3044,S.T. Avachitwadi,Kolhapur,Local Nala,Irrigation,1.413,17.552222,74.366667
+MH289LH3045,Gad River Medium Proj.,Ratnagiri,,Irrigation / Hydropower / Water Supply / Industrial / Flood Control / Fishing / Other Benefits,83.212,17.2825,73.637222
+MH289LH3046,Hetawane,Raigad,Bhogeshwar,Irrigation / Hydropower / Water Supply,147.49,18.725,73.182222
+MH332MH3047,Isrup S.T.,Osmanabad,Sandas,Irrigation,1.57,18.479167,75.771944
+MH332MH3048,Songiri S.T.,Osmanabad,,Irrigation,12.74,18.513889,75.669167
+MH332LH3049,Hatola S.T.2,Osmanabad,Manjra,Irrigation,3.025,18.650833,75.736389
+MH332LH3050,Dongri Sindphal S.T.,Osmanabad,Bori,Irrigation,2.06,17.973333,76.069167
+MH332MH3051,Ramdara S.T.,Osmanabad,,Irrigation,25.68,18.018056,76.059444
+MH332HH3052,Pangardarwadi,Osmanabad,Local Nala,Irrigation,11.33,17.943611,75.9725
+MH332HH3053,Achler S.T.,Osmanabad,Local Nala,Irrigation,1.495,17.723611,76.386667
+MH332HH3054,Naldurg Barrage No. 1,Osmanabad,,Irrigation,4.25,17.806111,76.293611
+MH332MH3055,Kadaknathwadi,Osmanabad,Nani,Irrigation,4.93,18.406667,75.805833
+MH330LH3056,Rajura,Buldhana,ChiNa Vagu,Irrigation,2.29,19.782222,79.370278
+MH288LH3058,Chinoda,Nagpur,Local Nalla,Irrigation,1.952,20.741944,79.195833
+MH288LH3059,Bhivapur,Amravati,,Irrigation,2.047,20.930556,77.986389
+MH288LH3060,Undri,Nagpur,,Irrigation,4.34,18.415833,73.909167
+MH288LH3061,Tembhari,Wardha,Local Nalla,Irrigation,1.34,20.836389,78.435833
+MH330MH3062,Januna,Akola,,Irrigation,1.31,20.478611,77.036944
+MH288LH3063,Sawangi Nalla,Nagpur,Local Nalla,Irrigation,6.473,21.003333,78.9125
+MH288LH3064,Bhivkund,Nagpur,,Irrigation,2.693,21.0575,78.873056
+MH288LH3065,Dhotewada,,,Irrigation,2.048,21.298333,78.590556
+MH288LH3066,Mahurpala,Nagpur,,Irrigation,1.071,21.651944,79.424444
+MH288LH3067,Junewani,,,Irrigation,1.667,20.715833,80.208333
+MH330LH3068,Isapur,Akola,,Irrigation,1.79,20.486667,77.335833
+MH288LH3069,Turagondi,Nagpur,,Irrigation / Water Supply,4.77,21.115278,78.830556
+MH293LH3070,M.I. Nishnap,Kolhapur,,Irrigation,1.075,16.261667,74.081111
+MH293HH3071,M.I. Tank Burambal,Kolhapur,,Irrigation,1.233,16.823056,73.885278
+MH288LH3072,Khairi,Ahmadnagar,,Irrigation,15.11,18.607222,75.431944
+MH288LH3073,Antargaon,Yavatmal,,Irrigation,7.2,20.251667,77.743056
+MH293MH3074,M.I. Tank Ijoli,Kolhapur,,Irrigation,0.809,16.755278,73.883889
+MH293MH3075,M.I.Tank Velvatti,Kolhapur,,Irrigation,0.5713,16.114167,74.164444
+MH293LH3076,S.T.  Pimpalwadi,Kolhapur,Bhogavati,Irrigation,0.5041,16.502222,74.084167
+MH293MH3077,S.T.  Palshivane,Kolhapur,Venganga,Irrigation,0.81211,16.345,74.193056
+MH293LH3078,M.I. Tank Gawadi,Kolhapur,,Irrigation,2.458,16.8325,73.755
+MH293MH3079,M.I. Tank Ranavarewadi,Kolhapur,,Irrigation,1.654,16.873333,73.961667
+MH293HH3080,S.T.Yelvanugai,Kolhapur,Kasari Nai,Irrigation,0.681,16.876111,73.828889
+MH293MH3081,M.I.Tank At Vasnoli,Kolhapur,,Irrigation,0.99939,16.214167,74.038611
+MH293LH3082,M.I.Tank Zapachivadi,Kolhapur,,Irrigation,0.99,16.565,73.983611
+MH293MH3084,Wani Chnichale,Solapur,,Irrigation,0.1478,17.343889,75.285
+MH293MH3085,Galvewadi (Waki),Solapur,Local Nala,Irrigation / Water Supply / Fishing / Other Benefits,0.0709,17.536111,75.1
+MH293LH3087,M.I. Tank Mandegaon,Solapur,,Irrigation,0.1244,18.335278,75.715556
+MH293MH3088,M.I. Tank Aljapur,Solapur,,Irrigation,0.1021,18.001389,75.986944
+MH293MH3089,M.I. Tank Borgaon,Washim,,Irrigation,1.243,20.424167,77.069722
+MH293MH3090,M.I. Tank Nipani,Solapur,Bhima,Irrigation,0.1135,17.862222,75.707222
+MH293MH3091,S.T. Kouthali,Solapur,Local Nala,Irrigation,0.1104,17.958611,75.769444
+MH293HH3092,S.T. Gavdi Darfal,Solapur,Local Nala,Irrigation,0.1158,17.901389,75.838611
+MH293MH3093,S.T.Bodasewadi,Solapur,Local Nala,Irrigation,0.0704,17.390556,75.392222
+MH293MH3094,S.T.Laxmi Dahiwadi,Solapur,Man,Irrigation,0.092,17.472778,75.298333
+MH293LH3095,Parule,Ratnagiri,Navi,Irrigation,2.06,16.760278,73.701111
+MH293MH3096,Juwathi,Ratnagiri,,Irrigation,2.234,16.580278,73.538889
+MH293MH3097,Kondwadi,Ratnagiri,,Irrigation,1.164,16.728611,73.548056
+MH293MH3098,Watul,Ratnagiri,,Irrigation,2.99,16.742778,73.596111
+MH293MH3099,Kasheli,Ratnagiri,,Irrigation,2.266,16.726944,73.31
+MH293LH3100,Hardkhale,Ratnagiri,,Irrigation,2.053,16.820556,73.673889
+MH293MH3101,Indavati,Ratnagiri,,Irrigation,2.66,16.718889,73.325833
+MH293MH3102,Kuwa,Ratnagiri,,Irrigation,1.665,16.687222,73.525833
+MH330MH3103,Bordi-Kondwardha,Amarawati,Purna,Irrigation,5.91,20.115,72.748056
+MH330LH3104,Timtala,Amarawati,,Irrigation / Water Supply,3.26,20.789444,77.764444
+MH293MH3105,Savdav,Sindhudurg,,Irrigation,2.46,16.321944,73.706389
+MH330MH3106,Ghungshi,Akola,Purna,Irrigation / Water Supply,17.45,20.851667,77.273889
+MH293MH3107,Naniwade (Wadekarwadi),Sindhudurg,,Irrigation,1.793,17.971667,73.558889
+MH293HH3108,Janavali,Sindhudurg,Janvali,Irrigation,2.499,16.283333,73.75
+MH293MH3109,Kokisare (Khambalwadi),Sindhudurg,,Irrigation,1.845,16.506389,73.733056
+MH293MH3110,Naniwade (Mahajanwadi),Sindhudurg,,Irrigation,1.821,16.600556,73.701944
+MH293MH3111,Kurwal,Ratnagiri,,Irrigation,2.712,17.596667,73.604444
+MH293MH3112,Sukondi-Waghine,Ratnagiri,,Irrigation,4.319,17.791667,73.341667
+MH293MH3113,Sheldi,,,Irrigation,1.877,17.638056,73.53
+MH293MH3114,Tulshi,Ratnagiri,,Irrigation,98.29,18.35,73.216667
+MH293MH3115,M.I. Tank Rajewadi,Ratnagiri,,Irrigation,3.2371,17.398056,73.578889
+MH293MH3116,M.I. Tank Morde,Ratnagiri,,Irrigation,2.09069,17.000556,73.666111
+MH293MH3117,M.I. Tank Kosabi,Ratnagiri,,Irrigation,1.278,17.376389,73.594444
+MH293MH3118,Tambedi Percolation. Tank,Ratnagiri,,Irrigation,0.225,17.238889,73.614444
+MH293HH3120,Shirval,Sindhudurg,,Irrigation,2.0599,16.235833,73.748056
+MH293MH3121,Varde,Sindhudurg,Local Nala,Irrigation,1.585,16.138333,73.743056
+MH293MH3122,Vilawade,Sindhudurg,,Irrigation,1.63,15.861667,73.883333
+MH293MH3124,Aswal M.I. Tank,Palghar,Parora,Irrigation,2.083,20.086667,72.805278
+MH293MH3125,Karvel M.I.Scheme,Palghar,,Irrigation,3.14,19.564722,72.849167
+MH288LH3126,Chandai,Chandrapur,,Irrigation,13.2,20.422222,79.222778
+MH293LH3127,Kalshttipada  M.I.S.,Palghar,,Irrigation,2.1285,19.874722,73.309444
+MH293HH3128,Sonavale,Thane,,Irrigation / Water Supply,2.0,19.252222,73.643611
+MH293LH3129,Kharsai,Raigad,,Irrigation,1.9544,18.152778,73.06
+MH288LH3131,Chichdohbarrage,Gadchiroli,,Irrigation / Water Supply / Industrial,62.531,19.969444,79.898056
+MH288LH3132,Bhisipitichuva Minor Tank,Chandrapur,,Irrigation,2.38,20.536667,79.323611
+MH293MH3133,Nandla,Raigad,,Irrigation,1.61945,18.291667,73.020556
+MH293MH3134,Pashane,Raigad,Bava Malang,Irrigation,2.987,19.111111,73.323056
+MH293LH3135,Pahur,Raigad,,Irrigation,1.81864,18.385278,73.274722
+MH293MH3136,Devale,,Savitri,Irrigation / Water Supply,1.2335,17.971667,73.561389
+MH293LH3137,Vinhere,Raigad,,Irrigation / Water Supply,1.8805,17.910556,73.3975
+MH293LH3138,Tala Talegaon,Tala,,Irrigation / Water Supply / Industrial / Fishing,2.39745,18.125,73.341667
+MH293LH3139,Sai Storage Tank,Raigad,Vagbilachi N,Irrigation,0.85644,18.186667,73.191389
+MH293LH3140,Goregaon  (P.T.),Thane,,Irrigation / Fishing,0.382,18.163333,73.286111
+MH293MH3141,Pimploli  (P.T.),Thane,Kalu,Irrigation,0.323,19.309167,73.575
+MH293MH3142,Shil  (P.T.),Thane,Local Nala,Irrigation,0.641,19.232778,73.536389
+MH293LH3143,Javsai  (P.T.),Thane,Local Nala,Irrigation,0.56,19.393056,73.311389
+MH293MH3144,Boradpada   (P.T.),Thane,,Irrigation,0.281,19.261667,73.609167
+MH293LH3145,Falegaon   (P.T.),Thane,Local Nala,Irrigation,0.503,19.335,73.264444
+MH293HH3146,Arale  (P.T.),Thane,,Irrigation,0.27,19.346389,73.260833
+MH293LH3147,Kosale  (P.T.),Thane,Local Nala,Irrigation,0.143,19.366667,75.266389
+MH293MH3148,Chavare  (P.T.),Thane,,Irrigation,0.21,19.247222,73.269444
+MH294MH2721,Ancharwadi  No 1,Buldana,,Irrigation,4.27,20.201111,76.205278
+MH294HH2722,"No. 1, Shivani Armal.",Buldhana,Local Nalla,Irrigation,1.33,20.129722,76.261111
+MH330LH2723,Khadaki,Washim,,Irrigation,2.29,20.192778,77.097222
+MH330LH2725,Morgavhan,Washim,Local Nalla,Irrigation,3.7527,19.957778,76.703333
+MH294LH2726,Jagdari,Buldana,Local Nalla,Irrigation,1.276,20.125,76.4075
+MH294HH2727,Hanwatkhed,Buldana,Pipaldar N,Irrigation,1.475,20.119444,76.341667
+MH294MH2728,Pimperkhed,Jalgaon,Sonad,Irrigation,1.196,20.676667,75.558611
+MH330MH2729,Songavhan Barrage,Washim,Local Nalla,Irrigation,3.32,19.944722,77.204444
+MH294MH2730,Wanegaon,Buldana,Wardha,Irrigation,1.449,20.098056,76.056944
+MH294MH2731,Wardadi,Buldana,Local Nalla,Irrigation,2.87,19.873889,76.245
+MH294MH2732,Chorpangra,Buldana,,Irrigation,1.29,20.0025,76.361944
+MH330MH2733,Jaipur Barrage,Washim,Penganga,Irrigation,2.88,19.919167,77.271111
+MH294HH2734,Pangri Kesapur,Buldhana,,Irrigation,2.04,20.430833,76.127778
+MH294MH2735,Palaskhed Bhat,Buldhana,,Irrigation,1.83,20.3775,76.1275
+MH330MH2736,Tanaka Barrage,Washim,Local Nalla,Irrigation,2.43,19.938056,77.235556
+MH330MH2737,Dhilli Barrage,Washim,Penganga,Irrigation,3.67,19.900556,77.239444
+MH330MH2738,Warud Barrage,Washim,Local Nalla,Irrigation,2.7,20.019722,76.976667
+MH330MH2739,Kokalgaon Barrage,Washim,,Irrigation,3.34,19.971389,77.071389
+MH330MH2740,Ganeshpur Barrage,Washim,,Irrigation,3.08,19.941667,77.129167
+MH330MH2741,Jumda  Barrage,Washim,,Irrigation,3.36,19.999722,77.041111
+MH330MH2742,Rajgaon Barrage,Washim,Penganga,Irrigation,3.39,19.965556,77.159444
+MH330MH2743,Adgaon Barrage,Washim,,Irrigation,3.24,19.947778,77.089167
+MH330MH2744,Ukali Barrage,Washim,Local Nalla,Irrigation,2.83,19.988611,77.203611
+MH330LH2745,Chorad,Washim,Local Nala,Irrigation,2.23,20.352222,77.188056
+MH330LH2746,Sarsi-2,Washim,Local Nalla,Irrigation,1.75,20.178889,77.306111
+MH330LH2747,Baggi,Washim,,Irrigation,2.06,20.51,77.524444
+MH330LH2748,Belmandal,Washim,,Irrigation,1.75,20.510278,77.409167
+MH330LH2749,Swasin,Washim,,Irrigation,3.921,20.320556,77.376389
+MH330LH2750,Gaiwal,Washim,,Irrigation,2.0293,20.430833,77.413056
+MH330LH2751,Dhamani,Washim,Aran,Irrigation,2.755,20.371944,77.450556
+MH330MH2752,Wadgaon,Washim,Local Nalla,Irrigation,5.155,20.544167,77.678056
+MH330MH2753,Kinkhed,Washim,,Irrigation,2.328,20.458056,77.336111
+MH330MH2754,Raperi,Washim,Aran,Irrigation,2.038,20.432778,77.593333
+MH332MH2755,Ghonshi S.T.,Latur,Tiru,Irrigation / Water Supply,1.243,18.521389,77.1575
+MH332MH2756,Sarnisavangi S.T.,Beed,Local Nalla,Irrigation,6.74,18.746111,75.927778
+MH332MH2757,Channi S.T. No 2,Beed,,Irrigation,0.9125,18.746667,76.328333
+MH330LH2758,Chandhai,Washim,Arunavati,Irrigation,1.679,20.266944,77.428889
+MH332MH2759,Dongarkonali S.T.,Latur,Tiru,Irrigation,4.134,18.568889,77.151111
+MH332MH2760,Morphali S.T.,Beed,,Irrigation,3.3454,18.819444,76.266944
+MH332MH2761,Nandagaul S.T.,Beed,,Irrigation,1.314,18.779167,76.508889
+MH332HH2762,Sarfrajpur S.T.,Beed,,Irrigation,1.292,18.263611,76.248611
+MH332MH2763,Surnerwadi S.T.,Beed,Local Nalla,Irrigation,1.783,18.9,76.208333
+MH332HH2764,Bolegaon S.T. Tank,Latur,Gharni,Irrigation,2.33,18.434722,76.85
+MH332HH2765,Devhada (Kanerwadi) S.T.,Beed,Padmavati,Irrigation,1.239,18.808056,76.515556
+MH332MH2766,Khodas S.T.,Beed,Local Nalla,Irrigation,1.239,18.820833,76.091667
+MH330LH2767,Kavathal,Washim,Local Nalla,Irrigation,3.359,20.343889,77.477222
+MH332LH2768,Satrapotra S.T.,Beed,,Irrigation,5.74,18.727778,75.777222
+MH294MH2769,Bodegaon,Buldhana,,Irrigation,1.27,20.315278,75.969167
+MH332MH2770,Tandulwadi S.T.,Beed,,Irrigation / Water Supply / Fishing,6.77,18.746111,75.743333
+MH332MH2771,Tukuchiwadi S.T.,Beed,,Irrigation,1.409,18.797222,76.257778
+MH294MH2772,Shekapur,Buldhana,,Irrigation,1.4,20.453889,75.993611
+MH332LH2773,Upper Kundalika Medium,Beed,,Irrigation / Water Supply,18.77,18.933333,76.016667
+MH294MH2774,Matala,Buldhana,,Irrigation,1.53,20.4,76.104167
+MH332LH2775,Aranwadi S.T.,Beed,,Irrigation,2.219,18.860833,76.088889
+MH332MH2776,Choundi S.T.,Latur,Landlara Nala,Irrigation / Water Supply,3.998,18.470833,77.245
+MH330LH2777,Undri,Washim,Local Nalla,Irrigation,4.34,20.591111,77.491944
+MH332LH2778,Lasara High Level Barrage,Osmanabad,,Irrigation,3.0,18.5725,76.246944
+MH294MH2779,Dahid,Buldhana,,Irrigation,1.0,20.495,76.059167
+MH332MH2780,Roshanpuri Hl Barrage,Beed,Sindphana,Irrigation,6.33,19.191389,76.266944
+MH332LH2781,Shirasmaarg Ll Barrage,Beed,Local Nalla,Irrigation,2.063,19.106944,75.665556
+MH294MH2782,Stdhalsawangi,Buldhana,Local Nalla,Irrigation,1.55,21.271389,77.397222
+MH332MH2783,Sunegaon,Nanded,,Irrigation,2.1,18.770278,76.977222
+MH332HH2784,Bhurbhushi,Nanded,,Irrigation,1.135,19.274722,77.826389
+MH332HH2785,Ghogari,Nanded,,Irrigation,1.355,19.303889,77.636111
+MH332LH2786,Purjal,,Ganga Odha,Irrigation,2.808,19.459167,77.027222
+MH332MH2787,Sindgi,,,Irrigation,2.528,19.710556,78.069167
+MH330LH2788,Pimpri Hanuman,Washim,Gokhi Nala,Irrigation,1.06,20.208333,77.501389
+MH294HH2789,Stmalvihir,Buldana,,Irrigation,1.21,20.424444,76.0325
+MH332MH2790,Pimpalgaon (Ki),,Kharki,Irrigation,2.25,21.451667,78.552778
+MH294MH2791,Khandwa,,,Irrigation,1.21,20.625,76.042222
+MH332LH2792,Nichpur,Nanded,,Irrigation,2.314,19.7375,78.089722
+MH332MH2793,Hanegaon I,Nanded,Kaulas Vagu,Irrigation,1.2869,18.348056,77.433333
+MH332MH2794,Chabhara,Nanded,Lonari N,Irrigation,1.822,19.330833,77.448889
+MH294MH2795,Dhamangaon Deshmukh,Buldana,,Irrigation / Water Supply,1.84,20.642778,76.284444
+MH332HH2796,Kakadhaba,,,Irrigation,2.486,19.581944,77.136111
+MH332MH2797,Ghoddari,,Local Nalla,Irrigation,2.646,19.858056,76.711111
+MH294HH2798,Wari -1,Buldana,,Irrigation / Water Supply,2.01,21.182778,76.773611
+MH332MH2799,Vishnupuri Hlb,Nanded,,Irrigation / Water Supply,83.55,19.127222,77.281389
+MH332MH2800,Pimpalgaon (Bhi),Nanded,,Irrigation,2.355,19.735556,78.288611
+MH294MH2801,Kolhi Golar,Buldana,,Irrigation,1.73,20.741111,76.065833
+MH330LH2802,Koyali,Washim,,Irrigation,3.141,20.001111,76.9425
+MH332MH2803,Dhanikwadi,Nanded,,Irrigation,2.17,19.356667,77.535833
+MH332MH2804,Babhulgaon,,,Irrigation,2.532,18.316944,75.776667
+MH294MH2805,Dhamangaon Badhe,Buldana,Idrapha,Irrigation / Water Supply,2.97,20.005278,76.646389
+MH294LH2806,Kavhala,Buldhana,,Irrigation,2.48,20.418056,76.389444
+MH332LH2807,Lakkadkot,,,Irrigation,1.925,19.664444,78.110556
+MH332MH2808,Maniramakhed,Nanded,,Irrigation,11.87,19.856111,78.120556
+MH294LH2809,Patoda,Buldhana,,Irrigation,1.684,20.317778,76.393889
+MH332LH2810,Amdura H.L.Barrage,Nanded,,Irrigation,2.371,19.146944,77.342778
+MH332MH2811,Anteshwar H.L.B.,Nanded,Godavari,Irrigation,2.696,19.106667,77.101111
+MH332HH2812,Maregaon H.L.B.,Nanded,,Irrigation,9.69,19.664722,78.111667
+MH332LH2813,Digdi H.L.B.,Nanded,,Irrigation,10.44,19.702222,77.978056
+MH294HH2814,Telhara,Buldhana,Local Nalla,Irrigation,1.86,20.335,76.327778
+MH332LH2815,Mohpur H.L.B.,Nanded,,Irrigation,9.69,19.689722,78.024167
+MH294LH2816,Katwada,Buldhana,Local Nalla,Irrigation,2.07,20.240556,76.334722
+MH332MH2817,Yenda H.L.B.,Nanded,,Irrigation,8.81,19.548611,78.121944
+MH330MH2818,Chaktirth,Washim,,Irrigation,9.987,20.301667,77.055833
+MH332MH2819,Mangrul H.L.B.,Nanded,,Irrigation,10.54,21.335833,76.038889
+MH332LH2820,Tarugavhan H.L.B.,Parbhani,,Irrigation / Water Supply,15.4,19.110833,76.394444
+MH294MH2821,Misalwadi,Buldhana,,Irrigation,1.019,20.212778,76.183333
+MH332LH2822,Sindgi M.I.,Nanded,,Irrigation,1.67,19.709722,78.068611
+MH332MH2823,Wanjarwadi M.I.,,,Irrigation,1.575,19.495,77.023611
+MH332MH2824,Wadad M.I.,,,Irrigation,1.988,20.428056,77.249722
+MH332MH2825,Bothi M.I.,,Mendhla Nala,Irrigation,2.795,19.487778,77.359722
+MH294MH2826,Chikhali,Buldhana,Local Nalla,Irrigation,1.88,20.346111,76.272222
+MH332HH2827,Navalgavhan M.I.,Hingoli,,Irrigation,2.732,19.799167,77.113889
+MH332MH2828,Sawargaon M.I.,Nanded,,Irrigation,1.35,19.43,78.114722
+MH332HH2829,Mahur M.I.,Nanded,,Irrigation,1.71,19.835833,77.904167
+MH294MH2830,St Haralkhed,Buldhana,,Irrigation,1.36,20.386667,76.480278
+MH332HH2831,Shalambi M.I.,Nanded,,Irrigation,1.52,19.798889,77.991111
+MH330MH2832,Pangrabandi,Washim,Sita Nahini,Irrigation,7.819,20.425,77.031944
+MH332HH2833,Kolha M.I.,Nanded,,Irrigation,1.19,19.127778,77.556667
+MH294LH2834,St Naygaon Dattapur,,,Irrigation / Water Supply,1.39,20.235,76.566944
+MH332HH2835,Khamgaon M.I.,Nanded,,Irrigation,1.166,19.329444,77.810556
+MH332HH2836,Bhendewadi S.T.,Parbhani,Local Nalla,Irrigation,1.765,18.920278,76.695
+MH294LH2837,St Bibkhed,,,Irrigation / Water Supply,1.38,19.964167,76.422778
+MH332MH2838,Dongarpimpla S.T.,Parbhani,Wan,Irrigation / Water Supply,1.902,18.768611,76.308333
+MH332MH2839,Wakod,Phulambri,,Irrigation,12.65,20.161111,75.465556
+MH332HH2840,Charutanda M. I.,Soyegaon,,Irrigation,3.585,20.6,75.965
+MH332HH2841,Nimkhedi M. I.,Aurangabad,,Irrigation,1.386,20.492778,75.239444
+MH332MH2842,Phulambri L.M.I.,Aurangabad,Phulambri,Irrigation,6.11,20.113333,75.431667
+MH332LH2843,Banegaon L.M.I.,Jalna,Banganga,Irrigation,6.98,20.116944,75.832778
+MH294LH2844,St Kasari,,,Irrigation / Water Supply,0.488,19.936667,76.417778
+MH332MH2845,Chandai Eko M. I.,Jalna,Banganga,Irrigation,2.82,20.047222,75.798889
+MH332LH2846,Deogaon Rangari L.M.I.,Aurangabad,,Irrigation / Water Supply / Fishing,10.96,20.031111,75.047778
+MH330LH2847,Mirzapur,Washim,,Irrigation,4.88,20.161944,76.926667
+MH332HH2848,Kherda L.M.I.,Aurangabad,,Irrigation,6.47,19.585,75.4725
+MH294MH2849,Antraj,Buldhana,,Irrigation,1.02,20.632778,76.555278
+MH332MH2850,Koudgaon M. I.,Aurangabad,,Irrigation,2.286,19.793333,75.617222
+MH332SH2851,Nandgaon S.T,Aurangabad,,Irrigation,1.441,20.508333,75.401944
+MH294MH2852,Borjawala,Buldhana,,Irrigation,2.0,20.722778,76.368611
+MH332MH2853,Bamni M. I.,Jalna,,Irrigation,2.914,19.578611,76.164167
+MH331MH2854,Dhangarpimpri L.M.I.,Jalna,Kalambi Nala,Irrigation,10.66,19.705278,75.020556
+MH332MH2855,Dahegaon L.M.I.,,Local Nalla,Irrigation,5.55,21.043889,79.020556
+MH294LH2856,Botha,Buldhana,,Irrigation,1.06,20.316111,76.68
+MH330LH2857,Mairaldoh,Washim,,Irrigation,1.896,20.318611,77.210556
+MH332MH2858,Hatadi M. I.,Jalna,Kastura,Irrigation,3.39,19.510833,76.183611
+MH332LH2859,Hasturtanda M. I.,Jalna,Ashti Nala,Irrigation,2.79,19.393056,76.220833
+MH332MH2860,Jambsamarth M. I.,Jalna,,Irrigation,2.434,19.417778,76.096111
+MH332MH2861,Kumbhephal S.T,Jalna,,Irrigation,2.31,19.793611,75.837778
+MH290LH2862,Kunzar-Ii,Jalgaon,,Irrigation,1.1,20.704167,74.994444
+MH332LH2863,Kasura L.M.I.,Jalna,Local Nalla,Irrigation,9.42,19.4825,76.218611
+MH332HH2864,Manepuri S.T,Jalna,,Irrigation,5.22,19.684722,75.932222
+MH332MH2865,Nirkhedtanda S.T,Jalna,,Irrigation,5.39,19.825278,76.070833
+MH332LH2866,Nagthas L.M.I.,Jalna,,Irrigation,7.83,19.660833,76.245833
+MH332HH2867,Palaskheda L.M.I.,Jalna,Local Nalla,Irrigation,9.013,20.0675,75.728056
+MH332MH2868,Relgaonwadi S.T,Jalna,Amna N,Irrigation,1.359,19.998889,75.901944
+MH332LH2869,Somthana L.M.I.,Jalna,,Irrigation,7.618,19.920278,75.713056
+MH330MH2870,Wara (Jaha),Washim,Local Nalla,Irrigation,8.622,20.018056,76.7125
+MH332HH2871,Shindi M. I.,Jalna,,Irrigation,1.54,20.301944,76.0425
+MH332LH2872,Taltondi M. I.,Jalna,Local Nalla,Irrigation,2.26,19.7125,76.393889
+MH332LH2873,Waki L.M.I.,Jalna,Local Nalla,Irrigation,7.004,19.731944,75.904167
+MH332HH2874,Wanadgaon S.T.,,,Irrigation,3.45,19.803889,75.989167
+MH332HH2875,Shivna Takali,Aurangabad,,Irrigation,39.366,20.116389,75.082778
+MH332LH2876,Kolwadi M.I.,Aurangabad,,Irrigation,2.159,20.251389,75.031944
+MH330MH2877,Wadiraitala,Washim,,Irrigation,5.3715,20.005,76.845
+MH332LH2878,Chincholi M. I.,Jalna,,Irrigation,2.956,19.011111,75.009167
+MH332HH2879,Athegaonkheda M. I.,Aurangabad,Vag Nala,Irrigation,1.406,20.185556,75.086944
+MH332MH2880,Deopudi M. I.,Aurangabad,Local Nalla,Irrigation / Water Supply,3.404,20.008333,75.098889
+MH332LH2881,Deolana L.M.I.,Aurangabad,Khadki Nala,Irrigation / Water Supply,6.35,20.060833,75.090556
+MH332HH2882,Dhapgalwad S.T.,Aurangabad,,Irrigation / Fishing,2.233,20.561389,75.276944
+MH332HH2883,Khari L.M.I.,Aurangabad,,Irrigation,9.449,20.143611,74.943333
+MH332SH2884,Nimbhora S.T,Aurangabad,,Irrigation,1.433,20.565278,75.328611
+MH332LH2885,Wangaon (Pohari) S.T.,Aurangabad,,Irrigation / Water Supply,3.065,20.56,75.3625
+MH331VH2886,Borranjani,Jalna,Goraknath Nala,Irrigation,1.903,19.610833,76.088889
+MH332MH2887,Khadkeshwar,Jalna,,Irrigation,5.279,19.563333,75.856944
+MH332MH2888,Lasura,Jalna,,Irrigation,1.468,19.555,75.692778
+MH332MH2889,Mandala,Jalna,,Irrigation,6.29,19.485,75.994722
+MH294MH2890,Ganeshpur,Washim,Local Nalla,Irrigation,2.719,19.99,76.738333
+MH332MH2891,Musabhadrayani,Jalna,,Irrigation,8.86,19.011111,75.009444
+MH331LH2892,Rajewadi,Jalna,Bhordi N,Irrigation,9.642,19.890278,75.769444
+MH294MH2893,Garadgaon,Buldhana,Mahes,Irrigation,1.03,20.493611,76.5075
+MH332MH2895,Taka,Jalna,,Irrigation,2.089,19.467222,75.660556
+MH294MH2896,No.01 Hiwarkhed,Buldhana,,Irrigation,1.35,20.579722,76.511389
+MH332LH2897,Padoli (Iw),Osmanabad,,Irrigation,1.437,18.4475,76.198611
+MH332HH2898,Sangvi,Osmanabad,Tirna,Irrigation,1.567,18.25,76.217222
+MH294MH2899,No.03 Hiwarkhed,Buldhana,,Irrigation,1.06,20.579444,76.511389
+MH332MH2900,Yashwandi S.T.,Osmanabad,,Irrigation,5.5,18.565278,75.677778
+MH294MH2901,Pimpri Gawali,Buldhana,,Irrigation,1.253,20.645,76.636111
+MH294HH2902,Takali,Buldhana,,Irrigation,5.302,20.679167,76.391667
+MH294LH2903,Kalapvihir,Buldhana,,Irrigation,1.73,20.110278,76.459722
+MH330LH2904,Palaskhed,Washim,Penganga,Irrigation,5.78,20.013056,76.809444
+MH294MH2905,Sawangi Mali  No 1,,,Water Supply,1.56,20.172778,76.438889
+MH294HH2906,Sawangi Mali  No 2,,,Water Supply,1.28,20.176111,76.436667
+MH330LH2907,Kukasa,Washim,Local Nalla,Irrigation,3.99,20.180278,76.783333
+MH294LH2908,Chaigaon,Buldhana,Local Nalla,Irrigation,2.37,20.154444,76.488611
+MH294MH2909,Durgabori St,Buldhana,Uthavali,Irrigation / Water Supply,1.293,20.315833,76.68
+MH294LH2910,Januna,Buldhana,Bordi,Irrigation,1.31,20.6775,76.575556
+MH294HH2911,Janefal,,Uthavali,Irrigation,0.9634,20.298333,76.595278
+MH330LH2912,Wakad,Washim,,Irrigation,4.09,18.534444,75.701111
+MH294MH2913,Sonapalli,Buldana,,Irrigation,0.96,21.145,76.621389
+MH294MH2914,Pt Somnathsagar,Buldana,Ar,Irrigation,1.2005,20.457778,76.330556
+MH294MH2915,Pimpri Hatgaon,,Local Nalla,Irrigation,1.41,20.21,78.174167
+MH294MH2916,Maregaon,,,Irrigation,1.342,20.245278,78.464444
+MH330LH2917,Borkhedi,Washim,Local Nalla,Irrigation,6.04,19.981667,76.6575
+MH294HH2918,Anji,Yavatmal,,Irrigation,1.65,20.293611,78.570278
+MH294LH2919,Eklara,,Local Nalla,Irrigation / Water Supply,2.035,20.407222,78.441111
+MH290LH2920,Lauki,Dhule,,Irrigation,2.02,21.403333,74.948056
+MH294MH2921,Zotingdara,,,Irrigation / Water Supply,1.04,20.245,78.472778
+MH330LH2922,Shahapur,Akola,,Irrigation,3.44,21.1925,77.007778
+MH290LH2923,Mukati,,,Irrigation,10.19,21.0975,74.672778
+MH294SH2924,Dudhana,Yavatmal,Waghari,Irrigation,1.29,20.210278,78.3425
+MH294MH2925,Ghatana,,Waghari,Irrigation / Water Supply,1.31,20.404444,78.116667
+MH330LH2926,Ambhora,Buldhana,Saraswati R,Irrigation,1.25,19.938333,76.511667
+MH290LH2927,Nandarde,Dhule,,Irrigation,3.88,21.465556,74.844722
+MH294HH2928,Kharad,,,Irrigation,2.25,20.485833,77.788333
+MH287LH2929,Dhom Dam,Satara,Krishna,Irrigation / Hydropower / Water Supply / Industrial,382.32,17.975278,73.819167
+MH294MH2930,Zola,Yavatmal,,Irrigation / Water Supply,2.25,20.461944,78.164444
+MH286MH2527,Uttchil,Pune,,Irrigation,3.11998,19.219722,73.716111
+MH286MH2528,Palsunde,Ahmadnagar,Pushpavanti,Irrigation,2.443,19.395556,73.914444
+MH286MH2529,Javalke,,Local Nala,Irrigation,1.022,18.553056,75.347222
+MH286MH2530,Guravpimpri,Ahmadnagar,Gondardi,Irrigation,3.85105,18.698889,74.960833
+MH286MH2531,Narayaon Doh,Ahmadnagar,,Irrigation,1.78366,19.036389,74.821944
+MH286LH2532,Ratnapur,Ahmadnagar,,Irrigation,2.37,18.716667,75.288611
+MH286LH2533,Telegashi,Ahmadnagar,,Irrigation,1.07,18.693333,75.467222
+MH286LH2534,Gholasgaon,Solapur,Local Nala,Irrigation,2.083,17.678889,76.326944
+MH286MH2535,Pimpalgaon Dhale,Solapur,Sira Nala,Irrigation,12.66,18.169444,75.794444
+MH286MH2536,Mahu (Kudali),Satara,,Irrigation,31.052,17.881111,73.8075
+MH286MH2537,Hateghar(Kudali),Satara,,Irrigation,7.7371,17.865556,73.815556
+MH286MH2538,Wang,Satara,,Irrigation / Hydropower,77.29,17.211944,73.932222
+MH286MH2539,Chikhali,Satara,Tarli,Irrigation,1.88,17.570833,73.846111
+MH286MH2540,Pangare,Satara,,Irrigation,2.72,17.619444,73.875
+MH286MH2541,Jambhali,Satara,Gunjawani,Irrigation,1.707,18.245,73.856111
+MH286MH2542,Kusawade,Satara,,Irrigation,3.495,17.575833,73.961111
+MH286MH2543,Lower Khairi,Osmanabad,,Irrigation,10.57,18.498889,75.365556
+MH286LH2544,Wangi Jawala,Osmanabad,,Irrigation,4.412,18.383333,75.6
+MH286MH2545,Dukkarwadi,Osmanabad,Local Nala,Irrigation,1.391,18.552222,75.644722
+MH286MH2546,Chincholi Palasgaon,Osmanabad,Benithora,Irrigation,5.6,17.795278,76.621389
+MH287LH2547,Bhama Askhed,Pune,,Irrigation / Water Supply,230.473,18.835833,73.724722
+MH294MH2548,Malatpur,Wardha,,Irrigation,1.57654,20.857778,78.359444
+MH294LH2549,Khapari,Nagpur,,Irrigation,2.198,20.977778,79.243889
+MH294MH2550,Waifad(Pitesur),,,Irrigation / Water Supply,1.08,20.992778,78.923056
+MH294LH2551,Mahajantola,Gondia,,Irrigation,1.86,20.971944,80.303611
+MH294MH2552,Jiwati,Chandrapur,,Irrigation,1.44,19.604722,79.053056
+MH294MH2553,Tongalfodi,Amarawati,,Irrigation,0.678,21.239722,77.270833
+MH294MH2554,Sawarpani,Amrawati,,Irrigation,1.76,21.231111,77.226944
+MH294MH2555,Ghodadeo,Amarawati,Gogre Nala,Irrigation,2.25,21.415,78.0475
+MH294MH2556,Nagthana-1,Amarawati,,Irrigation,1.54,21.56,78.273611
+MH291LH2557,Kalpathri,Gondia,,Irrigation,8.61,21.271944,80.253056
+MH331MH2558,Salod,Yavatmal,Local Nalla,Irrigation,2.053,20.210278,78.116667
+MH331HH2559,Manpur,Yavatmal,,Irrigation,1.38,20.314722,78.04
+MH331MH2560,Digdoh,Yavatmal,,Irrigation,2.557,20.2225,78.724722
+MH331MH2561,Karanwadi,Yavatmal,,Irrigation,4.18,20.074722,78.443611
+MH331HH2562,Lakhmapur,,,Irrigation,1.79,20.47,78.048056
+MH331MH2563,Chopan,Yavatmal,Local Nalla,Irrigation,1.79,20.045278,78.465278
+MH331LH2564,Warna,Yavatmal,,Irrigation,1.64,20.375,78.449722
+MH291LH2565,Pulgaon Barrage,Wardha,,Water Supply,15.009,20.730556,78.309167
+MH331MH2566,Bembla River Project,Yavatmal,,Irrigation,203.338,20.592778,78.133889
+MH331MH2567,Ner,Yavatmal,,Irrigation,1.35,20.474444,77.861667
+MH331HH2568,Shirasgaon,Yavatmal,Local Nalla,Irrigation,9.13,19.626389,74.681389
+MH331MH2569,Yedashi,Yavatmal,Local Nalla,Irrigation,1.7196,19.978889,78.688611
+MH291LH2570,Kharda Barrage,Wardha,,Irrigation,11.58,20.515,78.424444
+MH331MH2571,Chilai,Yavatmal,,Irrigation,1.75,19.978333,78.687778
+MH331MH2572,Lower Dyanganga-Ii,Buldhana,,Irrigation,10.82,20.647778,76.450833
+MH331MH2573,Mahagaon,Yavatmal,,Irrigation,5.66,20.218611,77.902778
+MH331MH2574,Kumbharpind,Yavatmal,,Irrigation,4.871,20.505278,77.93
+MH331LH2575,Kochi Ambezari,Yavatmal,,Irrigation,7.405,20.1925,78.448333
+MH331HH2576,Pachpahur,,,Irrigation,7.9816,19.985278,78.650833
+MH291LH2577,Lower Chulband,Bhandara,,Irrigation,5.272,21.047222,79.985556
+MH331LH2578,Hatwanjri,Yavatmal,Nirguda Nala,Irrigation,2.36,20.082222,78.7175
+MH331MH2579,Warud Yeoti,Yavatmal,Local Nalla,Irrigation,2.093,20.206667,78.199444
+MH331MH2580,Kolambi,Yavatmal,,Irrigation,1.88,20.243333,78.185
+MH291LH2581,Gosikhurd,Bhandara,Maru,Irrigation / Hydropower / Water Supply / Industrial / Tourism / Flood Control / Fishing,1146.08,20.873611,79.607778
+MH294LH2582,Satnoor,Amrawati,Local Nalla,Irrigation,6.62,21.559444,78.273056
+MH294MH2583,Pusali,Amravati,Ama N,Irrigation,2.62,21.558611,78.306389
+MH294HH2584,Bahada,Amarawati,Soki,Irrigation,2.0463,21.496667,78.190278
+MH294HH2585,Stdoma,Amravati,,Irrigation,1.14,21.545278,77.561667
+MH294MH2586,Dahendri,Amravati,,Irrigation,2.15,21.626111,77.533611
+MH294HH2587,Stranapisa,Amravati,,Irrigation / Water Supply,2.686,21.401944,76.788889
+MH290LH2588,Haranmal,Dhule,Mukti,Irrigation,11.6,20.878333,74.709722
+MH294LH2589,Gondvihir,Amravati,,Irrigation,1.96,21.360556,77.501667
+MH290LH2590,Ozarkheda,Jalgaon,,Irrigation,85.678,20.970833,75.981111
+MH294MH2591,Khatijapur,Amravati,,Irrigation,1.137,21.271389,77.397222
+MH294LH2592,Gondwagholi,Amravati,Bhuleshwari,Irrigation,1.85,21.26,77.354167
+MH294HH2593,Ghatkheda,Amrawati,,Irrigation / Water Supply,1.689,20.935556,77.85
+MH290LH2594,Shelgaon Barrage,Jalgaon,,Irrigation,116.366,21.096389,75.689722
+MH290LH2595,Wahzira,,,Irrigation,2.002,21.284444,75.596944
+MH290LH2596,Borkheda Sangavi,,Kala Doh,Irrigation,1.501,21.257778,75.776389
+MH290LH2597,Kodgaon,,,Irrigation,3.115,20.431111,75.001667
+MH294MH2598,Dahigaon Dhanora,Amravati,Bor N,Irrigation,19641.8,20.987222,77.990833
+MH294MH2599,Malegaon,Washim,,Irrigation,1.339,20.220556,76.993333
+MH294MH2600,Kekatpur,Amravati,Local Nalla,Irrigation,125639.0,21.093333,77.963333
+MH294HH2601,Shevati,,,Irrigation,1.5,18.673611,73.4975
+MH294MH2602,Hiwara,Amravati,Hiwara,Irrigation / Flood Control / Other Benefits,1.99,20.780278,77.624167
+MH294MH2603,Mahimapur,Amravati,,Irrigation,1.94,20.67,77.743611
+MH287LH2604,Dhamari M.I.Tank,Pune,Vel,Irrigation,0.001,18.773889,74.088056
+MH294MH2605,Ganeshpur Wadhona,Amravati,Chandi,Irrigation,2.66,20.597222,77.664167
+MH287LH2606,Nimgaon Mhalungi M.I.Tank,Nanded,Godavari,Irrigation,1.306,19.346111,77.4325
+MH294MH2607,Stchandsura,Amravati,Local Nalla,Irrigation / Water Supply,1.89,20.485833,77.788333
+MH294MH2608,Amdori,Amravati,,Irrigation,2.27,20.855833,78.359722
+MH294LH2609,Chichpani,Akola,,Irrigation,0.927,21.219722,77.143889
+MH294LH2610,Karhi,,Widrupa,Irrigation,2.65,21.1925,76.969722
+MH294MH2611,Hivra,Akola,,Irrigation / Water Supply,2.647,20.598333,75.357778
+MH294LH2612,Zarandi,Akola,,Irrigation / Water Supply,1.949,20.360833,76.7375
+MH294MH2613,Sawargaon Bungla,Akola,,Irrigation,1.209,20.369722,76.721944
+MH294MH2614,Pimpalshenda,Akola,Uma,Irrigation,1.58,20.613056,77.408056
+MH294LH2615,Ghonga,,,Irrigation / Water Supply,1.807,20.609722,77.306111
+MH294HH2616,Kanadi,Akola,Kamalganga,Irrigation,4.394,20.605,77.330556
+MH294MH2617,Borgaon,Akola,,Irrigation,8.41,20.695556,77.136944
+MH294LH2618,Punoti,Akola,Indrupa,Irrigation,1.998,20.552778,77.082778
+MH294MH2619,Kumbhari,Akola,,Irrigation,1.14,20.671667,77.076667
+MH294HH2620,Umara Kapse,Washim,Local Nalla,Irrigation,1.13,20.0825,77.305278
+MH294MH2621,Sawanga,Washim,,Irrigation,1.4,20.203889,77.171389
+MH294LH2622,Sawargaon  Jire,Washim,Local Nalla,Irrigation,2.26,20.053333,77.016944
+MH294MH2623,Umra Shamshoddin,Washim,,Irrigation,2.71,20.083333,76.716389
+MH294MH2624,Karli,Washim,Aran,Irrigation,1.9,20.240278,77.174444
+MH294MH2625,Dhumka,Washim,,Irrigation,1.46,20.019167,77.175556
+MH294MH2626,Soyata,Washim,,Irrigation / Water Supply,1.34,20.280278,77.213056
+MH287LH2627,Barad,Satara,Local Nala,Irrigation,0.85,17.941389,74.606111
+MH287LH2628,Pilanwadi M.I. Tank,Pune,,Irrigation,1.91,18.25,74.067778
+MH286LH2629,Naigaon,Ahmadnagar,,Irrigation,2.37,18.700278,75.445833
+MH294MH2630,Karda,Washim,,Irrigation,1.66,20.029167,76.772778
+MH294MH2631,Jawala,Washim,,Irrigation,2.61,19.891111,76.711944
+MH294MH2632,Gaundhala,Washim,Local Nalla,Irrigation / Water Supply,1.79,20.12,76.68
+MH294MH2633,Dhodap,Washim,Penganga,Irrigation,1.48,20.083333,76.716111
+MH294MH2634,Mandwa,Washim,,Irrigation,4.101,20.060278,77.091389
+MH287LH2635,Jadhavwadi,Pune,,Irrigation / Water Supply / Industrial / Fishing,1.653,18.774167,73.726111
+MH294MH2636,Waghi,Washim,Local Nalla,Irrigation,2.75,20.095833,76.881667
+MH294VH2637,Sukanda,Washim,,Irrigation,3.519,20.286389,77.003611
+MH294MH2638,Kurala,Washim,,Irrigation,2.0436,20.280278,77.010278
+MH294LH2639,Sonkhas,Washim,,Irrigation,1.21,20.211944,77.043889
+MH294MH2640,Dharpimpri,Washim,,Irrigation,2.0644,20.210833,76.883889
+MH294MH2641,Mungla,Washim,,Irrigation,1.9531,20.254444,76.931389
+MH294MH2642,Masla,Washim,,Irrigation,1.567,17.83,76.569444
+MH294MH2643,Ridhora,Washim,,Irrigation,2.057,20.912222,78.629167
+MH333LH2644,Nandur Madhmeshwar Pick Up Weir,Nasik,,Irrigation,29.91,20.0175,74.1325
+MH287LH2645,Panshet,Pune,Mutha,Irrigation / Hydropower / Water Supply,310.61,18.379444,73.611389
+MH333LH2646,Midsangvi,,,Irrigation,1.131,19.163333,75.419722
+MH287LH2647,Warasgaon,Pune,,Irrigation / Hydropower / Water Supply / Fishing,375.36,18.388056,73.613056
+MH333LH2648,Shiral,,,Irrigation,0.87,19.236389,74.928056
+MH294LH2649,Smothana,Washim,,Irrigation,1.01,20.095278,77.006111
+MH333LH2650,Muthe Wadgaon,Ahmednagar,,Irrigation,1.37,19.638333,74.738889
+MH333LH2651,Musalwadi Tailtank,Ahmednagar,,Irrigation,5.36,19.458611,74.687778
+MH333LH2652,Ozarweir,Ahmednagar,,Irrigation,1e-10,19.543889,74.310833
+MH287LH2653,Bhugaon,Pune,Ram,Irrigation,1.9,18.496389,73.738333
+MH287LH2654,Palasdev,Pune,,Irrigation,2.704,18.236389,74.880556
+MH287LH2655,Matoba,Pune,,Irrigation,4.59,18.513889,74.295556
+MH333HH2656,Bham,Nashik,,Irrigation,75.42,19.659722,73.646389
+MH287LH2657,Jiregaon,Pune,Sinthal Odha,Irrigation,1.255,18.361944,74.530833
+MH287LH2658,Ghagargaon,Pune,Local Nala,Irrigation,7.25,18.153333,74.953889
+MH287LH2659,Khamgaon,Pune,,Irrigation,2.367,18.838889,74.363611
+MH287LH2660,Tarangwadi,Pune,,Irrigation,1.69,18.087222,74.999722
+MH287LH2661,Pondewadi,Pune,Local Nala,Irrigation,1.756,18.251389,74.73
+MH287LH2662,Bhadalwadi,Pune,Bhima,Irrigation,4.587,18.243333,74.794444
+MH333HH2663,Pimpalgaon Khand Mi,Ahmednagar,,Irrigation,16.99,19.434444,74.005278
+MH333MH2664,Joran,Nashik,Kadya R,Irrigation,2.54272,20.3,73.693056
+MH333MH2665,Vani,Nashik,Local Nalla,Irrigation,1.89731,20.306944,73.671111
+MH294HH2667,St Ganeshpur,Washim,Local Nalla,Irrigation,0.502,19.998889,76.7525
+MH294VH2668,St Khadki Sadar,Washim,Local Nalla,Irrigation,2.09,20.034722,76.788889
+MH294MH2669,Sawargaon,,,Irrigation,1.53,20.219444,77.387222
+MH294MH2670,Mohari,Washim,,Irrigation,1.76,20.35,77.406389
+MH294MH2671,Pimpri Kh,,Kate Purna,Irrigation,1.49,20.310278,77.2575
+MH294HH2672,Nandkheda,,,Irrigation,1.71,20.4375,77.268333
+MH294MH2673,Sarsi Both-1,,,Irrigation,1.33,20.186111,77.291389
+MH294MH2674,Singdoha,,,Irrigation / Water Supply,1.52,20.438333,77.823611
+MH290LH2675,Pimpri Dambhurni,,Khutkal,Irrigation,4.023,20.609722,75.501111
+MH294MH2676,Kolambi,,,Irrigation,1.88,20.245278,77.357222
+MH294LH2677,Asegaon,,,Irrigation,1.35,20.146667,77.331667
+MH294LH2678,Majlapur,,,Irrigation,1.96,20.011111,77.262222
+MH294MH2679,Chikhli,,,Irrigation / Water Supply,1.22,20.191111,77.610278
+MH290LH2680,Chaugaon,Dhule,Hivra,Irrigation,6.32,20.855833,74.588333
+MH294MH2682,Ratanwadi,,Gokhi Nala,Irrigation,1.186,20.112778,77.532778
+MH294MH2683,Fulumri,,Dhanwada N,Irrigation / Water Supply,0.84,20.089444,77.543611
+MH294HH2684,Rui,Yavatmal,Dhanwada N,Irrigation,0.56,20.059444,77.688611
+MH294LH2686,Asola Khurd,,Arunavati,Irrigation,1.75,20.2775,77.526667
+MH294MH2687,Gid,,Katepurna,Irrigation / Water Supply,1.09,20.221667,77.4125
+MH294MH2689,Gokhi Giroli,,Gokhi Nala,Irrigation / Water Supply,1.6,20.201944,77.478889
+MH330MH2690,Kasola,Washim,Local Nalla,Irrigation,1.605,20.240278,77.279167
+MH330MH2691,Kupta,Washim,,Irrigation,3.63,20.304722,77.588889
+MH330MH2692,Gondegaon (Manora),Washim,Dhanwada N,Irrigation,5.14,20.074167,77.604167
+MH287LH2693,Vibhutwadi,Sangli,,Irrigation,1.33,17.47,74.71
+MH294HH2694,Shaha,Washim,Local Nalla,Irrigation,1.59,20.336111,77.436111
+MH294MH2695,Hiwara(Lahe) Mi Tank,Wardha,,Irrigation,1.59,20.748611,78.334444
+MH330MH2696,Panchala,Washim,Khoradi Nala,Irrigation,2.23,20.1575,77.618611
+MH294HH2697,Rushi,Washim,,Irrigation,1.68,20.472778,77.493889
+MH294HH2698,Sohal,Washim,Local Nalla,Irrigation / Water Supply,1.2,19.996944,77.458333
+MH330MH2699,Falegaon,Washim,,Irrigation,1.696,20.049444,77.191944
+MH294MH2700,St Sukali,Washim,,Irrigation,1.07,20.287222,77.324444
+MH294MH2701,St Palana,Washim,,Irrigation,1.98,20.416944,77.373056
+MH330MH2702,Shelgaon,Washim,Local Nalla,Irrigation,2.692,20.048611,77.219444
+MH287LH2703,Khojanwadi,Sangli,,Irrigation,2.146,16.930556,75.243611
+MH294MH2704,Chausala,Washim,,Irrigation,1.623,20.357222,77.559167
+MH330MH2705,Parwa Kohar,Washim,Uma,Irrigation,4.427,20.538611,77.41
+MH294MH2706,Dhanora (Bhuse),,,Irrigation,2.07,20.345833,77.498333
+MH287LH2707,Pandozari,Sangli,,Irrigation,3.855,17.0075,75.511111
+MH330MH2708,Ingalwadi,Washim,Pus,Irrigation,1.911,20.145556,77.415833
+MH294MH2709,Panchala,Washim,,Irrigation,2.23,20.047222,77.161389
+MH287LH2710,Shegaon No.2,Sangli,,Irrigation,1.16,17.159444,75.192222
+MH294MH2711,Waigaul,Washim,,Irrigation,1.038,20.143056,77.646111
+MH330LH2712,Waisawali,Washim,,Irrigation,0.2825,19.9675,77.283333
+MH287LH2713,Tembhu Barrage,Sangli,,Irrigation,15.0,17.276389,74.231389
+MH294MH2714,Karli-1,,Bemla,Irrigation,2.07,20.495278,77.582778
+MH294MH2715,Borvha,Washim,Arunavati,Irrigation,1.99,20.243611,77.625278
+MH330LH2716,Shelu Khurd,Washim,Local Nalla,Irrigation,0.106,20.02,77.276944
+MH330LH2717,Umara Kapase (Javala),Washim,Local Nalla,Irrigation,0.445,20.073056,77.306944
+MH294HH2718,Gartek,,Kupti,Irrigation / Water Supply,1.98,20.356944,77.544167
+MH294LH2719,Wathod,,,Irrigation / Water Supply,2.55,20.257778,77.567778
+MH330LH2720,Sudi (St),Washim,,Irrigation,1.6,20.059722,77.052222
+MH293LH3149,Nalimbi  (P.T.),Thane,,Irrigation,0.257,19.225278,73.212778
+MH293LH3150,Bapsai  (P.T.),Thane,,Irrigation,0.143,19.271389,73.269722
+MH293MH3152,Shiroshi  (P.T.),Thane,,Irrigation / Fishing,0.339,19.394167,73.612778
+MH293HH3153,Kheware  (P.T.),Thane,,Irrigation,0.203,19.233611,73.589722
+MH293LH3155,Shirgaon  (P.T.),Thane,,Irrigation,0.56,19.470833,73.564167
+MH293MH3156,Nahyadi   (P.T.),Thane,,Irrigation,0.274,19.585833,74.135278
+MH293MH3157,Vaishakhare  (P.T.),Thane,Local Nala,Irrigation,0.142,19.528333,74.057778
+MH293LH3158,Khandare   (P.T.),Thane,Local Nala,Irrigation,0.142,19.222222,73.471389
+MH293MH3159,Tembhare  (P.T.),Thane,Local Nala,Irrigation,0.109,19.469167,73.692778
+MH293MH3160,Umroli   (P.T.),Thane,,Irrigation,0.125,19.3775,74.009722
+MH293MH3161,Shisewadi  (P.T.),Thane,Local Nala,Irrigation,0.178,19.516667,73.0025
+MH293LH3162,Parhe  (P.T.),Thane,Local Nala,Irrigation,0.283,19.420556,73.926111
+MH293LH3163,Kolthan  (P.T.),Thane,,Irrigation,0.255,19.294444,73.423611
+MH293MH3164,Karvele  (P.T.),Thane,Local Nala,Irrigation,0.3,19.5,73.534167
+MH293HH3165,Fangloshi  (P.T.),Thane,Local Nala,Irrigation,0.62,19.385833,74.117222
+MH293HH3166,Palu   (P.T.),Thane,,Irrigation,0.21,19.261389,73.648611
+MH293LH3167,Malhed  (P.T.),Thane,,Irrigation,0.12,19.295,73.423889
+MH293MH3168,Moharai  (P.T.),Thane,,Irrigation,0.338,17.500833,73.534167
+MH293MH3169,Rao  (P.T.),Thane,Local Nala,Irrigation / Fishing,0.34,19.364167,73.740833
+MH293LH3170,Pasheni  (P.T.),Thane,Local Nala,Irrigation,0.224,19.387222,73.615833
+MH293HH3171,Alayachiwdi   (P.T.),Thane,,Irrigation,0.12,19.391944,73.671667
+MH293MH3172,Shelgaon  (P.T.),Thane,,Irrigation,0.19,19.684444,74.037222
+MH293HH3175,Sakhroli  (P.T.),Thane,,Irrigation,0.39,19.391389,73.0675
+MH293LH3176,Nadgaon  (P.T.),Thane,,Irrigation,0.55,18.765,73.293333
+MH293MH3177,Malegaon  (P.T.),Thane,,Irrigation,0.31,19.413056,73.454167
+MH293SH3178,Dahivali   (P.T.),Thane,,Irrigation,0.31,19.123056,73.235
+MH293MH3179,Asnoli   (P.T.),Thane,,Irrigation,0.608,19.653611,73.7
+MH293MH3180,Mokhavane S.T.,Thane,,Water Supply,0.49,19.854167,73.5125
+MH293LH3181,Juchandra P.T.,Palghar,Tungar Nala,Water Supply,0.544,19.370278,72.882222
+MH293HH3182,Dolhara Pt,Palghar,,Irrigation / Water Supply / Other Benefits,0.467,19.831389,73.395
+MH293HH3183,Soveli Pazar Talav,Ratnagiri,,Irrigation,0.1785,17.8525,73.19
+MH293MH3184,Karanjali Pazar Talav,,Jog,Irrigation,1.09,17.85,73.319722
+MH293MH3185,Mavlange Pazar Talav,,,Irrigation,0.21,17.253333,73.502778
+MH293MH3186,Kumbharkhani Bk. P.T.,,,Irrigation,0.2,17.314167,73.575833
+MH293HH3187,Kosumb Karambele P.T.,Ratnagiri,,Irrigation,0.19,17.2925,73.5425
+MH293MH3188,Kadvai Ghosalkarkond P.T.,Ratnagiri,,Irrigation,0.24,17.279167,73.564167
+MH293MH3189,Zarye Pazar Talav,Ratnagiri,,Water Supply,0.22632,16.76,73.744722
+MH293LH3190,Kelavali Thosarwadi P.T,Ratnagiri,,Irrigation,0.12,16.611667,73.638056
+MH293LH3191,Kelavali Nikharewadi P.T.,Ratnagiri,,Irrigation,0.13,16.631111,73.641667
+MH293MH3192,Pinguli Percolation Tank,Sindhudurg,Karli,Irrigation / Water Supply,0.225,15.979722,73.686944
+MH293MH3198,Nadhal M.I. Tank,Raigad,,Irrigation / Water Supply / Other Benefits,1.18,18.908611,73.226944
+MH293LH3199,Gaulwadi M.I. Tank,Raigad,Pej,Irrigation / Water Supply,0.882,18.975278,73.420278
+MH293MH3200,Jambrung M.I. Tank,Raigad,Ghod,Irrigation,0.667,19.036667,73.885556
+MH293HH3201,Muthavali M.I. Tank,Raigad,,Irrigation / Water Supply / Other Benefits,0.85,18.166944,73.119444
+MH293MH3202,Vihur M.I. Tank,Raigad,,Irrigation,0.671,18.359722,72.940278
+MH293LH3203,Bidwagle P.T. Tank,Raigad,,Irrigation / Other Benefits,0.754,18.623333,73.048611
+MH293LH3204,Dhamni P.T. Tank,Raigad,,Irrigation,0.187,18.928056,73.499444
+MH293MH3205,Vajapur P.T. Tank,Raigad,,Irrigation / Other Benefits,0.357,18.908611,73.259167
+MH293LH3206,Varai P.T. Tank,Raigad,,Irrigation,0.671,19.546944,73.578333
+MH293MH3208,Batisangde P.T. Tank,Raigad,,Irrigation,0.61,18.765,73.293333
+MH293MH3210,Ujloli P.T.Tank,Raigad,,Irrigation,0.475,19.215556,73.441667
+MH293MH3211,Sarfalewadi,Raigad,,Irrigation,0.24,20.445833,74.015833
+MH293MH3212,Siddheshwar,Raigad,,Irrigation / Water Supply,250.85,18.535,73.251944
+MH293MH3213,Usadi,Raigad,,Irrigation / Other Benefits,0.188,18.281389,73.029167
+MH293MH3214,Bhale,Raigad,Chand N,Irrigation,0.288,18.215,73.153056
+MH293MH3215,Mendadi,Raigad,,Irrigation,0.535,18.181667,73.026667
+MH293MH3216,Vadimendadi,,,Irrigation,0.364,18.176944,73.046111
+MH293HH3217,Shahapada,Raigad,,Irrigation,0.694,18.713333,73.09
+MH293MH3218,Umte Dam,Raigad,,Water Supply / Other Benefits,0.83,18.554167,73.022778
+MH293MH3219,Teenvira Dam,Raigad,,Irrigation / Other Benefits,0.209,18.693611,72.956389
+MH293MH3220,Nanda M.I. Tank,Nanded,,Irrigation,1.46,19.132778,77.82
+MH293MH3221,Jahur M. I. Tank,Nanded,Local Nalla,Irrigation / Water Supply,1.71,18.600278,77.444167
+MH288LH3222,Kasarla Minor Tank,,,Irrigation,2.81,20.605556,79.625833
+MH293HH3223,Undri Manjari S.T.,,,Irrigation / Water Supply,2.74,18.595556,77.318889
+MH293MH3224,Vartala S.T.,,,Irrigation / Water Supply,1.125,18.713333,77.256389
+MH293MH3225,Kawana M.I. Tank,Nanded,,Irrigation,2.0398,19.463056,77.548889
+MH288LH3226,Labhansarad Medium Project,,,Irrigation,8.22,20.445833,79.059444
+MH293MH3227,Wazar S.T.,Nanded,,Irrigation,1.37,18.338889,77.391944
+MH293MH3228,Ibrahimpur M.I.Tank,Nanand,Local Nalla,Irrigation,1.37,18.609444,77.556389
+MH293MH3229,Shriganwadi M.I.Tank,Nanded,,Irrigation / Water Supply,1.338,18.805,77.136111
+MH288LH3230,Lal Nala  Medium Project,,,Irrigation,29.515,20.520278,79.100833
+MH293MH3231,Nandanshivani S.T.,Nanded,,Irrigation,1.49,18.696389,77.1275
+MH293MH3232,Palaswadi S.T.,Nanded,Local Nalla,Irrigation,1.19,18.645556,77.401944
+MH293HH3233,Gogdari S.T.,Nanded,,Irrigation / Water Supply / Flood Control,1.89,19.230278,77.134167
+MH293MH3234,Mohija-Paranda S.T.,Nanded,,Irrigation,2.51,18.755,77.075833
+MH293HH3235,Digras S.T.,Nanded,Parvati,Irrigation / Water Supply,1.964,18.723889,77.223889
+MH288LH3237,Yengalkheda,Gadchiroli,,Irrigation,2.2,20.521944,80.31
+MH293HH3238,Kadamachi Wadi S.T.,,Thorla Odha,Irrigation,1.482,18.728889,73.8725
+MH293MH3239,Waghdarwadi S.T.,Nanded,,Irrigation / Water Supply,1.81,18.846667,77.060278
+MH293MH3241,Ghatnandra  Mi Tank,Aurangabad,Charna,Irrigation / Other Benefits,1.3727,20.458889,75.4325
+MH293HH3242,Lohara S.T.,Hingoli,,Irrigation,1.076,19.49,77.18
+MH288LH3243,Karli,,Ambagarh,Irrigation,1.9,21.495833,79.661944
+MH288LH3244,Dodmazari,Bhandara,,Irrigation,1.307,21.155278,79.756111
+MH288LH3245,Ambagad,Bhandara,Ambagarh,Irrigation,1.116,21.450278,79.669444
+MH288LH3246,Pawnarkhari,Bhandara,Chandpur N,Irrigation,1.032,21.523889,79.704722
+MH293LH3247,Doundwadi S.T.,Beed,,Irrigation,0.658,18.778333,75.585278
+MH293LH3248,Girwali S.T.,Beed,,Irrigation,1.0028,18.750833,76.475
+MH293LH3249,Doithan S.T.,Beed,,Irrigation / Flood Control,1.0028,18.950833,75.188889
+MH293MH3250,Matkuli S.T.,Beed,,Irrigation,1.3727,19.998889,76.7525
+MH288LH3251,Nawegaonbandh,Gondia,,Irrigation,45.943,20.921111,80.106667
+MH293LH3252,Karegaon M.I.,,,Irrigation,1.422,18.955556,75.451944
+MH288LH3253,Hari,,Amba Nala,Irrigation,1.212,21.433333,80.071111
+MH293HH3254,Bangarwadi M.I.,Beed,,Irrigation / Water Supply,11.086,18.833333,75.486667
+MH293MH3255,Rohina S.T.,Latur,,Irrigation,1.092,18.459167,76.9625
+MH293LH3256,Jaknal St,Latur,Lendi,Irrigation,1.157,18.34,77.118611
+MH293HH3258,Kshetraphal St,Latur,,Irrigation,1.563,18.4525,77.011111
+MH293HH3259,Nalgir Mi Tank,Latur,,Irrigation,1.292,18.475556,77.161944
+MH293MH3260,Sukani Mi Tank,Latur,,Irrigation,1.365,18.523056,77.039722
+MH293MH3261,Wanjarwadi Storage Tank,Latur,,Irrigation,0.585,18.582222,76.516667
+MH293HH3262,Wagholi S.T.,Latur,,Irrigation,0.782,18.566667,76.807222
+MH293MH3263,Dhasawadi S.T,Latur,,Irrigation / Fishing,1.048,18.788611,76.856667
+MH293MH3264,Umerga Retu S.T,Latur,,Irrigation,0.656,18.677222,77.081389
+MH293HH3265,Thawara Tanda S.T,Latur,,Irrigation / Fishing,0.647,18.831389,76.9375
+MH293LH3266,Andhori S.T.,Latur,,Irrigation,1.32,18.806667,76.837778
+MH292LH3267,Kaudgaon,Latur,,Irrigation,2.48789,18.594444,77.093333
+MH293MH3270,Arda Tolaji S.T.,Jalna,,Irrigation,0.93,19.749444,76.329167
+MH293MH3271,Sarati Mi Tank,Osmanabad,,Irrigation,0.0756,17.775,76.198611
+MH293MH3273,Kawaldara S.T.,Osmanabad,,Irrigation,0.509,18.090278,76.120556
+MH293MH3274,Gavsud S.T.,Osmanabad,,Irrigation,0.51,20.083611,78.769444
+MH293HH3275,Kamtha S.T.,Osmanabad,Bori,Irrigation,1.11,18.060556,76.055556
+MH293MH3276,Daithana S.T.,Osmanabad,,Irrigation,1.11,17.857222,75.973889
+MH292LH3277,Kalegaon,Osmanabad,,Irrigation,9.608,17.843611,76.105
+MH293MH3278,(Mi) Kokangaon,Nashik,,Irrigation,1.28,20.139722,73.973333
+MH293LH3279,(Mi) Alangun,Nashik,,Irrigation,0.8,20.551667,73.553889
+MH293MH3280,(Mi) Takedeogaon,Nashik,Gargai Nala,Irrigation,1.669,19.805,73.457778
+MH293LH3281,P.T. Panzandeo Dhotane,Nashik,,Irrigation,1.96,20.283056,74.486389
+MH293MH3282,(Mi) Kuttarbari,Nashik,,Irrigation,0.58,20.52,73.981944
+MH293HH3283,(Mi) Kumsadi,,Tambadi N,Irrigation,0.64,20.578333,73.811667
+MH293LH3284,(Mi) Nanduri,Nashik,,Irrigation,1.96,20.421667,73.895278
+MH293HH3285,(Mi) Dudgaon,Nashik,,Irrigation,2.0,19.980556,73.636944
+MH292LH3287,Darewadi Storage Tank,Latur,,Irrigation,1.371,18.262222,76.956944
+MH293MH3289,M.I.Thanepada,,,Irrigation,1.408,21.243611,74.261111
+MH293LH3290,(Mi) Shirvade,Nandurbar,,Irrigation,2.68,21.341944,74.105
+MH293MH3292,(Mi) Kevadapani,Nandurbar,Vatkhada,Irrigation,0.891,21.627222,74.041944
+MH293LH3295,(M.I.) Jalchakra,Jalgaon,Sur,Irrigation,1.31,20.875833,75.933889
+MH292LH3296,Kawthala Jawalga Storage Tank,Latur,Local Nalla,Irrigation,1.966,18.265833,76.9175
+MH293MH3297,(M.I.) Engaon,Jalgaon,,Irrigation / Other Benefits,1.71,20.864722,76.049444
+MH293MH3298,(M.I.) Pimpripancham,Jalgaon,,Irrigation,1.984,21.111389,76.139444
+MH293MH3299,(M.I.) Dhormal,Jalgaon,,Irrigation,1.23,20.989167,76.082778
+MH293HH3300,(M.I.) Ruikheda,Jalgaon,,Irrigation,1.104,20.968611,76.089444
+MH293VH3302,(M.I.) Lonisim,Jalgaon,,Irrigation,1.315,20.858611,75.229722
+MH293LH3308,(M.I.) Rahud,Nashik,,Irrigation,0.897,20.984444,74.329444
+MH293LH3309,(M.I ) Bilwatirth,Nashik,Godavari,Irrigation,0.849,19.947778,73.523889
+MH293HH3311,(M.I.)Chinchave,Nashik,,Irrigation,1.897,20.379722,74.317222
+MH293HH3314,(M.I.) Janori,Jalgaon,,Irrigation / Other Benefits,0.03,21.245833,75.853889
+MH292LH3316,Lasona,Latur,,Irrigation,1.214,18.165556,77.062778
+MH292LH3317,Wadmurambi,Latur,,Irrigation,1.668,18.4775,77.486667
+MH292LH3318,Gurnal,Latur,,Irrigation,2.82,18.206944,77.072778
+MH292LH3319,Waghdari,Latur,,Irrigation,2.265,18.256944,77.1475
+MH292LH3320,Sukani Mi,Latur,,Irrigation,3.834,18.691944,76.718889
+MH292LH3321,Khalangri St,Latur,,Irrigation,2.191,18.628056,76.714444
+MH292LH3322,Koshtgaon St,Latur,,Irrigation,1.769,18.666389,76.685278
+MH292LH3323,Shivankhed Mi,Latur,,Irrigation,2.38,18.530278,76.736389
+MH292SH3324,Ujalamb St,Latur,,Irrigation,2.212,18.431944,76.897778
+MH292LH3325,Ambulga St,Latur,,Irrigation,1.547,18.456667,76.803056
+MH292LH3326,Dapkyal St,Latur,Ghyana Nala,Irrigation,1.831,18.516667,76.750556
+MH292LH3327,Shivani (M) St,Latur,,Irrigation,1.235,18.533611,76.719167
+MH292LH3328,Kharabwadi St,Latur,,Irrigation,3.072,18.574722,76.978889
+MH292LH3329,Patharwadi St,Latur,,Irrigation,2.294,18.381389,73.905556
+MH292LH3330,Dhotri S.T.,Osmanabad,,Irrigation,1.576,17.7475,76.025833
+MH292LH3331,Ghansargaon Ktw Modernisation,Latur,Rena,Irrigation / Flood Control,0.289,18.561111,76.601111
+MH292MH3332,Ganjewadi M.I.,Osmanabad,Local Nala,Irrigation,1.425,17.879444,75.929167
+MH292LH3334,Kadamwadi S.T.,Osmanabad,Moga Khurd Odha,Irrigation,1.185,17.91,76.028611
+MH292LH3335,Karkheli,Latur,Devan N,Irrigation,1.929,18.363889,77.023056
+MH292SH3336,Kemwadii S.T.,Osmanabad,,Irrigation,2.936,18.915556,76.870833
+MH292LH3337,Bamajichi Wadi,Latur,Devan N,Irrigation,1.139,18.441389,76.9775
+MH292MH3338,Sangvi (M) M.I.,Osmanabad,,Irrigation,3.65,17.911667,75.986111
+MH292MH3339,Sawargaon S.T.,Osmanabad,,Irrigation,3.34,17.894167,75.915
+MH292LH3340,Dongargao,Wardha,Bor,Irrigation,4.81,20.920278,78.684722
+MH292MH3341,Tamalwadi S. T.,Osmanabad,,Irrigation,2.045,17.8575,75.974444
+MH292MH3344,Arbali S.T.,Osmanabad,,Irrigation,1.187,17.811667,76.165278
+MH292MH3345,Mangrul M.I.,Osmanabad,,Irrigation,1.188,17.939722,76.1
+MH292LH3346,Chera  2,Latur,Local Nalla,Irrigation,1.556,18.673611,77.105
+MH292LH3347,Kopra,Latur,,Irrigation,8.665,18.703611,76.790556
+MH292LH3348,Telgaon,Latur,,Irrigation,2.053,18.6,76.925
+MH292LH3350,Ugilwadi,,,Irrigation,3.312,18.672778,76.87
+MH292MH3351,Haangarga Nal St,Osmanabad,,Irrigation,2.548,17.791667,76.325833
+MH292LH3352,Patoda,Latur,Manar,Irrigation,1.684,18.681944,76.826667
+MH292LH3353,Salgara Maddi,,Krishnawati,Irrigation,2.043,17.735278,76.368889
+MH292LH3354,Ahmadpur,Latur,,Irrigation,1.779,18.6875,76.926389
+MH292MH3355,Andur,Osmanabad,,Irrigation,1.26,17.828056,76.296111
+MH292LH3356,Jadhala,Latur,,Irrigation,1.515,18.645833,76.791667
+MH292LH3357,Sawargaon ( Thot) S. T.,Latur,,Irrigation,3.498,18.675833,77.034722
+MH292LH3358,Tambatsangvi S.T.,Latur,,Irrigation / Water Supply,4.433,18.706111,76.8725
+MH292MH3359,Dhalegaon S.T.,Latur,,Irrigation,1.55,18.770833,76.877222
+MH292LH3360,Dhaswadi M.I.,Latur,,Irrigation,2.64,18.786944,76.857222
+MH292MH3361,Pandhari (M.I.),Beed,,Irrigation,1.141,18.808889,75.2375
+MH292MH3362,Sonkhed M.I.,Latur,,Irrigation,2.274,18.724444,76.813333
+MH292LH3363,Hangewadi S.T.,Latur,,Irrigation,1.664,18.712778,76.793333
+MH292HH3364,Wadgaon Dev,,,Irrigation,2.08,18.706111,76.872222
+MH292LH3365,Murta St-01,,,Irrigation,1.8,17.861944,76.288056
+MH292LH3366,Sonari M.I.,,,Irrigation,1.489,18.319722,75.394444
+MH292LH3367,Lohgaon,,,Irrigation,1.338,18.749444,76.279444
+MH292LH3368,Shahapur,Osmanabad,,Irrigation,2.26,17.741111,76.182222
+MH292LH3369,Devsinga (Tul) Storage Tank,,,Irrigation,1.247,17.961389,76.180833
+MH292MH3370,Horti St-02,,,Irrigation,1.362,17.861944,76.286111
+MH292MH3371,Murta St-02,,,Irrigation,2.018,18.519167,74.833333
+MH292LH3372,Ambi M.I.,Osmanabad,,Irrigation,1.532,18.523611,75.461111
+MH292MH3373,Sautada (S.T.),Beed,,Irrigation,3.276,18.812222,75.356667
+MH292LH3375,Banganga,,,Irrigation,5.935,18.488889,75.657222
+MH292LH3377,Karajkheda M.I.,Osmanabad,,Irrigation,3.789,18.053889,76.262222
+MH292LH3379,Chivari St-2,Osmanabad,Bori,Irrigation,1.43,17.869167,76.200556
+MH292MH3380,Fulwadi St,,,Irrigation,1.308,17.826111,76.091944
+MH292MH3382,Kilaj,,,Irrigation,1.357,17.91,76.274722
+MH292MH3383,Yedola,,,Irrigation,1.259,17.785556,76.278333
+MH292MH3384,Dhangarjawalga (M.I.),Beed,,Irrigation,2.108,18.798056,75.562222
+MH292MH3385,Hangarga Nal M.I,,,Irrigation,2.548,17.789444,76.331667
+MH292LH3386,Horti St-01,,Moga Khurd Odha,Irrigation,1.284,17.896944,76.320278
+MH292HH3387,Wanegaon,Osmanabad,,Irrigation,1.449,17.967778,76.224722
+MH292LH3389,Nilegaon,,,Irrigation,1.41,17.713056,76.196389
+MH292LH3391,Khudawadi,,,Irrigation,1.464,17.758056,76.237222
+MH292MH3392,Chivari St-01,Osmanabad,,Irrigation,2.822,17.836389,76.233333
+MH292HH3394,Keshegaon St,,,Irrigation,1.278,17.740833,76.181944
+MH292LH3395,Achaler Mi,Osmanabad,,Irrigation,1.127,17.706667,76.360556
+MH292MH3397,Aloor St,Osmanabad,,Irrigation,1.498,17.665833,76.442778
+MH292MH3398,Rui M.P.,Osmanabad,Savla Nala,Irrigation,8.941,17.735278,76.368889
